@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAKE//OVER · 编排 — 导演台</title>
+<link rel="stylesheet" href="/ui/flow.css">
+<link rel="stylesheet" href="/ui/pages3.css">
+<link rel="stylesheet" href="/ui/studio.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="dhead">
+    <div><h1 id="title">编排</h1>
+      <p class="lead">写下动作与情境，按节拍安排走位和镜头。</p></div>
+    <a class="gobuild" id="goTop" href="/build"><button class="primary">查看调度 →</button></a>
+  </div>
+
+  <div class="panel">
+    <div class="idea">
+      <div>
+        <textarea id="idea" aria-label="故事描述" placeholder="写下一场戏，或从下方选择示例…"></textarea>
+        <div class="chips" id="examples"></div>
+      </div>
+      <div class="opts">
+        <select id="where" aria-label="选择场景"><option value="inn">场景：客栈（打斗）</option><option value="city">场景：城市街区（追车）</option></select>
+        <button class="primary" id="btnNew">生成新项目</button>
+        <button id="btnRedo" title="用上面这句话，把当前项目整个重新生成一遍">按这句话重新生成当前项目</button>
+      </div>
+    </div>
+    <div class="help">使用本地模板生成分镜。新建项目会保留当前版本。</div>
+    <div class="status" id="status"></div>
+  </div>
+
+  <div class="dgrid">
+    <section>
+      <h2>故事 <span class="h2sub" id="storySub"></span></h2>
+      <ol class="story" id="story"></ol>
+      <button class="addline" id="addLine">+ 加一句</button>
+      <div class="help">点一句直接改，回车确认；✕ 删掉这一句。改完自动重算后面的搭建和镜头。</div>
+    </section>
+    <section>
+      <h2>场景设定</h2>
+      <div class="scenecard panel">
+        <div class="ph16" id="estab"><span class="phlabel">白模场景</span></div>
+        <div class="sname" id="sname"></div>
+        <div class="sub" id="stmpl"></div>
+        <h3>场景要素</h3>
+        <ul class="facts" id="needs"></ul>
+        <h3>时间、天气与光线</h3>
+        <div id="look"></div>
+      </div>
+    </section>
+  </div>
+
+  <h2>大致分镜 <span class="h2sub" id="boardSub"></span></h2>
+  <div class="note">点击分镜，打开对应机位。</div>
+  <div class="dboard" id="board"></div>
+
+  <div class="dfoot"><a id="goBottom" href="/build"><button class="primary big">查看调度 →</button></a></div>
+</div>
+<script type="module" src="/ui/design.js"></script>
+</body>
+</html>

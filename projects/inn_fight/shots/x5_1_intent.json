@@ -1,0 +1,15 @@
+{
+ "id": "x5_1_intent",
+ "beat": "x5 kick_front→hit: intent",
+ "role": "intent",
+ "skill": "two_shot",
+ "args": {
+  "side": "L",
+  "pair": "hero,assassin"
+ },
+ "range": [
+  "event:x5_windup-0.4s",
+  "event:x5_contact+2"
+ ],
+ "generated": true
+}

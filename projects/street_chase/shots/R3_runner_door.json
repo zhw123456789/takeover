@@ -1,0 +1,16 @@
+{
+ "id": "R3_runner_door",
+ "beat": "rig: door on runner",
+ "role": "reaction",
+ "skill": "mount",
+ "args": {
+  "subject": "runner",
+  "preset": "door"
+ },
+ "range": [
+  173,
+  245
+ ],
+ "generated": true,
+ "max_speed": 60
+}

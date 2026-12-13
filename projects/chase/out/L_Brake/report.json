@@ -1,0 +1,63 @@
+{
+ "shot": "L_Brake",
+ "beat": "The patrol car falls away",
+ "role": "anchor",
+ "skill": "mount",
+ "story": [
+  245.0,
+  265.0
+ ],
+ "screen_frames": 20,
+ "duration": 0.83,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "✓",
+   "patrol at 255 visible (screen f10, x -0.00 y -0.02)"
+  ],
+  [
+   "✓",
+   "patrol.roof at 255 visible (screen f10, x -0.00 y +0.24)"
+  ],
+  [
+   "✓",
+   "rim light on patrol: 145° right of the lens line, 25° up, 7.9 m, 9487 W (screen f10)"
+  ],
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 10.0 m/s (36 km/h; limit 36)"
+  ],
+  [
+   "✓",
+   "camera turn max 0°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 0.83 s (story 0.83 s; V2V clip limit 10 s)"
+  ],
+  [
+   "ℹ",
+   "rigidly mounted on ice (custom); collision with ice is expected"
+  ]
+ ],
+ "events": [],
+ "axis_side": "R",
+ "screen_dir": null,
+ "key_frames": [
+  0,
+  10,
+  19
+ ],
+ "versions": {
+  "camera/mount": "0.2"
+ },
+ "focal": [
+  37,
+  37
+ ]
+}

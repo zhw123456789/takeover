@@ -1,0 +1,66 @@
+{
+ "shot": "M02_drone",
+ "beat": "travelling anchor 2/2 (143 m)",
+ "role": "anchor",
+ "skill": "follow",
+ "story": [
+  132.0,
+  288.0
+ ],
+ "screen_frames": 156,
+ "duration": 6.5,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "ℹ",
+   "framing candidate 1/18 (dist=12, sgn=1, mode=trail) clean"
+  ],
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 31.6 m/s (114 km/h; limit 50)"
+  ],
+  [
+   "✓",
+   "camera turn max 12°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 6.50 s (story 6.50 s; V2V clip limit 10 s)"
+  ]
+ ],
+ "events": [
+  {
+   "id": "runner_turn1",
+   "kind": "turn",
+   "story_f": 134,
+   "screen_f": 2.0,
+   "screen_s": 0.08
+  },
+  {
+   "id": "police_turn1",
+   "kind": "turn",
+   "story_f": 187,
+   "screen_f": 55.0,
+   "screen_s": 2.29
+  }
+ ],
+ "axis_side": "L",
+ "screen_dir": "toward/away",
+ "key_frames": [
+  0,
+  78,
+  155
+ ],
+ "versions": {
+  "camera/follow": "0.3"
+ },
+ "focal": [
+  24,
+  24
+ ]
+}

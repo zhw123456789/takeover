@@ -1,0 +1,63 @@
+{
+  "id": "B_Eyes",
+  "role": "reaction",
+  "beat": "The driver holds his line",
+  "skill": "mount",
+  "args": {
+    "subject": "scarlet",
+    "offset": [
+      -0.39,
+      1.48,
+      0.12
+    ],
+    "aim": [
+      0.365,
+      1.52,
+      -1.035
+    ],
+    "focal_mm": 57
+  },
+  "range": [
+    40,
+    55
+  ],
+  "max_speed": 36,
+  "must_see": [
+    {
+      "target": "scarlet",
+      "at": 47,
+      "part": "driver"
+    }
+  ],
+  "light": [
+    {
+      "kind": "split",
+      "on": "scarlet.driver",
+      "power": 0.68,
+      "color": "#ffad64",
+      "side": "left",
+      "el": 14,
+      "soft": 0.23
+    },
+    {
+      "kind": "rim",
+      "on": "scarlet.driver",
+      "color": "#88cdff",
+      "power": 0.78,
+      "soft": 0.32,
+      "el": 18
+    }
+  ],
+  "fx": [
+    {
+      "kind": "focus",
+      "on": "scarlet.driver",
+      "fstop": 2.8
+    },
+    {
+      "kind": "handheld",
+      "amount": 0.15,
+      "seed": 5
+    }
+  ]
+}

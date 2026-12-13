@@ -1,0 +1,67 @@
+{
+ "shot": "C_Reverse__S2s1",
+ "beat": "Oncoming traffic at the red car",
+ "role": "action",
+ "skill": "mount",
+ "story": [
+  55.0,
+  78.0
+ ],
+ "screen_frames": 23,
+ "duration": 0.96,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "✓",
+   "mint at event:brush_mint visible (screen f22, x -0.20 y -0.25)"
+  ],
+  [
+   "✓",
+   "rim light on mint: 145° right of the lens line, 25° up, 6.9 m, 2925 W (screen f11)"
+  ],
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 27.0 m/s (97 km/h; limit 36)"
+  ],
+  [
+   "✓",
+   "camera turn max 0°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 0.96 s (story 0.96 s; V2V clip limit 10 s)"
+  ],
+  [
+   "ℹ",
+   "rigidly mounted on scarlet (custom); collision with scarlet is expected"
+  ]
+ ],
+ "events": [
+  {
+   "id": "brush_mint",
+   "kind": "contact",
+   "story_f": 78,
+   "screen_f": 23.0,
+   "screen_s": 0.96
+  }
+ ],
+ "axis_side": "L",
+ "screen_dir": "R→L",
+ "key_frames": [
+  0,
+  22,
+  22
+ ],
+ "versions": {
+  "camera/mount": "0.2"
+ },
+ "focal": [
+  23,
+  23
+ ]
+}

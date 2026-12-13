@@ -1,0 +1,59 @@
+{
+ "shot": "R3_runner_door",
+ "beat": "rig: door on runner",
+ "role": "reaction",
+ "skill": "mount",
+ "story": [
+  173.0,
+  245.0
+ ],
+ "screen_frames": 72,
+ "duration": 3.0,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 28.6 m/s (103 km/h; limit 60)"
+  ],
+  [
+   "✓",
+   "camera turn max 0°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 3.00 s (story 3.00 s; V2V clip limit 10 s)"
+  ],
+  [
+   "ℹ",
+   "rigidly mounted on runner (door); collision with runner is expected"
+  ]
+ ],
+ "events": [
+  {
+   "id": "police_turn1",
+   "kind": "turn",
+   "story_f": 187,
+   "screen_f": 14.0,
+   "screen_s": 0.58
+  }
+ ],
+ "axis_side": "L",
+ "screen_dir": null,
+ "key_frames": [
+  0,
+  36,
+  71
+ ],
+ "versions": {
+  "camera/mount": "0.2"
+ },
+ "focal": [
+  16,
+  16
+ ]
+}

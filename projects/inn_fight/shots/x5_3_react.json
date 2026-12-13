@@ -1,0 +1,16 @@
+{
+ "id": "x5_3_react",
+ "beat": "x5 kick_front→hit: reaction",
+ "role": "reaction",
+ "skill": "closeup",
+ "args": {
+  "who": "assassin",
+  "at": "event:x5_contact",
+  "side": "L"
+ },
+ "range": [
+  "event:x5_contact",
+  "event:x5_contact+0.8s"
+ ],
+ "generated": true
+}

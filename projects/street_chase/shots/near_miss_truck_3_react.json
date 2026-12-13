@@ -1,0 +1,16 @@
+{
+ "id": "near_miss_truck_3_react",
+ "beat": "near_miss_truck runner just misses the truck: reaction (driver)",
+ "role": "reaction",
+ "skill": "mount",
+ "args": {
+  "subject": "runner",
+  "preset": "bumper_back"
+ },
+ "range": [
+  "event:near_miss_truck",
+  "event:near_miss_truck+1.0s"
+ ],
+ "generated": true,
+ "max_speed": 50
+}

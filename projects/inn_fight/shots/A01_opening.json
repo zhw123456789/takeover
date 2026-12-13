@@ -1,0 +1,23 @@
+{
+ "id": "A01_opening",
+ "beat": "opening",
+ "role": "orientation",
+ "skill": "push_in",
+ "args": {
+  "subject": "hero",
+  "azimuth": 165,
+  "elevation": 6,
+  "focal_mm": 35,
+  "from": {
+   "fill": 0.35
+  },
+  "to": {
+   "fill": 0.6
+  }
+ },
+ "range": [
+  0,
+  77
+ ],
+ "generated": true
+}

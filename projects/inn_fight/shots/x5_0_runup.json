@@ -1,0 +1,18 @@
+{
+ "id": "x5_0_runup",
+ "beat": "x5 kick_front→hit: run-up",
+ "role": "action",
+ "skill": "follow",
+ "args": {
+  "subject": "hero",
+  "side": "L",
+  "mode": "pan",
+  "distance": 4.5,
+  "focal_mm": 28
+ },
+ "range": [
+  202,
+  "event:x5_contact-3"
+ ],
+ "generated": true
+}

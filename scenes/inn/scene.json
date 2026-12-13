@@ -1,0 +1,2240 @@
+{
+ "schema": "wuxia-proxy.scene.v0",
+ "name": "客栈大堂·雨夜",
+ "fps": 24,
+ "frames": 240,
+ "units": "m, +Y up, door on +Z",
+ "world": {
+  "color": "#0b1426",
+  "strength": 0.06
+ },
+ "exposure": 0.6,
+ "objects": [
+  {
+   "id": "Floor",
+   "kind": "box",
+   "size": [
+    12,
+    0.05,
+    9
+   ],
+   "pos": [
+    0,
+    -0.05,
+    0
+   ],
+   "color": "#6b6258"
+  },
+  {
+   "id": "BackWall",
+   "kind": "box",
+   "size": [
+    12.4,
+    8,
+    0.2
+   ],
+   "pos": [
+    0,
+    0,
+    -4.6
+   ],
+   "color": "#d9d2c4"
+  },
+  {
+   "id": "RightWall",
+   "kind": "box",
+   "size": [
+    0.2,
+    8,
+    9
+   ],
+   "pos": [
+    6.1,
+    0,
+    0
+   ],
+   "color": "#d9d2c4"
+  },
+  {
+   "id": "FrontWallL",
+   "kind": "box",
+   "size": [
+    4.8,
+    8,
+    0.2
+   ],
+   "pos": [
+    -3.6,
+    0,
+    4.6
+   ],
+   "color": "#4a3020"
+  },
+  {
+   "id": "FrontWallR",
+   "kind": "box",
+   "size": [
+    4.8,
+    8,
+    0.2
+   ],
+   "pos": [
+    3.6,
+    0,
+    4.6
+   ],
+   "color": "#4a3020"
+  },
+  {
+   "id": "Lintel",
+   "kind": "box",
+   "size": [
+    2.4,
+    5,
+    0.2
+   ],
+   "pos": [
+    0,
+    3,
+    4.6
+   ],
+   "color": "#4a3020"
+  },
+  {
+   "id": "Ceiling",
+   "kind": "box",
+   "size": [
+    12.4,
+    0.2,
+    9.4
+   ],
+   "pos": [
+    0,
+    8,
+    0
+   ],
+   "color": "#3a2a20"
+  },
+  {
+   "id": "LeftWallLow",
+   "kind": "box",
+   "size": [
+    0.2,
+    1.2,
+    9
+   ],
+   "pos": [
+    -6.1,
+    0,
+    0
+   ],
+   "color": "#d9d2c4"
+  },
+  {
+   "id": "LeftWallHigh",
+   "kind": "box",
+   "size": [
+    0.2,
+    5.4,
+    9
+   ],
+   "pos": [
+    -6.1,
+    2.6,
+    0
+   ],
+   "color": "#d9d2c4"
+  },
+  {
+   "id": "LeftWallPier1",
+   "kind": "box",
+   "size": [
+    0.2,
+    1.4000000000000001,
+    1.2000000000000002
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    -3.9
+   ],
+   "color": "#d9d2c4"
+  },
+  {
+   "id": "LeftWallPier2",
+   "kind": "box",
+   "size": [
+    0.2,
+    1.4000000000000001,
+    0.8999999999999999
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    -1.25
+   ],
+   "color": "#d9d2c4"
+  },
+  {
+   "id": "LeftWallPier3",
+   "kind": "box",
+   "size": [
+    0.2,
+    1.4000000000000001,
+    0.8999999999999999
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    1.25
+   ],
+   "color": "#d9d2c4"
+  },
+  {
+   "id": "LeftWallPier4",
+   "kind": "box",
+   "size": [
+    0.2,
+    1.4000000000000001,
+    1.2000000000000002
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    3.9
+   ],
+   "color": "#d9d2c4"
+  },
+  {
+   "id": "Win1_V1",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    -3.033333333333333
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win1_V2",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    -2.7666666666666666
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win1_V3",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    -2.4999999999999996
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win1_V4",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    -2.2333333333333334
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win1_V5",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    -1.9666666666666666
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win1_H1",
+   "kind": "box",
+   "size": [
+    0.04,
+    0.03,
+    1.6
+   ],
+   "pos": [
+    -6.1,
+    1.55,
+    -2.5
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win1_H2",
+   "kind": "box",
+   "size": [
+    0.04,
+    0.03,
+    1.6
+   ],
+   "pos": [
+    -6.1,
+    1.9,
+    -2.5
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win1_H3",
+   "kind": "box",
+   "size": [
+    0.04,
+    0.03,
+    1.6
+   ],
+   "pos": [
+    -6.1,
+    2.25,
+    -2.5
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win2_V1",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    -0.5333333333333334
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win2_V2",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    -0.2666666666666667
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win2_V3",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    1.1102230246251565e-16
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win2_V4",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    0.2666666666666666
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win2_V5",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    0.5333333333333332
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win2_H1",
+   "kind": "box",
+   "size": [
+    0.04,
+    0.03,
+    1.6
+   ],
+   "pos": [
+    -6.1,
+    1.55,
+    0.0
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win2_H2",
+   "kind": "box",
+   "size": [
+    0.04,
+    0.03,
+    1.6
+   ],
+   "pos": [
+    -6.1,
+    1.9,
+    0.0
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win2_H3",
+   "kind": "box",
+   "size": [
+    0.04,
+    0.03,
+    1.6
+   ],
+   "pos": [
+    -6.1,
+    2.25,
+    0.0
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win3_V1",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    1.9666666666666666
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win3_V2",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    2.2333333333333334
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win3_V3",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    2.5
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win3_V4",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    2.7666666666666666
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win3_V5",
+   "kind": "box",
+   "size": [
+    0.04,
+    1.4000000000000001,
+    0.03
+   ],
+   "pos": [
+    -6.1,
+    1.2,
+    3.033333333333333
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win3_H1",
+   "kind": "box",
+   "size": [
+    0.04,
+    0.03,
+    1.6
+   ],
+   "pos": [
+    -6.1,
+    1.55,
+    2.5
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win3_H2",
+   "kind": "box",
+   "size": [
+    0.04,
+    0.03,
+    1.6
+   ],
+   "pos": [
+    -6.1,
+    1.9,
+    2.5
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "Win3_H3",
+   "kind": "box",
+   "size": [
+    0.04,
+    0.03,
+    1.6
+   ],
+   "pos": [
+    -6.1,
+    2.25,
+    2.5
+   ],
+   "color": "#4a3020",
+   "tags": [
+    "lattice"
+   ]
+  },
+  {
+   "id": "DoorL",
+   "kind": "box",
+   "size": [
+    1.2,
+    2.95,
+    0.08
+   ],
+   "pos": [
+    -0.6,
+    0.0,
+    4.5
+   ],
+   "color": "#4a3020",
+   "hinge": {
+    "pivot": [
+     -1.2,
+     0,
+     4.5
+    ],
+    "channel": "doorL"
+   }
+  },
+  {
+   "id": "DoorR",
+   "kind": "box",
+   "size": [
+    1.2,
+    2.95,
+    0.08
+   ],
+   "pos": [
+    0.6,
+    0.0,
+    4.5
+   ],
+   "color": "#4a3020",
+   "hinge": {
+    "pivot": [
+     1.2,
+     0,
+     4.5
+    ],
+    "channel": "doorR"
+   }
+  },
+  {
+   "id": "GalleryBack",
+   "kind": "box",
+   "size": [
+    12,
+    0.2,
+    1.5
+   ],
+   "pos": [
+    0,
+    3.8,
+    -3.75
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "GalleryLeft",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.2,
+    2.5
+   ],
+   "pos": [
+    -5.25,
+    3.8,
+    -1.75
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "GalleryRight",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.2,
+    6.0
+   ],
+   "pos": [
+    5.25,
+    3.8,
+    0.0
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "RailBack",
+   "kind": "box",
+   "size": [
+    9.0,
+    1.0,
+    0.06
+   ],
+   "pos": [
+    0,
+    4.0,
+    -3.0
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "RailRight",
+   "kind": "box",
+   "size": [
+    0.06,
+    1.0,
+    6.0
+   ],
+   "pos": [
+    4.5,
+    4.0,
+    0.0
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "RailLeft",
+   "kind": "box",
+   "size": [
+    0.06,
+    1.0,
+    1.0
+   ],
+   "pos": [
+    -4.5,
+    4.0,
+    -2.5
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Pillar1",
+   "kind": "cylinder",
+   "size": [
+    0.35,
+    3.8,
+    0.35
+   ],
+   "pos": [
+    -4.5,
+    0,
+    -3.0
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Pillar2",
+   "kind": "cylinder",
+   "size": [
+    0.35,
+    3.8,
+    0.35
+   ],
+   "pos": [
+    4.5,
+    0,
+    -3.0
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Pillar3",
+   "kind": "cylinder",
+   "size": [
+    0.35,
+    3.8,
+    0.35
+   ],
+   "pos": [
+    4.5,
+    0,
+    3.0
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Pillar4",
+   "kind": "cylinder",
+   "size": [
+    0.35,
+    3.8,
+    0.35
+   ],
+   "pos": [
+    -4.5,
+    0,
+    -0.5
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step01",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    0.0,
+    3.65
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step02",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    0.25,
+    3.38
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step03",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    0.5,
+    3.11
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step04",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    0.75,
+    2.84
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step05",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    1.0,
+    2.57
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step06",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    1.25,
+    2.3
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step07",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    1.5,
+    2.03
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step08",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    1.75,
+    1.7599999999999998
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step09",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    2.0,
+    1.4899999999999998
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step10",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    2.25,
+    1.2199999999999998
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step11",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    2.5,
+    0.9499999999999997
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step12",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    2.75,
+    0.6799999999999997
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step13",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    3.0,
+    0.4099999999999997
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step14",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    3.25,
+    0.13999999999999968
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step15",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    3.5,
+    -0.13000000000000034
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Step16",
+   "kind": "box",
+   "size": [
+    1.5,
+    0.25,
+    0.3
+   ],
+   "pos": [
+    -5.25,
+    3.75,
+    -0.4000000000000008
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Counter",
+   "kind": "box",
+   "size": [
+    3.6,
+    1.1,
+    0.7
+   ],
+   "pos": [
+    3.4,
+    0,
+    -1.9
+   ],
+   "color": "#5c3b26"
+  },
+  {
+   "id": "WineRack",
+   "kind": "box",
+   "size": [
+    3.0,
+    2.2,
+    0.4
+   ],
+   "pos": [
+    3.4,
+    0,
+    -4.25
+   ],
+   "color": "#4a3020"
+  },
+  {
+   "id": "WineJar1",
+   "kind": "cylinder",
+   "size": [
+    0.35,
+    0.45,
+    0.35
+   ],
+   "pos": [
+    2.3,
+    2.2,
+    -4.25
+   ],
+   "color": "#3b2f2a"
+  },
+  {
+   "id": "WineJar2",
+   "kind": "cylinder",
+   "size": [
+    0.35,
+    0.45,
+    0.35
+   ],
+   "pos": [
+    3.0,
+    2.2,
+    -4.25
+   ],
+   "color": "#3b2f2a"
+  },
+  {
+   "id": "WineJar3",
+   "kind": "cylinder",
+   "size": [
+    0.35,
+    0.45,
+    0.35
+   ],
+   "pos": [
+    3.6999999999999997,
+    2.2,
+    -4.25
+   ],
+   "color": "#3b2f2a"
+  },
+  {
+   "id": "WineJar4",
+   "kind": "cylinder",
+   "size": [
+    0.35,
+    0.45,
+    0.35
+   ],
+   "pos": [
+    4.3999999999999995,
+    2.2,
+    -4.25
+   ],
+   "color": "#3b2f2a"
+  },
+  {
+   "id": "KitchenCurtain",
+   "kind": "box",
+   "size": [
+    1.6,
+    2.4,
+    0.03
+   ],
+   "pos": [
+    -0.5,
+    0,
+    -4.48
+   ],
+   "color": "#6e2a20"
+  },
+  {
+   "id": "Table1",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.8,
+    1.0
+   ],
+   "pos": [
+    -2.8,
+    0,
+    -1.4
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Bench1a",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.45,
+    0.28
+   ],
+   "pos": [
+    -2.8,
+    0,
+    -2.15
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Bench1b",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.45,
+    0.28
+   ],
+   "pos": [
+    -2.8,
+    0,
+    -0.6499999999999999
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Candle1",
+   "kind": "cylinder",
+   "size": [
+    0.05,
+    0.15,
+    0.05
+   ],
+   "pos": [
+    -2.8,
+    0.8,
+    -1.4
+   ],
+   "color": "#f3ead8",
+   "glow": {
+    "color": "#ffb35c",
+    "strength": 6,
+    "channel": "candle1"
+   }
+  },
+  {
+   "id": "Table2",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.8,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0,
+    -1.4
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Bench2a",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.45,
+    0.28
+   ],
+   "pos": [
+    0.0,
+    0,
+    -2.15
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Bench2b",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.45,
+    0.28
+   ],
+   "pos": [
+    0.0,
+    0,
+    -0.6499999999999999
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Candle2",
+   "kind": "cylinder",
+   "size": [
+    0.05,
+    0.15,
+    0.05
+   ],
+   "pos": [
+    0.0,
+    0.8,
+    -1.4
+   ],
+   "color": "#f3ead8",
+   "glow": {
+    "color": "#ffb35c",
+    "strength": 6,
+    "channel": "candle2"
+   }
+  },
+  {
+   "id": "Table3",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.8,
+    1.0
+   ],
+   "pos": [
+    -2.8,
+    0,
+    1.4
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Bench3a",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.45,
+    0.28
+   ],
+   "pos": [
+    -2.8,
+    0,
+    0.6499999999999999
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Bench3b",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.45,
+    0.28
+   ],
+   "pos": [
+    -2.8,
+    0,
+    2.15
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Candle3",
+   "kind": "cylinder",
+   "size": [
+    0.05,
+    0.15,
+    0.05
+   ],
+   "pos": [
+    -2.8,
+    0.8,
+    1.4
+   ],
+   "color": "#f3ead8",
+   "glow": {
+    "color": "#ffb35c",
+    "strength": 6,
+    "channel": "candle3"
+   }
+  },
+  {
+   "id": "Table4",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.8,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0,
+    1.4
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Bench4a",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.45,
+    0.28
+   ],
+   "pos": [
+    0.0,
+    0,
+    0.6499999999999999
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Bench4b",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.45,
+    0.28
+   ],
+   "pos": [
+    0.0,
+    0,
+    2.15
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Candle4",
+   "kind": "cylinder",
+   "size": [
+    0.05,
+    0.15,
+    0.05
+   ],
+   "pos": [
+    0.0,
+    0.8,
+    1.4
+   ],
+   "color": "#f3ead8",
+   "glow": {
+    "color": "#ffb35c",
+    "strength": 6,
+    "channel": "candle4"
+   }
+  },
+  {
+   "id": "Table5",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.8,
+    1.0
+   ],
+   "pos": [
+    2.6,
+    0,
+    1.0
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Bench5a",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.45,
+    0.28
+   ],
+   "pos": [
+    2.6,
+    0,
+    0.25
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Bench5b",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.45,
+    0.28
+   ],
+   "pos": [
+    2.6,
+    0,
+    1.75
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Candle5",
+   "kind": "cylinder",
+   "size": [
+    0.05,
+    0.15,
+    0.05
+   ],
+   "pos": [
+    2.6,
+    0.8,
+    1.0
+   ],
+   "color": "#f3ead8",
+   "glow": {
+    "color": "#ffb35c",
+    "strength": 6,
+    "channel": "candle5"
+   }
+  },
+  {
+   "id": "Table6",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.8,
+    1.0
+   ],
+   "pos": [
+    2.6,
+    0,
+    3.0
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Bench6a",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.45,
+    0.28
+   ],
+   "pos": [
+    2.6,
+    0,
+    2.25
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Bench6b",
+   "kind": "box",
+   "size": [
+    1.0,
+    0.45,
+    0.28
+   ],
+   "pos": [
+    2.6,
+    0,
+    3.75
+   ],
+   "color": "#6b4a30"
+  },
+  {
+   "id": "Candle6",
+   "kind": "cylinder",
+   "size": [
+    0.05,
+    0.15,
+    0.05
+   ],
+   "pos": [
+    2.6,
+    0.8,
+    3.0
+   ],
+   "color": "#f3ead8",
+   "glow": {
+    "color": "#ffb35c",
+    "strength": 6,
+    "channel": "candle6"
+   }
+  },
+  {
+   "id": "HallLanternBody1",
+   "kind": "sphere",
+   "size": [
+    0.45,
+    0.6,
+    0.45
+   ],
+   "pos": [
+    -1.5,
+    4.7,
+    -0.5
+   ],
+   "color": "#f0a060",
+   "glow": {
+    "color": "#ff9a48",
+    "strength": 3,
+    "channel": "lanterns"
+   }
+  },
+  {
+   "id": "HallLanternCord1",
+   "kind": "box",
+   "size": [
+    0.02,
+    2.7,
+    0.02
+   ],
+   "pos": [
+    -1.5,
+    5.3,
+    -0.5
+   ],
+   "color": "#222222"
+  },
+  {
+   "id": "HallLanternBody2",
+   "kind": "sphere",
+   "size": [
+    0.45,
+    0.6,
+    0.45
+   ],
+   "pos": [
+    1.5,
+    4.7,
+    -0.5
+   ],
+   "color": "#f0a060",
+   "glow": {
+    "color": "#ff9a48",
+    "strength": 3,
+    "channel": "lanterns"
+   }
+  },
+  {
+   "id": "HallLanternCord2",
+   "kind": "box",
+   "size": [
+    0.02,
+    2.7,
+    0.02
+   ],
+   "pos": [
+    1.5,
+    5.3,
+    -0.5
+   ],
+   "color": "#222222"
+  },
+  {
+   "id": "HallLanternBody3",
+   "kind": "sphere",
+   "size": [
+    0.45,
+    0.6,
+    0.45
+   ],
+   "pos": [
+    -1.5,
+    4.7,
+    2.0
+   ],
+   "color": "#f0a060",
+   "glow": {
+    "color": "#ff9a48",
+    "strength": 3,
+    "channel": "lanterns"
+   }
+  },
+  {
+   "id": "HallLanternCord3",
+   "kind": "box",
+   "size": [
+    0.02,
+    2.7,
+    0.02
+   ],
+   "pos": [
+    -1.5,
+    5.3,
+    2.0
+   ],
+   "color": "#222222"
+  },
+  {
+   "id": "HallLanternBody4",
+   "kind": "sphere",
+   "size": [
+    0.45,
+    0.6,
+    0.45
+   ],
+   "pos": [
+    1.5,
+    4.7,
+    2.0
+   ],
+   "color": "#f0a060",
+   "glow": {
+    "color": "#ff9a48",
+    "strength": 3,
+    "channel": "lanterns"
+   }
+  },
+  {
+   "id": "HallLanternCord4",
+   "kind": "box",
+   "size": [
+    0.02,
+    2.7,
+    0.02
+   ],
+   "pos": [
+    1.5,
+    5.3,
+    2.0
+   ],
+   "color": "#222222"
+  },
+  {
+   "id": "DoorLanternBodyL",
+   "kind": "sphere",
+   "size": [
+    0.45,
+    0.6,
+    0.45
+   ],
+   "pos": [
+    -1.7,
+    2.9,
+    5.1
+   ],
+   "color": "#c03020",
+   "glow": {
+    "color": "#ff3020",
+    "strength": 3,
+    "channel": "lanterns"
+   }
+  },
+  {
+   "id": "DoorLanternBodyR",
+   "kind": "sphere",
+   "size": [
+    0.45,
+    0.6,
+    0.45
+   ],
+   "pos": [
+    1.7,
+    2.9,
+    5.1
+   ],
+   "color": "#c03020",
+   "glow": {
+    "color": "#ff3020",
+    "strength": 3,
+    "channel": "lanterns"
+   }
+  }
+ ],
+ "groups": {
+  "TableSet1": [
+   "Table1",
+   "Bench1a",
+   "Bench1b",
+   "Candle1"
+  ],
+  "TableSet2": [
+   "Table2",
+   "Bench2a",
+   "Bench2b",
+   "Candle2"
+  ],
+  "TableSet3": [
+   "Table3",
+   "Bench3a",
+   "Bench3b",
+   "Candle3"
+  ],
+  "TableSet4": [
+   "Table4",
+   "Bench4a",
+   "Bench4b",
+   "Candle4"
+  ],
+  "TableSet5": [
+   "Table5",
+   "Bench5a",
+   "Bench5b",
+   "Candle5"
+  ],
+  "TableSet6": [
+   "Table6",
+   "Bench6a",
+   "Bench6b",
+   "Candle6"
+  ]
+ },
+ "lights": [
+  {
+   "id": "CandleLight1",
+   "type": "point",
+   "pos": [
+    -2.8,
+    1.02,
+    -1.4
+   ],
+   "color": "#ffb35c",
+   "watts": 30,
+   "radius": 0.02,
+   "channel": "candle1",
+   "flicker": 0.25
+  },
+  {
+   "id": "CandleLight2",
+   "type": "point",
+   "pos": [
+    0.0,
+    1.02,
+    -1.4
+   ],
+   "color": "#ffb35c",
+   "watts": 30,
+   "radius": 0.02,
+   "channel": "candle2",
+   "flicker": 0.25
+  },
+  {
+   "id": "CandleLight3",
+   "type": "point",
+   "pos": [
+    -2.8,
+    1.02,
+    1.4
+   ],
+   "color": "#ffb35c",
+   "watts": 30,
+   "radius": 0.02,
+   "channel": "candle3",
+   "flicker": 0.25
+  },
+  {
+   "id": "CandleLight4",
+   "type": "point",
+   "pos": [
+    0.0,
+    1.02,
+    1.4
+   ],
+   "color": "#ffb35c",
+   "watts": 30,
+   "radius": 0.02,
+   "channel": "candle4",
+   "flicker": 0.25
+  },
+  {
+   "id": "CandleLight5",
+   "type": "point",
+   "pos": [
+    2.6,
+    1.02,
+    1.0
+   ],
+   "color": "#ffb35c",
+   "watts": 30,
+   "radius": 0.02,
+   "channel": "candle5",
+   "flicker": 0.25
+  },
+  {
+   "id": "CandleLight6",
+   "type": "point",
+   "pos": [
+    2.6,
+    1.02,
+    3.0
+   ],
+   "color": "#ffb35c",
+   "watts": 30,
+   "radius": 0.02,
+   "channel": "candle6",
+   "flicker": 0.25
+  },
+  {
+   "id": "HallLantern1",
+   "type": "point",
+   "pos": [
+    -1.5,
+    4.95,
+    -0.5
+   ],
+   "color": "#ff9a48",
+   "watts": 260,
+   "radius": 0.25,
+   "channel": "lanterns",
+   "flicker": 0.05
+  },
+  {
+   "id": "HallLantern2",
+   "type": "point",
+   "pos": [
+    1.5,
+    4.95,
+    -0.5
+   ],
+   "color": "#ff9a48",
+   "watts": 260,
+   "radius": 0.25,
+   "channel": "lanterns",
+   "flicker": 0.05
+  },
+  {
+   "id": "HallLantern3",
+   "type": "point",
+   "pos": [
+    -1.5,
+    4.95,
+    2.0
+   ],
+   "color": "#ff9a48",
+   "watts": 260,
+   "radius": 0.25,
+   "channel": "lanterns",
+   "flicker": 0.05
+  },
+  {
+   "id": "HallLantern4",
+   "type": "point",
+   "pos": [
+    1.5,
+    4.95,
+    2.0
+   ],
+   "color": "#ff9a48",
+   "watts": 260,
+   "radius": 0.25,
+   "channel": "lanterns",
+   "flicker": 0.05
+  },
+  {
+   "id": "GalleryLantern1",
+   "type": "point",
+   "pos": [
+    -3.0,
+    5.6,
+    -3.2
+   ],
+   "color": "#ff9a48",
+   "watts": 90,
+   "radius": 0.2,
+   "channel": "lanterns",
+   "flicker": 0.05
+  },
+  {
+   "id": "GalleryLantern2",
+   "type": "point",
+   "pos": [
+    3.0,
+    5.6,
+    -3.2
+   ],
+   "color": "#ff9a48",
+   "watts": 90,
+   "radius": 0.2,
+   "channel": "lanterns",
+   "flicker": 0.05
+  },
+  {
+   "id": "GalleryLantern3",
+   "type": "point",
+   "pos": [
+    -5.2,
+    5.6,
+    -2.0
+   ],
+   "color": "#ff9a48",
+   "watts": 90,
+   "radius": 0.2,
+   "channel": "lanterns",
+   "flicker": 0.05
+  },
+  {
+   "id": "GalleryLantern4",
+   "type": "point",
+   "pos": [
+    5.2,
+    5.6,
+    0.0
+   ],
+   "color": "#ff9a48",
+   "watts": 90,
+   "radius": 0.2,
+   "channel": "lanterns",
+   "flicker": 0.05
+  },
+  {
+   "id": "CounterOilLamp",
+   "type": "point",
+   "pos": [
+    2.6,
+    1.35,
+    -1.9
+   ],
+   "color": "#ffcc66",
+   "watts": 20,
+   "radius": 0.03,
+   "channel": null,
+   "flicker": 0.12
+  },
+  {
+   "id": "KitchenFire",
+   "type": "point",
+   "pos": [
+    -0.5,
+    0.6,
+    -4.2
+   ],
+   "color": "#ff5a1f",
+   "watts": 25,
+   "radius": 0.3,
+   "channel": null,
+   "flicker": 0.5
+  },
+  {
+   "id": "DoorRedLanternL",
+   "type": "point",
+   "pos": [
+    -1.7,
+    3.2,
+    5.1
+   ],
+   "color": "#ff3020",
+   "watts": 40,
+   "radius": 0.2,
+   "channel": "lanterns",
+   "flicker": 0.08
+  },
+  {
+   "id": "DoorRedLanternR",
+   "type": "point",
+   "pos": [
+    1.7,
+    3.2,
+    5.1
+   ],
+   "color": "#ff3020",
+   "watts": 40,
+   "radius": 0.2,
+   "channel": "lanterns",
+   "flicker": 0.08
+  },
+  {
+   "id": "Moonlight",
+   "type": "sun",
+   "dir": [
+    1.0,
+    -0.75,
+    -0.25
+   ],
+   "color": "#9db6e6",
+   "strength": 0.6,
+   "channel": null
+  },
+  {
+   "id": "Lightning",
+   "type": "sun",
+   "dir": [
+    1.0,
+    -0.7,
+    0.2
+   ],
+   "color": "#dfe8ff",
+   "strength": 12,
+   "channel": "flash"
+  }
+ ],
+ "cast": [
+  {
+   "id": "hero",
+   "pos": [
+    0.2,
+    0,
+    3.2
+   ],
+   "yaw": 180,
+   "height": 1.75,
+   "color": "#8a9bb0"
+  },
+  {
+   "id": "swordsman",
+   "pos": [
+    5.2,
+    4.0,
+    -1.0
+   ],
+   "yaw": -90,
+   "height": 1.8,
+   "color": "#7a5a5a"
+  }
+ ],
+ "anchors": {
+  "door": [
+   0,
+   0,
+   4.4
+  ],
+  "counter": [
+   3.4,
+   0,
+   -1.4
+  ],
+  "stair_top": [
+   -5.25,
+   4.0,
+   -0.6
+  ],
+  "kitchen": [
+   -0.5,
+   0,
+   -4.2
+  ]
+ },
+ "channels": {
+  "doorL": 0,
+  "doorR": 0,
+  "flash": 0,
+  "lanterns": 1,
+  "candle1": 1,
+  "candle2": 1,
+  "candle3": 1,
+  "candle4": 1,
+  "candle5": 1,
+  "candle6": 1
+ },
+ "events": [
+  {
+   "id": "door_open",
+   "f": 24,
+   "dur": 24,
+   "sets": {
+    "doorL": [
+     0,
+     80
+    ],
+    "doorR": [
+     0,
+     -80
+    ]
+   }
+  },
+  {
+   "id": "candle1_out",
+   "f": 96,
+   "dur": 3,
+   "sets": {
+    "candle1": [
+     1,
+     0
+    ]
+   },
+   "subject": "Candle1"
+  },
+  {
+   "id": "candle2_out",
+   "f": 106,
+   "dur": 3,
+   "sets": {
+    "candle2": [
+     1,
+     0
+    ]
+   },
+   "subject": "Candle2"
+  },
+  {
+   "id": "candle3_out",
+   "f": 116,
+   "dur": 3,
+   "sets": {
+    "candle3": [
+     1,
+     0
+    ]
+   },
+   "subject": "Candle3"
+  },
+  {
+   "id": "candle4_out",
+   "f": 126,
+   "dur": 3,
+   "sets": {
+    "candle4": [
+     1,
+     0
+    ]
+   },
+   "subject": "Candle4"
+  },
+  {
+   "id": "candle5_out",
+   "f": 136,
+   "dur": 3,
+   "sets": {
+    "candle5": [
+     1,
+     0
+    ]
+   },
+   "subject": "Candle5"
+  },
+  {
+   "id": "candle6_out",
+   "f": 146,
+   "dur": 3,
+   "sets": {
+    "candle6": [
+     1,
+     0
+    ]
+   },
+   "subject": "Candle6"
+  },
+  {
+   "id": "lightning",
+   "f": 172,
+   "dur": 14,
+   "pulses": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0.1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     14,
+     0
+    ]
+   ],
+   "channel": "flash",
+   "subject": "Win1_V3"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "x2_2_action",
+ "beat": "x2 slash_side→duck: action",
+ "role": "action",
+ "skill": "moment",
+ "args": {
+  "at": "event:x2_contact",
+  "side": "L",
+  "mode": "ots"
+ },
+ "range": [
+  "event:x2_contact-0.5s",
+  "event:x2_contact+0.4s"
+ ],
+ "generated": true
+}

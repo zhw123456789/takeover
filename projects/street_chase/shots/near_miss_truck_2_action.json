@@ -1,0 +1,17 @@
+{
+ "id": "near_miss_truck_2_action",
+ "beat": "near_miss_truck runner just misses the truck: action",
+ "role": "action",
+ "skill": "moment",
+ "args": {
+  "at": "event:near_miss_truck",
+  "side": "L",
+  "mode": "profile"
+ },
+ "range": [
+  "event:near_miss_truck-0.5s",
+  "event:near_miss_truck+0.4s"
+ ],
+ "generated": true,
+ "max_speed": 50
+}

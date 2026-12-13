@@ -1,0 +1,27 @@
+{
+ "id": "x3_2_action",
+ "beat": "x3 near miss: action",
+ "role": "action",
+ "skill": "moment",
+ "args": {
+  "at": "event:x3_contact",
+  "side": "L",
+  "mode": "ots"
+ },
+ "range": [
+  "event:x3_contact-0.5s",
+  "event:x3_contact+0.4s"
+ ],
+ "generated": true,
+ "time": [
+  {
+   "skill": "slow_mo",
+   "args": {
+    "at": "event:x3_contact",
+    "factor": 4,
+    "before": 0.15,
+    "after": 0.35
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "A_Rush",
+  "role": "action",
+  "beat": "Tyre and tail light at street level",
+  "skill": "mount",
+  "args": {
+    "subject": "scarlet",
+    "offset": [
+      -1.68,
+      0.29,
+      -3.76
+    ],
+    "aim": [
+      -0.75,
+      0.57,
+      -1.35
+    ],
+    "focal_mm": 25,
+    "roll": -5
+  },
+  "range": [
+    0,
+    12
+  ],
+  "max_speed": 36,
+  "must_see": [
+    {
+      "target": "scarlet",
+      "at": 6,
+      "part": "rear"
+    }
+  ],
+  "light": [
+    {
+      "kind": "rim",
+      "on": "scarlet",
+      "color": "#88cdff",
+      "power": 0.65,
+      "soft": 0.32
+    }
+  ],
+  "fx": [
+    {
+      "kind": "handheld",
+      "amount": 0.45,
+      "seed": 5
+    }
+  ]
+}

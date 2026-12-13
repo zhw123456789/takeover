@@ -1,0 +1,51 @@
+{
+ "shot": "table_kick_0_runup",
+ "beat": "table_kick table_kick: run-up",
+ "role": "action",
+ "skill": "follow",
+ "story": [
+  163.0,
+  196.2
+ ],
+ "screen_frames": 33,
+ "duration": 1.38,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "ℹ",
+   "framing candidate 1/18 (dist=4.5, sgn=1, mode=pan); unresolved: wrong side of the axis"
+  ],
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 0.0 m/s (0 km/h; limit 12.0)"
+  ],
+  [
+   "✓",
+   "camera turn max 11°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 1.38 s (story 1.38 s; V2V clip limit 10 s)"
+  ]
+ ],
+ "events": [],
+ "axis_side": "R",
+ "screen_dir": "hero right of assassin",
+ "key_frames": [
+  0,
+  16,
+  32
+ ],
+ "versions": {
+  "camera/follow": "0.3"
+ },
+ "focal": [
+  28,
+  28
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "shot": "K_Fire__S4r",
+ "beat": "Break out under the sparks",
+ "role": "reaction",
+ "skill": "mount",
+ "story": [
+  229.0,
+  245.0
+ ],
+ "screen_frames": 26,
+ "duration": 1.08,
+ "fps": 24,
+ "time": [
+  "slow_mo ×4 around event:mirror_L (story f218–f231, ramps 0.18 s)"
+ ],
+ "checks": [
+  [
+   "✓",
+   "scarlet.driver at 235 visible (screen f16, x +0.03 y +0.20)"
+  ],
+  [
+   "✓",
+   "rim light on scarlet: 145° right of the lens line, 25° up, 6.9 m, 5119 W (screen f13)"
+  ],
+  [
+   "✓",
+   "key light on scarlet.driver: 45° left of the lens line, 40° up, 2.2 m, 256 W (screen f13)"
+  ],
+  [
+   "✓",
+   "key light on scarlet: 45° left of the lens line, 40° up, 4.0 m, 486 W (screen f13)"
+  ],
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 27.0 m/s (97 km/h; limit 36)"
+  ],
+  [
+   "✓",
+   "camera turn max 2°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 1.08 s (story 0.67 s; V2V clip limit 10 s)"
+  ],
+  [
+   "ℹ",
+   "rigidly mounted on scarlet (custom); collision with scarlet is expected"
+  ]
+ ],
+ "events": [
+  {
+   "id": "patrol_slide",
+   "kind": "slide",
+   "story_f": 236,
+   "screen_f": 17.0,
+   "screen_s": 0.71
+  },
+  {
+   "id": "squeeze_out",
+   "kind": "squeeze",
+   "story_f": 237,
+   "screen_f": 18.0,
+   "screen_s": 0.75
+  }
+ ],
+ "axis_side": "R",
+ "screen_dir": "L→R",
+ "key_frames": [
+  0,
+  13,
+  25
+ ],
+ "versions": {
+  "camera/mount": "0.2",
+  "time/slow_mo": "0.2"
+ },
+ "focal": [
+  33,
+  33
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "x3_1_intent",
+ "beat": "x3 near miss: intent",
+ "role": "intent",
+ "skill": "two_shot",
+ "args": {
+  "side": "L",
+  "pair": "assassin,hero"
+ },
+ "range": [
+  "event:x3_windup-0.4s",
+  "event:x3_contact+2"
+ ],
+ "generated": true
+}

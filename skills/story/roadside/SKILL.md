@@ -1,0 +1,3 @@
+# Roadside spectators
+
+Use the vehicles spec plus a `spectators` object. Each id takes a ground `mark` [x,z], facing `yaw` (degrees from +Z toward +X), `color` and a vehicle to `watch`. Optional `height`, `head_color`, pavement `lift` in metres, `anticipate` in seconds, `side` L or R for the arm, signed `turn` in degrees and `flinch` intensity from 0 to 1. People stay planted, shield their face and track the pass. The pass event follows the nearest active approach of the watched vehicle. Allow time before and after it for the reaction. Checks every active ground vehicle footprint against each mark with a one metre buffer. Place marks on level pavement with space between people. This check covers traffic clearance only.

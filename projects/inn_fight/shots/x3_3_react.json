@@ -1,0 +1,16 @@
+{
+ "id": "x3_3_react",
+ "beat": "x3 near miss: reaction",
+ "role": "reaction",
+ "skill": "closeup",
+ "args": {
+  "who": "assassin",
+  "at": "event:x3_contact",
+  "side": "L"
+ },
+ "range": [
+  "event:x3_contact",
+  "event:x3_contact+0.8s"
+ ],
+ "generated": true
+}

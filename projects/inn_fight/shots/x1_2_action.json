@@ -1,0 +1,16 @@
+{
+ "id": "x1_2_action",
+ "beat": "x1 first clash: action",
+ "role": "action",
+ "skill": "moment",
+ "args": {
+  "at": "event:x1_contact",
+  "side": "L",
+  "mode": "ots"
+ },
+ "range": [
+  "event:x1_contact-0.5s",
+  "event:x1_contact+0.4s"
+ ],
+ "generated": true
+}

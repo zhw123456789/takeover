@@ -1,0 +1,1802 @@
+{
+ "_doc": "How each Motion Prompt camera/photo name is done on this platform. Keyed by Motion Prompt id. status: ready = works today, example compiles; handoff = not rendered in the blockout, write it into the video-model prompt; na = not applicable (no audio / not one scene). layer: shot (a shot JSON in shots/), fx (shot JSON field \"fx\"), time (shot JSON field \"time\"), style (style.json / director.py style), handoff, none. example: a complete shot JSON or style object that compiles / validates on `project` (tests/run_all.py t_moves checks every one).",
+ "025": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "follow 的 pan 模式：机位停在原地，只转镜头跟主体",
+  "project": "street_chase",
+  "example": {
+   "id": "MV025_pan",
+   "role": "action",
+   "skill": "follow",
+   "args": {
+    "subject": "police",
+    "mode": "pan",
+    "focal_mm": 35
+   },
+   "range": [
+    90,
+    150
+   ]
+  },
+  "expect": {
+   "move_m": [
+    "<",
+    0.5
+   ],
+   "turn_deg": [
+    ">",
+    15
+   ]
+  },
+  "zh": "摇镜"
+ },
+ "026": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "fixed 加 pivot + look_to：机位钉住不动，看点从车上抬到楼顶（左右排开就是 pan）",
+  "project": "street_chase",
+  "example": {
+   "id": "MV026_tilt",
+   "role": "orientation",
+   "skill": "fixed",
+   "args": {
+    "cam": [
+     5,
+     1.6,
+     40
+    ],
+    "look": [
+     0,
+     0.8,
+     52
+    ],
+    "look_to": [
+     0,
+     20,
+     70
+    ],
+    "pivot": true,
+    "look_pow": 1,
+    "focal_mm": 28
+   },
+   "range": [
+    0,
+    60
+   ],
+   "outside_ok": true
+  },
+  "expect": {
+   "move_m": [
+    "<",
+    0.1
+   ],
+   "pitch_change": [
+    ">",
+    15
+   ]
+  },
+  "zh": "俯仰摇"
+ },
+ "027": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "push_in：机位真的往主体移，fill 从小到大（不是变焦）",
+  "project": "street_chase",
+  "example": {
+   "id": "MV027_dolly_in",
+   "role": "orientation",
+   "skill": "push_in",
+   "args": {
+    "subject": "runner",
+    "azimuth": 165,
+    "elevation": 6,
+    "focal_mm": 35,
+    "from": {
+     "fill": 0.3
+    },
+    "to": {
+     "fill": 0.65
+    }
+   },
+   "range": [
+    0,
+    53
+   ],
+   "max_speed": 50
+  },
+  "expect": {
+   "move_m": [
+    ">",
+    3
+   ],
+   "focal_x": [
+    "<",
+    1.05
+   ],
+   "dist_x": [
+    "<",
+    0.8
+   ]
+  },
+  "zh": "推轨推进"
+ },
+ "028": {
+  "status": "ready",
+  "layer": "fx",
+  "how": "任一镜头加 fx crash_zoom，dur_s 拉长到 1.5–3 s 就是慢变焦；amount 是焦距倍数（<1 拉远）",
+  "project": "street_chase",
+  "example": {
+   "id": "MV028_zoom_in",
+   "role": "action",
+   "skill": "follow",
+   "args": {
+    "subject": "runner",
+    "mode": "pan",
+    "focal_mm": 30
+   },
+   "range": [
+    20,
+    80
+   ],
+   "fx": [
+    {
+     "kind": "crash_zoom",
+     "at": "event:near_miss_truck-1s",
+     "dur_s": 2.0,
+     "amount": 2.2
+    }
+   ]
+  },
+  "expect": {
+   "focal_x": [
+    ">",
+    1.8
+   ]
+  },
+  "zh": "变焦推近"
+ },
+ "029": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "follow 的 side 模式：和主体同速横移，主体在画面中间",
+  "project": "street_chase",
+  "example": {
+   "id": "MV029_tracking",
+   "role": "action",
+   "skill": "follow",
+   "args": {
+    "subject": "runner",
+    "mode": "side",
+    "distance": 7,
+    "height": 1.4,
+    "focal_mm": 35
+   },
+   "range": [
+    0,
+    50
+   ],
+   "max_speed": 60
+  },
+  "expect": {
+   "move_m": [
+    ">",
+    10
+   ]
+  },
+  "zh": "横移跟拍"
+ },
+ "030": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "orbit：绕主体走弧线，sweep 角度、cw/ccw；对峙、蓄势",
+  "project": "inn_fight",
+  "example": {
+   "id": "MV030_orbit",
+   "role": "intent",
+   "skill": "orbit",
+   "args": {
+    "sweep": 60,
+    "focal_mm": 35,
+    "elevation": 10
+   },
+   "range": [
+    "event:standoff",
+    "event:x1_windup"
+   ]
+  },
+  "expect": {
+   "turn_deg": [
+    ">",
+    30
+   ]
+  },
+  "zh": "环绕"
+ },
+ "031": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "rig 两个关键：机位从低处升高并往下看（主体坐标系，跟着车走）",
+  "project": "street_chase",
+  "example": {
+   "id": "MV031_crane_up",
+   "role": "orientation",
+   "skill": "rig",
+   "args": {
+    "subject": "runner",
+    "keys": [
+     [
+      0,
+      [
+       3,
+       1.0,
+       8
+      ],
+      [
+       0,
+       1.0,
+       0
+      ],
+      28
+     ],
+     [
+      2.0,
+      [
+       3,
+       9,
+       10
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      28
+     ]
+    ]
+   },
+   "range": [
+    0,
+    48
+   ],
+   "max_speed": 60
+  },
+  "expect": {
+   "rise_m": [
+    ">",
+    4
+   ],
+   "pitch_change": [
+    "<",
+    -10
+   ]
+  },
+  "zh": "升降上升"
+ },
+ "032": {
+  "status": "ready",
+  "layer": "fx",
+  "how": "fx dolly_zoom：机位沿视线后拉、焦距同比放大，看点大小不变、背景压过来（amount<1 反过来）",
+  "project": "street_chase",
+  "example": {
+   "id": "MV032_dolly_zoom",
+   "role": "reaction",
+   "skill": "mount",
+   "args": {
+    "subject": "runner",
+    "preset": "bumper_back"
+   },
+   "range": [
+    30,
+    90
+   ],
+   "max_speed": 60,
+   "fx": [
+    {
+     "kind": "dolly_zoom",
+     "at": "event:near_miss_truck-0.5s",
+     "dur_s": 1.5,
+     "amount": 1.8
+    }
+   ]
+  },
+  "expect": {
+   "focal_x": [
+    ">",
+    1.6
+   ],
+   "dist_x": [
+    ">",
+    1.6
+   ]
+  },
+  "zh": "滑动变焦 / 希区柯克变焦"
+ },
+ "033": {
+  "status": "ready",
+  "layer": "fx",
+  "how": "fx rack_focus：焦点从一个主体换到另一个（渲染开景深）",
+  "project": "street_chase",
+  "example": {
+   "id": "MV033_rack_focus",
+   "role": "reaction",
+   "skill": "mount",
+   "args": {
+    "subject": "police",
+    "preset": "hood"
+   },
+   "range": [
+    20,
+    90
+   ],
+   "max_speed": 60,
+   "fx": [
+    {
+     "kind": "rack_focus",
+     "from": "police",
+     "to": "runner",
+     "at": "event:near_miss_truck",
+     "dur_s": 0.6,
+     "fstop": 2.0
+    }
+   ]
+  },
+  "expect": {
+   "focus_change_m": [
+    ">",
+    1
+   ]
+  },
+  "zh": "跟焦 / 移焦"
+ },
+ "034": {
+  "status": "ready",
+  "layer": "fx",
+  "how": "fx handheld：整条镜头加手持晃动，amount 0.5 轻、1 正常、2 慌乱",
+  "project": "street_chase",
+  "example": {
+   "id": "MV034_handheld",
+   "role": "reaction",
+   "skill": "mount",
+   "args": {
+    "subject": "runner",
+    "preset": "bumper_back"
+   },
+   "range": [
+    40,
+    70
+   ],
+   "max_speed": 60,
+   "fx": [
+    {
+     "kind": "handheld",
+     "amount": 1.0
+    }
+   ]
+  },
+  "zh": "手持"
+ },
+ "035": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "path 贴地快速穿行 + bank 转弯侧倾；主体本身会飞（vehicles kind fpv）时用 fly mode body",
+  "project": "street_chase",
+  "example": {
+   "id": "MV035_fpv",
+   "role": "action",
+   "skill": "path",
+   "args": {
+    "points": [
+     [
+      0,
+      3,
+      2.5,
+      -20
+     ],
+     [
+      1.0,
+      -3,
+      2.0,
+      0
+     ],
+     [
+      2.0,
+      3,
+      2.5,
+      20
+     ],
+     [
+      3.0,
+      -2,
+      3.0,
+      40
+     ]
+    ],
+    "aims": [
+     [
+      0,
+      "ahead"
+     ],
+     [
+      3.0,
+      "ahead"
+     ]
+    ],
+    "focal_mm": 16,
+    "bank": 0.8
+   },
+   "range": [
+    0,
+    72
+   ],
+   "outside_ok": true,
+   "max_speed": 40,
+   "max_turn": 200
+  },
+  "expect": {
+   "move_m": [
+    ">",
+    30
+   ],
+   "roll_max": [
+    ">",
+    3
+   ]
+  },
+  "zh": "FPV 穿越机"
+ },
+ "036": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 dutch：一段时间地平线倾斜；只要一条镜头歪就用 fx roll",
+  "project": "street_chase",
+  "example": "style:dutch",
+  "zh": "荷兰角 / 斜角"
+ },
+ "037": {
+  "status": "ready",
+  "layer": "time",
+  "how": "镜头加 time slow_mo（只这条）；跨切点保持同一速度用剪辑风格 speed_ramp",
+  "project": "street_chase",
+  "example": {
+   "id": "MV037_slow_mo",
+   "role": "action",
+   "skill": "moment",
+   "args": {
+    "at": "event:near_miss_truck",
+    "scale": 2.5
+   },
+   "range": [
+    "event:near_miss_truck-1s",
+    "event:near_miss_truck+1s"
+   ],
+   "time": [
+    {
+     "skill": "slow_mo",
+     "args": {
+      "at": "event:near_miss_truck",
+      "factor": 4
+     }
+    }
+   ]
+  },
+  "expect": {
+   "speed_x": [
+    "<",
+    0.8
+   ]
+  },
+  "zh": "慢动作"
+ },
+ "038": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 speed_ramp：事件前渐慢、事件后渐回，窗口里所有镜头同一速度",
+  "project": "street_chase",
+  "example": "style:speed_ramp",
+  "zh": "变速 / 速度坡度"
+ },
+ "039": {
+  "status": "ready",
+  "layer": "time",
+  "how": "time slow_mo 的 factor 小于 1 就是快进：0.25 = 4 倍速，配 fixed 机位",
+  "project": "street_chase",
+  "example": {
+   "id": "MV039_timelapse",
+   "role": "orientation",
+   "skill": "fixed",
+   "args": {
+    "cam": [
+     5,
+     9,
+     20
+    ],
+    "look": [
+     0,
+     0,
+     70
+    ],
+    "focal_mm": 24
+   },
+   "range": [
+    0,
+    240
+   ],
+   "outside_ok": true,
+   "time": [
+    {
+     "skill": "slow_mo",
+     "args": {
+      "at": 120,
+      "factor": 0.25,
+      "before": 4,
+      "after": 4,
+      "ramp": 0.5
+     }
+    }
+   ]
+  },
+  "expect": {
+   "speed_x": [
+    ">",
+    2
+   ]
+  },
+  "zh": "延时摄影"
+ },
+ "040": {
+  "status": "ready",
+  "layer": "time",
+  "how": "time slow_mo 的 hold：故事时间在 at 停住 hold 秒，再接着走（机位也停）",
+  "project": "street_chase",
+  "example": {
+   "id": "MV040_freeze",
+   "role": "action",
+   "skill": "fixed",
+   "args": {
+    "cam": [
+     9,
+     2,
+     45
+    ],
+    "look": [
+     -2,
+     1,
+     56
+    ],
+    "focal_mm": 35
+   },
+   "range": [
+    30,
+    80
+   ],
+   "outside_ok": true,
+   "time": [
+    {
+     "skill": "slow_mo",
+     "args": {
+      "at": "event:near_miss_truck",
+      "factor": 1,
+      "hold": 1.4
+     }
+    }
+   ]
+  },
+  "expect": {
+   "hold_frames": [
+    ">=",
+    30
+   ]
+  },
+  "zh": "定格"
+ },
+ "041": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 cctv_jump：固定机位按节奏跳切；检查也会报你不想要的跳切",
+  "project": "street_chase",
+  "example": "style:cctv_jump",
+  "zh": "跳切"
+ },
+ "042": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 match_cut：切点两边位置或运动方向对上",
+  "project": "street_chase",
+  "example": "style:match_cut",
+  "zh": "匹配剪辑"
+ },
+ "043": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 whip_transition（切点藏在甩镜拖影里）；单条镜头里甩用 fx whip",
+  "project": "street_chase",
+  "example": "style:whip_transition",
+  "zh": "甩镜"
+ },
+ "044": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 transition kind dissolve：叠化，时间流逝；动作戏里少用",
+  "project": "street_chase",
+  "example": {
+   "style": "transition",
+   "at": "event:police_turn1+1.5s",
+   "kind": "dissolve",
+   "frames": 12
+  },
+  "zh": "叠化"
+ },
+ "045": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 transition kind wipe：划像，复古、风格化",
+  "project": "street_chase",
+  "example": {
+   "style": "transition",
+   "at": "event:police_turn1+1.5s",
+   "kind": "wipe",
+   "dir": "right"
+  },
+  "zh": "划像"
+ },
+ "046": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 smash_cut：从静、远、慢猛切到快、近、响",
+  "project": "street_chase",
+  "example": "style:smash_cut",
+  "zh": "硬切 / 猛切"
+ },
+ "047": {
+  "status": "na",
+  "layer": "none",
+  "how": "白模没有声音轨；交给视频模型 / 后期时再做",
+  "zh": "J 剪辑（声音先入）"
+ },
+ "048": {
+  "status": "na",
+  "layer": "none",
+  "how": "白模没有声音轨；交给视频模型 / 后期时再做",
+  "zh": "L 剪辑（声音延后）"
+ },
+ "169": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "rig：offset 和 aim 一起升高同样的米数，镜头朝向不变",
+  "project": "street_chase",
+  "example": {
+   "id": "MV169_pedestal",
+   "role": "orientation",
+   "skill": "rig",
+   "args": {
+    "subject": "runner",
+    "keys": [
+     [
+      0,
+      [
+       3,
+       1.0,
+       9
+      ],
+      [
+       0,
+       1.0,
+       0
+      ],
+      30
+     ],
+     [
+      2.0,
+      [
+       3,
+       6,
+       9
+      ],
+      [
+       0,
+       6,
+       0
+      ],
+      30
+     ]
+    ]
+   },
+   "range": [
+    0,
+    48
+   ],
+   "max_speed": 60
+  },
+  "expect": {
+   "rise_m": [
+    ">",
+    4
+   ],
+   "pitch_change_abs": [
+    "<",
+    3
+   ]
+  },
+  "zh": "垂直升降"
+ },
+ "170": {
+  "status": "ready",
+  "layer": "fx",
+  "how": "fx roll amount 360：绕镜头轴转一整圈回到水平",
+  "project": "street_chase",
+  "example": {
+   "id": "MV170_barrel_roll",
+   "role": "action",
+   "skill": "follow",
+   "args": {
+    "subject": "runner",
+    "mode": "trail",
+    "distance": 9,
+    "height": 3
+   },
+   "range": [
+    0,
+    90
+   ],
+   "max_speed": 60,
+   "fx": [
+    {
+     "kind": "roll",
+     "at": "event:near_miss_truck",
+     "dur_s": 1.2,
+     "amount": 360
+    }
+   ]
+  },
+  "expect": {
+   "roll_max": [
+    ">",
+    300
+   ]
+  },
+  "zh": "桶滚 / 翻转"
+ },
+ "171": {
+  "status": "ready",
+  "layer": "time",
+  "how": "移动机位（follow / path）+ time slow_mo factor < 1：边走边快进",
+  "project": "street_chase",
+  "example": {
+   "id": "MV171_hyperlapse",
+   "role": "orientation",
+   "skill": "follow",
+   "args": {
+    "subject": "police",
+    "mode": "trail",
+    "distance": 10,
+    "height": 3
+   },
+   "range": [
+    0,
+    240
+   ],
+   "max_speed": 200,
+   "time": [
+    {
+     "skill": "slow_mo",
+     "args": {
+      "at": 120,
+      "factor": 0.25,
+      "before": 4,
+      "after": 4,
+      "ramp": 0.5
+     }
+    }
+   ]
+  },
+  "expect": {
+   "speed_x": [
+    ">",
+    2
+   ],
+   "move_m": [
+    ">",
+    20
+   ]
+  },
+  "zh": "移动延时"
+ },
+ "172": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 oner：一段不切，一台机沿航点或自动弧线飞完（镜头本身用 path）",
+  "project": "street_chase",
+  "example": "style:oner",
+  "zh": "长镜头 / 一镜到底"
+ },
+ "173": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "rig：跟着主体的地面点和平滑朝向，不颠；可以倒退走在前面",
+  "project": "street_chase",
+  "example": {
+   "id": "MV173_steadicam",
+   "role": "action",
+   "skill": "rig",
+   "args": {
+    "subject": "runner",
+    "keys": [
+     [
+      0,
+      [
+       0,
+       2.2,
+       -9
+      ],
+      [
+       0,
+       1.0,
+       0
+      ],
+      30
+     ]
+    ],
+    "smooth_s": 0.8
+   },
+   "range": [
+    0,
+    50
+   ],
+   "max_speed": 60
+  },
+  "expect": {
+   "move_m": [
+    ">",
+    10
+   ]
+  },
+  "zh": "斯坦尼康"
+ },
+ "174": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "follow 的 trail 模式：在主体身后几米跟着同一路线",
+  "project": "street_chase",
+  "example": {
+   "id": "MV174_follow",
+   "role": "action",
+   "skill": "follow",
+   "args": {
+    "subject": "runner",
+    "mode": "trail",
+    "distance": 8,
+    "height": 2.2
+   },
+   "range": [
+    0,
+    50
+   ],
+   "max_speed": 60
+  },
+  "expect": {
+   "move_m": [
+    ">",
+    10
+   ]
+  },
+  "zh": "背后跟拍"
+ },
+ "175": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "fixed：三脚架，一个像素都不动",
+  "project": "street_chase",
+  "example": {
+   "id": "MV175_locked_off",
+   "role": "action",
+   "skill": "fixed",
+   "args": {
+    "cam": [
+     9,
+     1.6,
+     44
+    ],
+    "look": [
+     0,
+     1,
+     58
+    ],
+    "focal_mm": 28
+   },
+   "range": [
+    30,
+    80
+   ],
+   "outside_ok": true
+  },
+  "expect": {
+   "move_m": [
+    "<",
+    0.01
+   ],
+   "turn_deg": [
+    "<",
+    0.5
+   ]
+  },
+  "zh": "固定机位"
+ },
+ "176": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "path：航点穿过窗、门、两车之间；编译器逐帧查离墙距离和穿墙",
+  "project": "street_chase",
+  "example": {
+   "id": "MV176_fly_through",
+   "role": "action",
+   "skill": "path",
+   "args": {
+    "points": [
+     [
+      0,
+      0,
+      12,
+      -10
+     ],
+     [
+      1.5,
+      0,
+      6,
+      25
+     ],
+     [
+      3.0,
+      0,
+      2.5,
+      50
+     ]
+    ],
+    "aims": [
+     [
+      0,
+      "runner"
+     ],
+     [
+      3.0,
+      "runner"
+     ]
+    ],
+    "focal_mm": 24
+   },
+   "range": [
+    0,
+    72
+   ],
+   "outside_ok": true,
+   "max_speed": 40
+  },
+  "expect": {
+   "move_m": [
+    ">",
+    30
+   ]
+  },
+  "zh": "穿越镜头"
+ },
+ "177": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "任何跟拍机把高度压低、镜头往上看：follow height 0.3，或 rig 的 offset y 很小、aim 抬高",
+  "project": "street_chase",
+  "example": {
+   "id": "MV177_low_angle",
+   "role": "action",
+   "skill": "rig",
+   "args": {
+    "subject": "runner",
+    "keys": [
+     [
+      0,
+      [
+       2.5,
+       0.25,
+       6
+      ],
+      [
+       0,
+       1.6,
+       0
+      ],
+      20
+     ]
+    ]
+   },
+   "range": [
+    0,
+    50
+   ],
+   "max_speed": 60
+  },
+  "expect": {
+   "pitch_first": [
+    ">",
+    5
+   ]
+  },
+  "zh": "低机位仰拍"
+ },
+ "178": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "高处往下看：follow height 大，或 rig offset y 高、aim 在地面",
+  "project": "street_chase",
+  "example": {
+   "id": "MV178_high_angle",
+   "role": "orientation",
+   "skill": "rig",
+   "args": {
+    "subject": "runner",
+    "keys": [
+     [
+      0,
+      [
+       4,
+       12,
+       -6
+      ],
+      [
+       0,
+       0,
+       2
+      ],
+      28
+     ]
+    ]
+   },
+   "range": [
+    0,
+    50
+   ],
+   "max_speed": 60
+  },
+  "expect": {
+   "pitch_first": [
+    "<",
+    -30
+   ]
+  },
+  "zh": "高机位俯拍"
+ },
+ "179": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "司机视角 mount preset hood（人物用 face）；剪辑上用 pov_cut：谁在看 → 他看到的 → 回到他",
+  "project": "street_chase",
+  "example": {
+   "id": "MV179_pov",
+   "role": "intent",
+   "skill": "mount",
+   "args": {
+    "subject": "police",
+    "preset": "hood"
+   },
+   "range": [
+    0,
+    60
+   ],
+   "max_speed": 60
+  },
+  "zh": "主观视角"
+ },
+ "180": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "moment 的 ots 模式（事件那一刻过肩）；整段稳定过肩用 mount preset shoulder + look_at + frame line",
+  "project": "inn_fight",
+  "example": {
+   "id": "MV180_ots",
+   "role": "action",
+   "skill": "moment",
+   "args": {
+    "at": "event:x1_contact",
+    "mode": "ots"
+   },
+   "range": [
+    "event:x1_windup",
+    "event:x1_contact+0.5s"
+   ]
+  },
+  "zh": "过肩镜头"
+ },
+ "181": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "fixed 正下俯（不能拿来当分屏的一块：那算地图）",
+  "project": "street_chase",
+  "example": {
+   "id": "MV181_birds_eye",
+   "role": "orientation",
+   "skill": "fixed",
+   "args": {
+    "cam": [
+     0,
+     45,
+     58
+    ],
+    "look": [
+     0,
+     0,
+     58.01
+    ],
+    "focal_mm": 24
+   },
+   "range": [
+    30,
+    80
+   ],
+   "outside_ok": true
+  },
+  "expect": {
+   "pitch_first": [
+    "<",
+    -85
+   ]
+  },
+  "zh": "鸟瞰 / 正俯拍"
+ },
+ "182": {
+  "status": "ready",
+  "layer": "none",
+  "how": "默认：白模渲染没有景深，前后都清楚。要浅景深用 fx focus / rack_focus",
+  "zh": "深焦"
+ },
+ "183": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "master_wide：交代谁在哪；剪辑时每隔几段回一次",
+  "project": "street_chase",
+  "example": {
+   "id": "MV183_establishing",
+   "role": "orientation",
+   "skill": "master_wide",
+   "args": {
+    "subjects": [
+     "runner",
+     "police"
+    ],
+    "focal_mm": 24,
+    "elevation": 14
+   },
+   "range": [
+    0,
+    60
+   ]
+  },
+  "zh": "交代镜头 / 全景"
+ },
+ "184": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "closeup 把 fill 调到 0.95 以上、焦距加长：只剩眼睛或手",
+  "project": "inn_fight",
+  "example": {
+   "id": "MV184_ecu",
+   "role": "reaction",
+   "skill": "closeup",
+   "args": {
+    "who": "hero",
+    "at": "event:x1_contact",
+    "fill": 0.97,
+    "focal_mm": 85
+   },
+   "range": [
+    "event:x1_contact",
+    "event:x1_contact+1s"
+   ]
+  },
+  "zh": "大特写"
+ },
+ "185": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 reaction_insert 插一个短镜头再切回；插道具近景就让它切 closeup / push_in 拍那个部件",
+  "project": "street_chase",
+  "example": "style:reaction_insert",
+  "zh": "插入镜头"
+ },
+ "186": {
+  "status": "na",
+  "layer": "none",
+  "how": "同一人两条素材之间的补帧，白模单一世界里不需要",
+  "zh": "变形剪辑"
+ },
+ "187": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 transition kind fade：片头淡入、片尾淡出、两镜之间过黑",
+  "project": "street_chase",
+  "example": {
+   "style": "transition",
+   "at": "end",
+   "kind": "fade"
+  },
+  "zh": "淡出到黑"
+ },
+ "188": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 transition kind iris：圆圈收到一点再打开（可收在一个主体上）",
+  "project": "street_chase",
+  "example": {
+   "style": "transition",
+   "at": 158,
+   "kind": "iris",
+   "center": "runner"
+  },
+  "zh": "圈出"
+ },
+ "189": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 reaction_insert：切到另一个人 / 旁观者，再回来",
+  "project": "street_chase",
+  "example": "style:reaction_insert",
+  "zh": "切出镜头"
+ },
+ "190": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 cross_cut：两条线来回切，越切越短，交汇时合一",
+  "project": "street_chase",
+  "example": "style:cross_cut",
+  "zh": "平行剪辑 / 交叉剪辑"
+ },
+ "191": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 bullet_time：冻结 → 环绕 / 下降 → 坡度回正常速度",
+  "project": "street_chase",
+  "example": "style:bullet_time",
+  "zh": "子弹时间"
+ },
+ "192": {
+  "status": "na",
+  "layer": "none",
+  "how": "跨多天、多场景的蒙太奇；一个世界一条时间线里不适用",
+  "zh": "蒙太奇"
+ },
+ "097": {
+  "status": "ready",
+  "layer": "light",
+  "how": "镜头 JSON 加 \"light\": back，灯在主体正后方偏上，给头和肩一圈光；夜戏配 story look 的 fog 会出光晕",
+  "zh": "逆光",
+  "project": "inn_fight",
+  "example": {
+   "id": "MV097_backlight",
+   "role": "reaction",
+   "skill": "closeup",
+   "args": {
+    "who": "assassin",
+    "at": "event:x1_contact",
+    "focal_mm": 50
+   },
+   "range": [
+    "event:x1_contact",
+    "event:x1_contact+1s"
+   ],
+   "light": [
+    {
+     "kind": "back",
+     "on": "assassin.head"
+    }
+   ]
+  },
+  "expect": {
+   "light_az_abs": [
+    ">=",
+    160
+   ]
+  }
+ },
+ "098": {
+  "status": "ready",
+  "layer": "light",
+  "how": "镜头 JSON 加 \"light\": rim，灯在主体斜后方（约 145°），沿轮廓勾一道亮边；side 选左右",
+  "zh": "轮廓光",
+  "project": "inn_fight",
+  "example": {
+   "id": "MV098_rim",
+   "role": "reaction",
+   "skill": "closeup",
+   "args": {
+    "who": "assassin",
+    "at": "event:x1_contact",
+    "focal_mm": 50
+   },
+   "range": [
+    "event:x1_contact",
+    "event:x1_contact+1s"
+   ],
+   "light": [
+    {
+     "kind": "rim",
+     "on": "assassin.head",
+     "side": "left"
+    }
+   ]
+  },
+  "expect": {
+   "light_az_abs": [
+    ">=",
+    120
+   ]
+  }
+ },
+ "099": {
+  "status": "ready",
+  "layer": "light",
+  "how": "镜头 JSON 加 \"light\": silhouette，强灯在主体正后方朝镜头打，曝光自动 −1.5，主体压成黑影；夜戏加雾更明显",
+  "zh": "剪影",
+  "project": "street_chase",
+  "example": {
+   "role": "orientation",
+   "skill": "push_in",
+   "args": {
+    "subject": "runner",
+    "azimuth": 165,
+    "elevation": 6,
+    "focal_mm": 35,
+    "from": {
+     "fill": 0.35
+    },
+    "to": {
+     "fill": 0.6
+    }
+   },
+   "range": [
+    0,
+    53
+   ],
+   "generated": true,
+   "max_speed": 50,
+   "id": "MV099_silhouette",
+   "light": [
+    {
+     "kind": "silhouette",
+     "on": "runner"
+    }
+   ]
+  },
+  "expect": {
+   "light_az_abs": [
+    ">=",
+    170
+   ],
+   "ev_min": [
+    "<=",
+    -1
+   ]
+  }
+ },
+ "100": {
+  "status": "ready",
+  "layer": "light",
+  "how": "镜头 JSON 加 \"light\": split，灯在正侧面（90°）、几乎平打，脸一半亮一半暗",
+  "zh": "分割光",
+  "project": "inn_fight",
+  "example": {
+   "id": "MV100_split",
+   "role": "reaction",
+   "skill": "closeup",
+   "args": {
+    "who": "assassin",
+    "at": "event:x1_contact",
+    "focal_mm": 50
+   },
+   "range": [
+    "event:x1_contact",
+    "event:x1_contact+1s"
+   ],
+   "light": [
+    {
+     "kind": "split",
+     "on": "assassin.head"
+    }
+   ]
+  },
+  "expect": {
+   "light_az_abs": [
+    ">=",
+    80
+   ],
+   "light_el": [
+    "<=",
+    15
+   ]
+  }
+ },
+ "101": {
+  "status": "ready",
+  "layer": "light",
+  "how": "镜头 JSON 加 \"light\": key（或 rembrandt），灯在前侧 45°、高 40°，暗面脸颊留一块三角光；可再加 fill 补暗面",
+  "zh": "伦勃朗光",
+  "project": "inn_fight",
+  "example": {
+   "id": "MV101_rembrandt",
+   "role": "reaction",
+   "skill": "closeup",
+   "args": {
+    "who": "assassin",
+    "at": "event:x1_contact",
+    "focal_mm": 50
+   },
+   "range": [
+    "event:x1_contact",
+    "event:x1_contact+1s"
+   ],
+   "light": [
+    {
+     "kind": "rembrandt",
+     "on": "assassin.head"
+    },
+    {
+     "kind": "fill",
+     "on": "assassin.head"
+    }
+   ]
+  },
+  "expect": {
+   "light_az_abs": [
+    "<=",
+    60
+   ],
+   "light_el": [
+    ">=",
+    30
+   ]
+  }
+ },
+ "102": {
+  "status": "ready",
+  "layer": "light",
+  "how": "镜头 JSON 加 \"light\": butterfly，灯在镜头正上方，鼻下一块蝴蝶形阴影",
+  "zh": "蝴蝶光",
+  "project": "inn_fight",
+  "example": {
+   "id": "MV102_butterfly",
+   "role": "reaction",
+   "skill": "closeup",
+   "args": {
+    "who": "assassin",
+    "at": "event:x1_contact",
+    "focal_mm": 50
+   },
+   "range": [
+    "event:x1_contact",
+    "event:x1_contact+1s"
+   ],
+   "light": [
+    {
+     "kind": "butterfly",
+     "on": "assassin.head"
+    }
+   ]
+  },
+  "expect": {
+   "light_az_abs": [
+    "<=",
+    5
+   ],
+   "light_el": [
+    ">=",
+    45
+   ]
+  }
+ },
+ "103": {
+  "status": "ready",
+  "layer": "story",
+  "how": "story.json 加 \"light\": {\"preset\": \"golden_hour\"}：太阳 7° 低角度暖光、长影子，所有机位同一个太阳；sun_az 定太阳方位（让它顺着街道才照得进来）",
+  "zh": "黄金时刻",
+  "project": "street_chase",
+  "example": {
+   "light": {
+    "preset": "golden_hour",
+    "sun_az": 60
+   }
+  },
+  "expect": {
+   "sun_el": [
+    "<=",
+    10
+   ],
+   "sky_strength": [
+    ">",
+    0.5
+   ]
+  }
+ },
+ "104": {
+  "status": "ready",
+  "layer": "story",
+  "how": "story.json 加 \"light\": {\"preset\": \"blue_hour\"}：日落后蓝色天光，街灯等实景灯保持暖色全亮",
+  "zh": "蓝调时刻",
+  "project": "street_chase",
+  "example": {
+   "light": {
+    "preset": "blue_hour"
+   }
+  },
+  "expect": {
+   "sun_el": [
+    "<=",
+    5
+   ],
+   "practicals": [
+    ">=",
+    1
+   ]
+  }
+ },
+ "105": {
+  "status": "ready",
+  "layer": "fx",
+  "how": "fx focus：整条镜头焦点锁在一个主体上，fstop 小 = 背景虚得多",
+  "project": "inn_fight",
+  "example": {
+   "id": "MV105_bokeh",
+   "role": "reaction",
+   "skill": "closeup",
+   "args": {
+    "who": "assassin",
+    "at": "event:x1_contact",
+    "focal_mm": 85
+   },
+   "range": [
+    "event:x1_contact",
+    "event:x1_contact+1s"
+   ],
+   "fx": [
+    {
+     "kind": "focus",
+     "on": "assassin.head",
+     "fstop": 1.8
+    }
+   ]
+  },
+  "expect": {
+   "focus_frames": [
+    ">=",
+    1
+   ]
+  },
+  "zh": "焦外虚化 / 浅景深"
+ },
+ "106": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 grade 的 tilt_shift：上下两条虚、中间一条清楚，再加饱和度，像微缩模型；配高处俯拍的 fixed 机位",
+  "zh": "移轴",
+  "project": "street_chase",
+  "example": {
+   "style": "grade",
+   "tilt_shift": 0.7,
+   "focus_y": 0.6,
+   "focus_h": 0.2,
+   "saturation": 0.4
+  }
+ },
+ "107": {
+  "status": "ready",
+  "layer": "story",
+  "how": "story.json 的 \"look\" 加 \"motion_blur\"（快门，2–4 拉出车灯拖线）；配固定机位，只有动的东西拖影",
+  "zh": "长曝光",
+  "project": "street_chase",
+  "example": {
+   "look": {
+    "motion_blur": 2.5
+   }
+  },
+  "expect": {
+   "motion_blur": [
+    ">=",
+    2
+   ]
+  }
+ },
+ "108": {
+  "status": "ready",
+  "layer": "shot",
+  "how": "构图用 follow side（主体清楚、背景横扫）；运动模糊写进视频模型 prompt",
+  "project": "street_chase",
+  "example": {
+   "id": "MV108_panning",
+   "role": "action",
+   "skill": "follow",
+   "args": {
+    "subject": "runner",
+    "mode": "side",
+    "distance": 9,
+    "height": 1.2,
+    "focal_mm": 50
+   },
+   "range": [
+    0,
+    50
+   ],
+   "max_speed": 60
+  },
+  "zh": "追拍 / 摇摄"
+ },
+ "109": {
+  "status": "ready",
+  "layer": "story",
+  "how": "story.json 的 \"look\" 加 \"flare\": \"streaks\"（星芒）或 \"ghosts\"（镜头内反射光斑），只在最亮的灯上出现",
+  "zh": "镜头光晕",
+  "project": "street_chase",
+  "example": {
+   "look": {
+    "flare": "streaks"
+   }
+  },
+  "expect": {
+   "flare": [
+    ">=",
+    1
+   ]
+  }
+ },
+ "110": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 grade 的 fisheye：后期桶形畸变（EEVEE 没有鱼眼镜头）；配 14 mm 左右的短焦近拍才像，焦距 > 24 mm 会给 ⚠",
+  "zh": "鱼眼",
+  "project": "street_chase",
+  "example": {
+   "style": "grade",
+   "fisheye": 0.6
+  }
+ },
+ "111": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 grade 的 aberration：画面边缘的亮处出红蓝错位，中心不变；0.8–1 更明显",
+  "zh": "色差",
+  "project": "street_chase",
+  "example": {
+   "style": "grade",
+   "aberration": 0.6
+  }
+ },
+ "112": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 grade 的 vignette：四角压暗，视线收到中间",
+  "zh": "暗角",
+  "project": "street_chase",
+  "example": {
+   "style": "grade",
+   "vignette": 0.6
+  }
+ },
+ "113": {
+  "status": "ready",
+  "layer": "story",
+  "how": "story.json 加 \"light\": {\"preset\": \"high_key\"}：天光很亮、柔、低反差，整片偏亮；后期可再加 grade high_key",
+  "zh": "高调",
+  "project": "street_chase",
+  "example": {
+   "light": {
+    "preset": "high_key"
+   }
+  },
+  "expect": {
+   "contrast": [
+    "<=",
+    1
+   ],
+   "exposure_shift": [
+    ">=",
+    0.5
+   ]
+  }
+ },
+ "114": {
+  "status": "ready",
+  "layer": "story",
+  "how": "story.json 加 \"light\": {\"preset\": \"low_key\"}：环境光压到 1/5、高反差，再给主角镜头加 key / rim 把脸和轮廓挑出来",
+  "zh": "低调",
+  "project": "street_chase",
+  "example": {
+   "light": {
+    "preset": "low_key"
+   }
+  },
+  "expect": {
+   "contrast": [
+    ">=",
+    6
+   ],
+   "sky_strength": [
+    "<",
+    0.2
+   ]
+  }
+ },
+ "115": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 grade 的 look bw；可以用 from / to 只让一段变黑白（闪回、冲击瞬间）",
+  "zh": "黑白",
+  "project": "street_chase",
+  "example": {
+   "style": "grade",
+   "look": "bw",
+   "from": "event:near_miss_truck-1s",
+   "to": "event:near_miss_truck+1s"
+  }
+ },
+ "116": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 grade 的 look duotone：暗部一种颜色、亮部一种颜色（colors 两个）",
+  "zh": "双色调",
+  "project": "street_chase",
+  "example": {
+   "style": "grade",
+   "look": "duotone",
+   "colors": [
+    "#14213d",
+    "#f2b84b"
+   ]
+  }
+ },
+ "117": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 grade 的 look teal_orange：暗部偏青、肤色和灯偏橙，商业动作片的调子；常和 grain、vignette 一起用",
+  "zh": "青橙色调",
+  "project": "street_chase",
+  "example": {
+   "style": "grade",
+   "look": "teal_orange",
+   "amount": 0.8,
+   "grain": 0.3,
+   "vignette": 0.4
+  }
+ },
+ "118": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 grade 的 grain：按帧变化的胶片颗粒，中间调最明显",
+  "zh": "胶片颗粒",
+  "project": "street_chase",
+  "example": {
+   "style": "grade",
+   "grain": 0.4
+  }
+ },
+ "119": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 grade 的 light_leak：从画面一边漏进一团暖光并随时间漂移；在冷色或青橙调上最明显",
+  "zh": "漏光",
+  "project": "street_chase",
+  "example": {
+   "style": "grade",
+   "light_leak": 0.6,
+   "leak_edge": "left"
+  }
+ },
+ "120": {
+  "status": "ready",
+  "layer": "style",
+  "how": "剪辑风格 transition 的 kind double：两个镜头按固定比例 mix 叠在一起一段时间；with 指定叠哪个镜头（同一故事时刻）",
+  "zh": "二重曝光",
+  "project": "street_chase",
+  "example": {
+   "style": "transition",
+   "at": "event:police_turn1+1.5s",
+   "kind": "double",
+   "with": "R3_runner_door",
+   "mix": 0.4,
+   "frames": 24
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "shot": "A01_opening",
+ "beat": "opening",
+ "role": "orientation",
+ "skill": "push_in",
+ "story": [
+  0.0,
+  77.0
+ ],
+ "screen_frames": 77,
+ "duration": 3.21,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "ℹ",
+   "framing candidate 23/28 (focal=20, az_off=25) clean"
+  ],
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 1.6 m/s (6 km/h; limit 12.0)"
+  ],
+  [
+   "✓",
+   "camera turn max 0°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 3.21 s (story 3.21 s; V2V clip limit 10 s)"
+  ]
+ ],
+ "events": [
+  {
+   "id": "door_open",
+   "kind": "",
+   "story_f": 0,
+   "screen_f": 0.0,
+   "screen_s": 0.0
+  },
+  {
+   "id": "hero_enters",
+   "kind": "walk",
+   "story_f": 0.0,
+   "screen_f": 0.0,
+   "screen_s": 0.0
+  },
+  {
+   "id": "standoff",
+   "kind": "hold",
+   "story_f": 36.4,
+   "screen_f": 36.4,
+   "screen_s": 1.52
+  },
+  {
+   "id": "x1_windup",
+   "kind": "windup",
+   "story_f": 68.2,
+   "screen_f": 68.2,
+   "screen_s": 2.84
+  }
+ ],
+ "axis_side": "L",
+ "screen_dir": "hero left of assassin",
+ "key_frames": [
+  0,
+  38,
+  76
+ ],
+ "versions": {
+  "camera/push_in": "0.3"
+ },
+ "focal": [
+  20,
+  20
+ ]
+}

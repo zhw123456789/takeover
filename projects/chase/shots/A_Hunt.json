@@ -1,0 +1,52 @@
+{
+  "id": "A_Hunt",
+  "role": "anchor",
+  "beat": "Follow the searchlight down to the two cars",
+  "skill": "mount",
+  "args": {
+    "subject": "hawk",
+    "offset": [
+      -6.2,
+      17.7,
+      -9.8
+    ],
+    "aim": [
+      0,
+      1,
+      4.4
+    ],
+    "focal_mm": 21
+  },
+  "range": [
+    12,
+    40
+  ],
+  "max_speed": 36,
+  "must_see": [
+    {
+      "target": "hawk",
+      "at": 23
+    },
+    {
+      "target": "scarlet",
+      "at": 23
+    }
+  ],
+  "light": [
+    {
+      "kind": "rim",
+      "on": "hawk",
+      "color": "#88cdff",
+      "power": 0.32,
+      "soft": 0.32
+    }
+  ],
+  "fx": [
+    {
+      "kind": "roll",
+      "at": 26,
+      "dur_s": 1.1,
+      "amount": -6
+    }
+  ]
+}

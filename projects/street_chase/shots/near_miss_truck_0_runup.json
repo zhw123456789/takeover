@@ -1,0 +1,24 @@
+{
+ "id": "near_miss_truck_0_runup",
+ "beat": "near_miss_truck runner just misses the truck: run-up",
+ "role": "action",
+ "skill": "follow",
+ "args": {
+  "subject": "runner",
+  "side": "L",
+  "mode": "ahead",
+  "distance": 3.0,
+  "ahead": 12,
+  "height": 0.9,
+  "focal_mm": 50,
+  "wipe_by": [
+   "truck"
+  ]
+ },
+ "range": [
+  17,
+  "event:near_miss_truck-3"
+ ],
+ "generated": true,
+ "max_speed": 50
+}

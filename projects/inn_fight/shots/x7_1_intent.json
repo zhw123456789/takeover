@@ -1,0 +1,15 @@
+{
+ "id": "x7_1_intent",
+ "beat": "x7 finishing blow: intent",
+ "role": "intent",
+ "skill": "two_shot",
+ "args": {
+  "side": "L",
+  "pair": "hero,assassin"
+ },
+ "range": [
+  "event:x7_windup-0.4s",
+  "event:x7_contact+2"
+ ],
+ "generated": true
+}

@@ -1,0 +1,15 @@
+{
+ "id": "x2_1_intent",
+ "beat": "x2 slash_side→duck: intent",
+ "role": "intent",
+ "skill": "two_shot",
+ "args": {
+  "side": "L",
+  "pair": "hero,assassin"
+ },
+ "range": [
+  "event:x2_windup-0.4s",
+  "event:x2_contact+2"
+ ],
+ "generated": true
+}

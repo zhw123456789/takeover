@@ -1,0 +1,14 @@
+{
+ "id": "M01_master",
+ "beat": "anchor wide 1/2",
+ "role": "anchor",
+ "skill": "master_wide",
+ "args": {
+  "side": "L"
+ },
+ "range": [
+  0,
+  192
+ ],
+ "generated": true
+}

@@ -1,0 +1,56 @@
+{
+  "id": "G_Walls",
+  "role": "anchor",
+  "beat": "Compress the street until the trucks become walls",
+  "skill": "mount",
+  "args": {
+    "subject": "scarlet",
+    "offset": [
+      -2.2,
+      6.4,
+      -7.2
+    ],
+    "aim": [
+      0,
+      0.92,
+      6.6
+    ],
+    "focal_mm": 20
+  },
+  "range": [
+    145,
+    191
+  ],
+  "max_speed": 36,
+  "must_see": [
+    {
+      "target": "amber",
+      "at": 174
+    },
+    {
+      "target": "ice",
+      "at": 174
+    },
+    {
+      "target": "scarlet",
+      "at": 174
+    }
+  ],
+  "light": [
+    {
+      "kind": "rim",
+      "on": "scarlet",
+      "color": "#88cdff",
+      "power": 0.31,
+      "soft": 0.32
+    }
+  ],
+  "fx": [
+    {
+      "kind": "dolly_zoom",
+      "at": 146,
+      "dur_s": 1.8,
+      "amount": 1.56
+    }
+  ]
+}

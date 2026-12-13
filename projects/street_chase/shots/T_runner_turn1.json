@@ -1,0 +1,22 @@
+{
+ "id": "T_runner_turn1",
+ "beat": "runner takes the corner",
+ "role": "action",
+ "skill": "follow",
+ "args": {
+  "subject": "runner",
+  "mode": "pan",
+  "distance": 14,
+  "height": 1.2,
+  "focal_mm": 40,
+  "side": "L"
+ },
+ "range": [
+  "event:runner_turn1-1.2s",
+  "event:runner_turn1+1.0s"
+ ],
+ "generated": true,
+ "max_turn": 100,
+ "shows_turn": true,
+ "max_speed": 50
+}

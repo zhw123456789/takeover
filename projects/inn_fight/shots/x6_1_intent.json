@@ -1,0 +1,15 @@
+{
+ "id": "x6_1_intent",
+ "beat": "x6 slash_high→parry_high: intent",
+ "role": "intent",
+ "skill": "two_shot",
+ "args": {
+  "side": "L",
+  "pair": "assassin,hero"
+ },
+ "range": [
+  "event:x6_windup-0.4s",
+  "event:x6_contact+2"
+ ],
+ "generated": true
+}

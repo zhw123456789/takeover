@@ -1,0 +1,65 @@
+{
+  "id": "M_Lock",
+  "role": "action",
+  "beat": "Still under the searchlight",
+  "skill": "mount",
+  "args": {
+    "subject": "scarlet",
+    "offset": [
+      -1.85,
+      0.45,
+      5.8
+    ],
+    "aim": [
+      0,
+      3.12,
+      -2
+    ],
+    "focal_mm": 18,
+    "roll": -5
+  },
+  "range": [
+    265,
+    312
+  ],
+  "max_speed": 36,
+  "must_see": [
+    {
+      "target": "scarlet",
+      "at": 292
+    },
+    {
+      "target": "hawk",
+      "at": 292
+    }
+  ],
+  "light": [
+    {
+      "kind": "rim",
+      "on": "scarlet",
+      "color": "#88cdff",
+      "power": 0.58,
+      "soft": 0.32
+    },
+    {
+      "kind": "rim",
+      "on": "hawk",
+      "color": "#88cdff",
+      "power": 0.32,
+      "soft": 0.32
+    }
+  ],
+  "fx": [
+    {
+      "kind": "handheld",
+      "amount": 0.12,
+      "seed": 4
+    },
+    {
+      "kind": "roll",
+      "at": 282,
+      "dur_s": 1.28,
+      "amount": 5
+    }
+  ]
+}

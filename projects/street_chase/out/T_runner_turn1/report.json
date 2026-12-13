@@ -1,0 +1,59 @@
+{
+ "shot": "T_runner_turn1",
+ "beat": "runner takes the corner",
+ "role": "action",
+ "skill": "follow",
+ "story": [
+  105.2,
+  158.0
+ ],
+ "screen_frames": 53,
+ "duration": 2.21,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "ℹ",
+   "framing candidate 1/18 (dist=14, sgn=1, mode=pan) clean"
+  ],
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 0.0 m/s (0 km/h; limit 50)"
+  ],
+  [
+   "✓",
+   "camera turn max 51°/s (limit 100)"
+  ],
+  [
+   "✓",
+   "screen duration 2.21 s (story 2.20 s; V2V clip limit 10 s)"
+  ]
+ ],
+ "events": [
+  {
+   "id": "runner_turn1",
+   "kind": "turn",
+   "story_f": 134,
+   "screen_f": 28.8,
+   "screen_s": 1.2
+  }
+ ],
+ "axis_side": "L",
+ "screen_dir": "R→L",
+ "key_frames": [
+  0,
+  26,
+  52
+ ],
+ "versions": {
+  "camera/follow": "0.3"
+ },
+ "focal": [
+  40,
+  40
+ ]
+}

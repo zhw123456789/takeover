@@ -1,0 +1,15 @@
+{
+ "id": "x1_1_intent",
+ "beat": "x1 first clash: intent",
+ "role": "intent",
+ "skill": "two_shot",
+ "args": {
+  "side": "L",
+  "pair": "assassin,hero"
+ },
+ "range": [
+  "event:x1_windup-0.4s",
+  "event:x1_contact+2"
+ ],
+ "generated": true
+}

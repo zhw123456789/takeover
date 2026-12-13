@@ -1,0 +1,70 @@
+{
+ "shot": "x3_1_intent",
+ "beat": "x3 near miss: intent",
+ "role": "intent",
+ "skill": "two_shot",
+ "story": [
+  107.6,
+  138.2
+ ],
+ "screen_frames": 31,
+ "duration": 1.29,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "ℹ",
+   "framing candidate 58/62 (focal=20, az_off=30, elev=65) clean"
+  ],
+  [
+   "✓",
+   "hero.chest at event:x3_contact-0.5s visible (screen f17, x +0.04 y +0.09)"
+  ],
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 1.1 m/s (4 km/h; limit 12.0)"
+  ],
+  [
+   "✓",
+   "camera turn max 0°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 1.29 s (story 1.27 s; V2V clip limit 10 s)"
+  ]
+ ],
+ "events": [
+  {
+   "id": "x3_windup",
+   "kind": "windup",
+   "story_f": 117.2,
+   "screen_f": 9.6,
+   "screen_s": 0.4
+  },
+  {
+   "id": "x3_contact",
+   "kind": "contact",
+   "story_f": 136.2,
+   "screen_f": 28.6,
+   "screen_s": 1.19
+  }
+ ],
+ "axis_side": "R",
+ "screen_dir": "hero right of assassin",
+ "key_frames": [
+  0,
+  29,
+  30
+ ],
+ "versions": {
+  "camera/two_shot": "0.3"
+ },
+ "focal": [
+  20,
+  20
+ ]
+}

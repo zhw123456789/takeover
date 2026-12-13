@@ -1,0 +1,16 @@
+{
+ "id": "x6_3_react",
+ "beat": "x6 slash_high→parry_high: reaction",
+ "role": "reaction",
+ "skill": "closeup",
+ "args": {
+  "who": "hero",
+  "at": "event:x6_contact",
+  "side": "L"
+ },
+ "range": [
+  "event:x6_contact",
+  "event:x6_contact+0.8s"
+ ],
+ "generated": true
+}

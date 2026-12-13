@@ -1,0 +1,16 @@
+{
+ "id": "H_standoff",
+ "beat": "hold: standoff",
+ "role": "intent",
+ "skill": "orbit",
+ "args": {
+  "side": "L",
+  "sweep": 35,
+  "focal_mm": 35
+ },
+ "range": [
+  "event:standoff",
+  "event:standoff+29"
+ ],
+ "generated": true
+}

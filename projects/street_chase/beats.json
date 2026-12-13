@@ -1,0 +1,99 @@
+{
+ "title": "夜街追捕",
+ "skill": "vehicles",
+ "cards": [
+  {
+   "kind": "start",
+   "params": {
+    "runner": "runner",
+    "police": "police",
+    "start": [
+     -1.8,
+     -5
+    ],
+    "heading": [
+     0,
+     1
+    ],
+    "end_s": 12.0,
+    "runner_color": "#b8bcc4",
+    "runner_kind": "car",
+    "police_color": "#eeeeee",
+    "gap": [
+     [
+      0,
+      1.9
+     ],
+     [
+      0.2,
+      1.9
+     ],
+     [
+      2.7,
+      2.2
+     ],
+     [
+      8.4,
+      2.2
+     ],
+     [
+      12,
+      1.5
+     ]
+    ],
+    "corner_r": 14,
+    "v0": 24,
+    "v_max": 32,
+    "grip_g": 1.05,
+    "accel": 4.5,
+    "brake": 8.5,
+    "tempo0": "快",
+    "run_out_to": -125
+   },
+   "tempo": "快",
+   "text": "逃车沿大道狂奔，警车紧追",
+   "id": "b01",
+   "locked": false,
+   "climax": false,
+   "source": "推断"
+  },
+  {
+   "kind": "near_miss",
+   "params": {
+    "vid": "truck",
+    "kind_zh": "truck",
+    "side": "R",
+    "color": "#7a6a50",
+    "v0": 14,
+    "route": [
+     [
+      -110,
+      61.8
+     ],
+     [
+      110,
+      61.8
+     ]
+    ]
+   },
+   "tempo": "中",
+   "text": "直行过路口，卡车从右边横穿，擦身而过",
+   "id": "b02",
+   "locked": false,
+   "climax": false,
+   "source": "推断"
+  },
+  {
+   "kind": "turn",
+   "params": {
+    "dir": "R"
+   },
+   "tempo": "中",
+   "text": "下个路口右转",
+   "id": "b03",
+   "locked": false,
+   "climax": false,
+   "source": "推断"
+  }
+ ]
+}

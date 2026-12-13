@@ -1,0 +1,59 @@
+{
+ "shot": "F_Blues",
+ "beat": "Police lights rush the lens",
+ "role": "action",
+ "skill": "mount",
+ "story": [
+  121.0,
+  145.0
+ ],
+ "screen_frames": 24,
+ "duration": 1.0,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "✓",
+   "patrol.roof at 134 visible (screen f13, x -0.08 y +0.38)"
+  ],
+  [
+   "✓",
+   "rim light on patrol: 145° right of the lens line, 25° up, 7.4 m, 7610 W (screen f12)"
+  ],
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 27.1 m/s (97 km/h; limit 36)"
+  ],
+  [
+   "✓",
+   "camera turn max 3°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 1.00 s (story 1.00 s; V2V clip limit 10 s)"
+  ],
+  [
+   "ℹ",
+   "rigidly mounted on patrol (custom); collision with patrol is expected"
+  ]
+ ],
+ "events": [],
+ "axis_side": "R",
+ "screen_dir": "L→R",
+ "key_frames": [
+  0,
+  12,
+  23
+ ],
+ "versions": {
+  "camera/mount": "0.2"
+ },
+ "focal": [
+  33,
+  33
+ ]
+}

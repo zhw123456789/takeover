@@ -1,0 +1,84 @@
+{
+ "title": "夜街追捕",
+ "scene": "scenes/street/scene.json",
+ "skill": "vehicles",
+ "spec": {
+  "end_s": 12.0,
+  "axis": [
+   "runner",
+   "police"
+  ],
+  "vehicles": {
+   "runner": {
+    "kind": "car",
+    "color": "#b8bcc4",
+    "route": [
+     [
+      -1.8,
+      -5
+     ],
+     [
+      -1.8,
+      128.2
+     ],
+     [
+      -125,
+      128.2
+     ]
+    ],
+    "corner_r": 14,
+    "v0": 24,
+    "v_max": 32,
+    "grip_g": 1.05,
+    "accel": 4.5,
+    "brake": 8.5
+   },
+   "police": {
+    "kind": "police",
+    "color": "#eeeeee",
+    "follow": "runner",
+    "gap": [
+     [
+      0,
+      1.9
+     ],
+     [
+      0.2,
+      1.9
+     ],
+     [
+      2.7,
+      2.2
+     ],
+     [
+      8.4,
+      2.2
+     ],
+     [
+      12,
+      1.5
+     ]
+    ]
+   },
+   "truck": {
+    "kind": "truck",
+    "color": "#7a6a50",
+    "route": [
+     [
+      -110,
+      61.8
+     ],
+     [
+      110,
+      61.8
+     ]
+    ],
+    "v0": 14,
+    "near_miss": [
+     "runner",
+     "police"
+    ]
+   }
+  }
+ }
+}

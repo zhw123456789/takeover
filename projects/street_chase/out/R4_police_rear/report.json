@@ -1,0 +1,51 @@
+{
+ "shot": "R4_police_rear",
+ "beat": "rig: rear on police",
+ "role": "intent",
+ "skill": "mount",
+ "story": [
+  202.0,
+  288.0
+ ],
+ "screen_frames": 86,
+ "duration": 3.58,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 31.7 m/s (114 km/h; limit 60)"
+  ],
+  [
+   "✓",
+   "camera turn max 53°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 3.58 s (story 3.58 s; V2V clip limit 10 s)"
+  ],
+  [
+   "ℹ",
+   "rigidly mounted on police (rear); collision with police is expected"
+  ]
+ ],
+ "events": [],
+ "axis_side": "L",
+ "screen_dir": "toward/away",
+ "key_frames": [
+  0,
+  43,
+  85
+ ],
+ "versions": {
+  "camera/mount": "0.2"
+ },
+ "focal": [
+  28,
+  28
+ ]
+}

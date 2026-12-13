@@ -1,0 +1,16 @@
+{
+ "id": "near_miss_truck_1_intent",
+ "beat": "near_miss_truck runner just misses the truck: intent (driver's view)",
+ "role": "intent",
+ "skill": "mount",
+ "args": {
+  "subject": "runner",
+  "preset": "hood"
+ },
+ "range": [
+  "event:near_miss_truck-2.0s",
+  "event:near_miss_truck+0.3s"
+ ],
+ "generated": true,
+ "max_speed": 50
+}

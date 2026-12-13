@@ -1,0 +1,658 @@
+{
+ "fps": 24,
+ "total_frames": 360,
+ "segments": [
+  {
+   "shot": "A_Rush",
+   "in": 0,
+   "out": 12,
+   "why": "Tyre and tail light at street level",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ],
+   "screen_frames": 12,
+   "screen_s": 0.5,
+   "role": "action",
+   "skill": "mount",
+   "axis_side": "R",
+   "screen_dir": "L→R",
+   "start_s": 0.0,
+   "shows_turn": false,
+   "cam": [
+    -1.6739,
+    0.2803,
+    -28.0164
+   ],
+   "look": [
+    -0.7647,
+    0.5639,
+    -25.6089
+   ],
+   "focal": 25,
+   "flags": []
+  },
+  {
+   "shot": "A_Hunt",
+   "in": 12,
+   "out": 40,
+   "why": "Follow the searchlight down to the two cars",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ],
+   "screen_frames": 28,
+   "screen_s": 1.17,
+   "role": "anchor",
+   "skill": "mount",
+   "axis_side": "R",
+   "screen_dir": "L→R",
+   "start_s": 0.5,
+   "shows_turn": false,
+   "cam": [
+    -6.2,
+    34.4229,
+    -38.347
+   ],
+   "look": [
+    0.0,
+    17.7229,
+    -24.147
+   ],
+   "focal": 21,
+   "flags": []
+  },
+  {
+   "shot": "B_Eyes",
+   "in": 40,
+   "out": 55,
+   "why": "The driver holds his line",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ],
+   "screen_frames": 15,
+   "screen_s": 0.62,
+   "role": "reaction",
+   "skill": "mount",
+   "axis_side": "R",
+   "screen_dir": "scarlet right of patrol",
+   "start_s": 1.67,
+   "shows_turn": false,
+   "cam": [
+    -0.391,
+    1.4824,
+    23.1234
+   ],
+   "look": [
+    0.3679,
+    1.5198,
+    21.9636
+   ],
+   "focal": 57,
+   "flags": []
+  },
+  {
+   "shot": "C_Close",
+   "in": 55.0,
+   "out": 78.0,
+   "style": "split",
+   "why": "two-up 1/1: PURSUIT | PASS, same story frame",
+   "split": {
+    "shots": [
+     "C_Close",
+     "C_Reverse__S2s1"
+    ],
+    "layout": "lr",
+    "labels": [
+     "PURSUIT",
+     "PASS"
+    ],
+    "pip_corner": "br",
+    "pip_scale": 0.33,
+    "by": 2,
+    "phase": 1,
+    "enter": null,
+    "exit": null,
+    "tf": 5
+   },
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ],
+   "screen_frames": 23,
+   "screen_s": 0.96,
+   "role": "intent",
+   "skill": "mount",
+   "axis_side": "L",
+   "screen_dir": null,
+   "start_s": 2.29,
+   "shows_turn": false,
+   "cam": [
+    0.64,
+    2.0514,
+    28.115
+   ],
+   "look": [
+    -0.0593,
+    0.9384,
+    46.015
+   ],
+   "focal": 49,
+   "flags": []
+  },
+  {
+   "shot": "D_Thread",
+   "in": 78,
+   "out": 94,
+   "why": "The second near miss",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ],
+   "screen_frames": 16,
+   "screen_s": 0.67,
+   "role": "action",
+   "skill": "mount",
+   "axis_side": "R",
+   "screen_dir": "L→R",
+   "start_s": 3.25,
+   "shows_turn": false,
+   "cam": [
+    -5.2926,
+    6.9506,
+    69.2
+   ],
+   "look": [
+    1.143,
+    0.8403,
+    67.0329
+   ],
+   "focal": 22,
+   "flags": []
+  },
+  {
+   "shot": "E_Flinch",
+   "in": 94,
+   "out": 121,
+   "why": "The crowd recoils behind two wipes of traffic",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ],
+   "screen_frames": 27,
+   "screen_s": 1.12,
+   "role": "reaction",
+   "skill": "fixed",
+   "axis_side": "R",
+   "screen_dir": "L→R",
+   "start_s": 3.92,
+   "shows_turn": false,
+   "cam": [
+    -4.1582,
+    1.2235,
+    84.015
+   ],
+   "look": [
+    8,
+    1.1,
+    84.3
+   ],
+   "focal": 67,
+   "flags": []
+  },
+  {
+   "shot": "F_Blues",
+   "in": 121,
+   "out": 145,
+   "why": "Police lights rush the lens",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ],
+   "screen_frames": 24,
+   "screen_s": 1.0,
+   "role": "action",
+   "skill": "mount",
+   "axis_side": "R",
+   "screen_dir": "L→R",
+   "start_s": 5.04,
+   "shows_turn": false,
+   "cam": [
+    -3.5233,
+    1.0612,
+    105.6935
+   ],
+   "look": [
+    -1.267,
+    1.0086,
+    100.9448
+   ],
+   "focal": 33,
+   "flags": []
+  },
+  {
+   "shot": "G_Walls",
+   "in": 145,
+   "out": 191,
+   "why": "Compress the street until the trucks become walls",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ],
+   "screen_frames": 46,
+   "screen_s": 1.92,
+   "role": "anchor",
+   "skill": "mount",
+   "axis_side": "R",
+   "screen_dir": "L→R",
+   "start_s": 6.04,
+   "shows_turn": false,
+   "cam": [
+    -2.8331,
+    7.977,
+    146.8287
+   ],
+   "look": [
+    0.0,
+    0.92,
+    164.6
+   ],
+   "focal": 25.76,
+   "flags": []
+  },
+  {
+   "shot": "H_Line",
+   "in": 191,
+   "out": 207,
+   "why": "Snap into the only gap",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ],
+   "screen_frames": 16,
+   "screen_s": 0.67,
+   "role": "intent",
+   "skill": "mount",
+   "axis_side": "L",
+   "screen_dir": null,
+   "start_s": 7.96,
+   "shows_turn": false,
+   "cam": [
+    0.36,
+    1.4629,
+    192.395
+   ],
+   "look": [
+    -0.0141,
+    1.4189,
+    204.875
+   ],
+   "focal": 38.25,
+   "flags": []
+  },
+  {
+   "shot": "I_Choice__S4r",
+   "in": 207.0,
+   "out": 222.0,
+   "style": "split",
+   "why": "two-up 1/1: GAP | DRIVER, same story frame · speed ramp ×4 on event:mirror_L",
+   "split": {
+    "shots": [
+     "I_Choice__S4r",
+     "I_Face__S4r"
+    ],
+    "layout": "lr",
+    "labels": [
+     "GAP",
+     "DRIVER"
+    ],
+    "pip_corner": "br",
+    "pip_scale": 0.33,
+    "by": 3,
+    "phase": 1,
+    "enter": "slide",
+    "exit": "slide",
+    "tf": 4
+   },
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ],
+   "screen_frames": 32,
+   "screen_s": 1.33,
+   "role": "action",
+   "skill": "mount",
+   "axis_side": "R",
+   "screen_dir": "L→R",
+   "start_s": 8.62,
+   "shows_turn": false,
+   "cam": [
+    -0.85,
+    9.4,
+    205.4782
+   ],
+   "look": [
+    0.0,
+    0.65,
+    212.9282
+   ],
+   "focal": 25,
+   "flags": []
+  },
+  {
+   "shot": "J_Shear__S4r",
+   "in": 222.0,
+   "out": 229.0,
+   "why": "sync cut: in on event:mirror_L itself · speed ramp ×4 on event:mirror_L",
+   "style": "event_sync_cut",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ],
+   "screen_frames": 28,
+   "screen_s": 1.17,
+   "role": "action",
+   "skill": "mount",
+   "axis_side": "R",
+   "screen_dir": "L→R",
+   "start_s": 9.96,
+   "shows_turn": false,
+   "cam": [
+    -0.062,
+    2.0019,
+    220.2492
+   ],
+   "look": [
+    1.3684,
+    1.1629,
+    223.0128
+   ],
+   "focal": 30,
+   "flags": []
+  },
+  {
+   "shot": "K_Fire__S4r",
+   "in": 229,
+   "out": 245,
+   "why": "Break out under the sparks · speed ramp ×4 on event:mirror_L",
+   "style": "speed_ramp",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ],
+   "screen_frames": 26,
+   "screen_s": 1.08,
+   "role": "reaction",
+   "skill": "mount",
+   "axis_side": "R",
+   "screen_dir": "L→R",
+   "start_s": 11.12,
+   "shows_turn": false,
+   "cam": [
+    -0.3357,
+    1.1943,
+    241.1751
+   ],
+   "look": [
+    0.1651,
+    1.1469,
+    235.8295
+   ],
+   "focal": 33,
+   "flags": []
+  },
+  {
+   "shot": "L_Brake",
+   "in": 245,
+   "out": 265,
+   "why": "The patrol car falls away",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ],
+   "screen_frames": 20,
+   "screen_s": 0.83,
+   "role": "anchor",
+   "skill": "mount",
+   "axis_side": "R",
+   "screen_dir": null,
+   "start_s": 12.21,
+   "shows_turn": false,
+   "cam": [
+    -2.98,
+    6.1,
+    233.6
+   ],
+   "look": [
+    -0.63,
+    0.85,
+    223.95
+   ],
+   "focal": 37,
+   "flags": []
+  },
+  {
+   "shot": "M_Lock",
+   "in": 265,
+   "out": 312,
+   "why": "Still under the searchlight",
+   "transitions": [
+    {
+     "by": 5,
+     "kind": "fade",
+     "where": "end",
+     "c": 312,
+     "n": 9,
+     "dir": null,
+     "center": null,
+     "mix": null,
+     "with": null,
+     "side": "out",
+     "other": null,
+     "frames": [
+      [
+       38,
+       null,
+       0,
+       0.5,
+       0.5
+      ],
+      [
+       39,
+       null,
+       1,
+       0.5,
+       0.5
+      ],
+      [
+       40,
+       null,
+       2,
+       0.5,
+       0.5
+      ],
+      [
+       41,
+       null,
+       3,
+       0.5,
+       0.5
+      ],
+      [
+       42,
+       null,
+       4,
+       0.5,
+       0.5
+      ],
+      [
+       43,
+       null,
+       5,
+       0.5,
+       0.5
+      ],
+      [
+       44,
+       null,
+       6,
+       0.5,
+       0.5
+      ],
+      [
+       45,
+       null,
+       7,
+       0.5,
+       0.5
+      ],
+      [
+       46,
+       null,
+       8,
+       0.5,
+       0.5
+      ]
+     ]
+    }
+   ],
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ],
+   "screen_frames": 47,
+   "screen_s": 1.96,
+   "role": "action",
+   "skill": "mount",
+   "axis_side": "R",
+   "screen_dir": "L→R",
+   "start_s": 13.04,
+   "shows_turn": false,
+   "cam": [
+    -1.854,
+    0.4487,
+    299.9222
+   ],
+   "look": [
+    -0.0104,
+    3.1141,
+    292.1371
+   ],
+   "focal": 18,
+   "flags": []
+  }
+ ]
+}

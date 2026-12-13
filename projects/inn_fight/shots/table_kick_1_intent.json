@@ -1,0 +1,14 @@
+{
+ "id": "table_kick_1_intent",
+ "beat": "table_kick table_kick: intent",
+ "role": "intent",
+ "skill": "two_shot",
+ "args": {
+  "side": "L"
+ },
+ "range": [
+  "event:table_kick-1.0s",
+  "event:table_kick+2"
+ ],
+ "generated": true
+}

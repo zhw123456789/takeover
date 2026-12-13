@@ -1,0 +1,90 @@
+{
+  "generated": false,
+  "target_asl": 1.07,
+  "segments": [
+    {
+      "shot": "A_Rush",
+      "in": 0,
+      "out": 12,
+      "why": "Tyre and tail light at street level"
+    },
+    {
+      "shot": "A_Hunt",
+      "in": 12,
+      "out": 40,
+      "why": "Follow the searchlight down to the two cars"
+    },
+    {
+      "shot": "B_Eyes",
+      "in": 40,
+      "out": 55,
+      "why": "The driver holds his line"
+    },
+    {
+      "shot": "C_Close",
+      "in": 55,
+      "out": 78,
+      "why": "Through the police windscreen"
+    },
+    {
+      "shot": "D_Thread",
+      "in": 78,
+      "out": 94,
+      "why": "The second near miss"
+    },
+    {
+      "shot": "E_Flinch",
+      "in": 94,
+      "out": 121,
+      "why": "The crowd recoils behind two wipes of traffic"
+    },
+    {
+      "shot": "F_Blues",
+      "in": 121,
+      "out": 145,
+      "why": "Police lights rush the lens"
+    },
+    {
+      "shot": "G_Walls",
+      "in": 145,
+      "out": 191,
+      "why": "Compress the street until the trucks become walls"
+    },
+    {
+      "shot": "H_Line",
+      "in": 191,
+      "out": 207,
+      "why": "Snap into the only gap"
+    },
+    {
+      "shot": "I_Choice",
+      "in": 207,
+      "out": 222,
+      "why": "Watch the slot run out"
+    },
+    {
+      "shot": "J_Shear",
+      "in": 222,
+      "out": 229,
+      "why": "With the left mirror at contact"
+    },
+    {
+      "shot": "K_Fire",
+      "in": 229,
+      "out": 245,
+      "why": "Break out under the sparks"
+    },
+    {
+      "shot": "L_Brake",
+      "in": 245,
+      "out": 265,
+      "why": "The patrol car falls away"
+    },
+    {
+      "shot": "M_Lock",
+      "in": 265,
+      "out": 312,
+      "why": "Still under the searchlight"
+    }
+  ]
+}

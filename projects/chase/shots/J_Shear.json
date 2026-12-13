@@ -1,0 +1,49 @@
+{
+  "id": "J_Shear",
+  "role": "action",
+  "beat": "With the left mirror at contact",
+  "skill": "mount",
+  "args": {
+    "subject": "scarlet",
+    "offset": [
+      -0.065,
+      2,
+      -2.44
+    ],
+    "aim": [
+      1.38,
+      1.17,
+      0.34
+    ],
+    "focal_mm": 30,
+    "roll": -5
+  },
+  "range": [
+    222,
+    229
+  ],
+  "max_speed": 36,
+  "must_see": [],
+  "light": [
+    {
+      "kind": "rim",
+      "on": "scarlet.driver",
+      "color": "#88cdff",
+      "power": 0.42,
+      "soft": 0.32
+    }
+  ],
+  "fx": [
+    {
+      "kind": "handheld",
+      "amount": 0.36,
+      "seed": 1
+    },
+    {
+      "kind": "roll",
+      "at": 224,
+      "dur_s": 0.2,
+      "amount": -7
+    }
+  ]
+}

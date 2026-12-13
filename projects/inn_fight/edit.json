@@ -1,0 +1,102 @@
+{
+ "generated": true,
+ "target_asl": 1.6,
+ "segments": [
+  {
+   "shot": "A01_opening",
+   "in": 0.0,
+   "out": 58.6,
+   "why": "opening: who and where (held through: too short to cut)"
+  },
+  {
+   "shot": "M01_master",
+   "in": 58.6,
+   "out": 73.2,
+   "why": "anchor instead of x1_1_intent (it crossed the line)"
+  },
+  {
+   "shot": "x1_2_action",
+   "in": 73.2,
+   "out": 85.6,
+   "why": "action: cut on action into the hit"
+  },
+  {
+   "shot": "M01_master",
+   "in": 85.6,
+   "out": 132.2,
+   "why": "anchor between beats (starts earlier: too short to cut)"
+  },
+  {
+   "shot": "x3_2_action",
+   "in": 132.2,
+   "out": 144.6,
+   "why": "action: cut on action into the hit"
+  },
+  {
+   "shot": "M01_master",
+   "in": 144.6,
+   "out": 163.0,
+   "why": "anchor between beats (starts earlier: too short to cut)"
+  },
+  {
+   "shot": "table_kick_0_runup",
+   "in": 163.0,
+   "out": 195.2,
+   "why": "run-up: carry the energy in (held through: too short to cut)"
+  },
+  {
+   "shot": "table_kick_2_action",
+   "in": 195.2,
+   "out": 207.6,
+   "why": "action: cut on action into the hit"
+  },
+  {
+   "shot": "M02_master",
+   "in": 207.6,
+   "out": 225.2,
+   "why": "anchor instead of x5_1_intent (jump cut)"
+  },
+  {
+   "shot": "x5_2_action",
+   "in": 225.2,
+   "out": 237.6,
+   "why": "action: cut on action into the hit"
+  },
+  {
+   "shot": "x5_3_react",
+   "in": 237.6,
+   "out": 248.4,
+   "why": "reaction: let it land"
+  },
+  {
+   "shot": "M02_master",
+   "in": 248.4,
+   "out": 281.2,
+   "why": "anchor between beats (starts earlier: too short to cut)"
+  },
+  {
+   "shot": "x7_1_intent",
+   "in": 281.2,
+   "out": 305.8,
+   "why": "intent: show what's about to happen"
+  },
+  {
+   "shot": "x7_2_action",
+   "in": 305.8,
+   "out": 318.2,
+   "why": "action: cut on action into the hit"
+  },
+  {
+   "shot": "x7_3_react",
+   "in": 318.2,
+   "out": 329.0,
+   "why": "reaction: let it land"
+  },
+  {
+   "shot": "M02_master",
+   "in": 329.0,
+   "out": 360,
+   "why": "anchor: the aftermath"
+  }
+ ]
+}

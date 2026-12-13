@@ -1,0 +1,105 @@
+{
+ "shot": "E_Flinch",
+ "beat": "The crowd recoils behind two wipes of traffic",
+ "role": "reaction",
+ "skill": "fixed",
+ "story": [
+  94.0,
+  121.0
+ ],
+ "screen_frames": 27,
+ "duration": 1.12,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "✓",
+   "runner.head at 110 visible (screen f16, x -0.51 y +0.41)"
+  ],
+  [
+   "✓",
+   "friend.head at 110 visible (screen f16, x -0.01 y +0.30)"
+  ],
+  [
+   "✓",
+   "commuter.head at 110 visible (screen f16, x +0.50 y +0.35)"
+  ],
+  [
+   "✓",
+   "focus on friend.head (start): friend.head in frame x -0.01 y +0.29 (screen f0, focus 13.18 m at f/3.5)"
+  ],
+  [
+   "✓",
+   "focus on friend.head (middle): friend.head in frame x -0.01 y +0.29 (screen f13, focus 12.54 m at f/3.5)"
+  ],
+  [
+   "✓",
+   "focus on friend.head (end): friend.head in frame x -0.00 y +0.32 (screen f26, focus 12.01 m at f/3.5)"
+  ],
+  [
+   "✓",
+   "key light on friend: 45° left of the lens line, 40° up, 5.0 m, 2240 W (screen f13)"
+  ],
+  [
+   "✓",
+   "rim light on runner: 145° right of the lens line, 25° up, 2.8 m, 1076 W (screen f13)"
+  ],
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 1.6 m/s (6 km/h; limit 36)"
+  ],
+  [
+   "✓",
+   "camera turn max 0°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 1.12 s (story 1.12 s; V2V clip limit 10 s)"
+  ],
+  [
+   "ℹ",
+   "hand-placed camera 13 m from its look point, drift 0°"
+  ]
+ ],
+ "events": [
+  {
+   "id": "runner_pass",
+   "kind": "pass",
+   "story_f": 101,
+   "screen_f": 7.0,
+   "screen_s": 0.29
+  },
+  {
+   "id": "friend_pass",
+   "kind": "pass",
+   "story_f": 102,
+   "screen_f": 8.0,
+   "screen_s": 0.33
+  },
+  {
+   "id": "commuter_pass",
+   "kind": "pass",
+   "story_f": 120,
+   "screen_f": 26.0,
+   "screen_s": 1.08
+  }
+ ],
+ "axis_side": "R",
+ "screen_dir": "L→R",
+ "key_frames": [
+  0,
+  13,
+  26
+ ],
+ "versions": {
+  "camera/fixed": "0.1"
+ },
+ "focal": [
+  67,
+  67
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "table_kick_0_runup",
+ "beat": "table_kick table_kick: run-up",
+ "role": "action",
+ "skill": "follow",
+ "args": {
+  "subject": "hero",
+  "side": "L",
+  "mode": "pan",
+  "distance": 4.5,
+  "focal_mm": 28
+ },
+ "range": [
+  163,
+  "event:table_kick-3"
+ ],
+ "generated": true
+}

@@ -1,0 +1,49 @@
+{
+  "id": "F_Blues",
+  "role": "action",
+  "beat": "Police lights rush the lens",
+  "skill": "mount",
+  "args": {
+    "subject": "patrol",
+    "offset": [
+      -2.31,
+      1.05,
+      5.42
+    ],
+    "aim": [
+      0,
+      0.98,
+      0.7
+    ],
+    "focal_mm": 33,
+    "roll": 4
+  },
+  "range": [
+    121,
+    145
+  ],
+  "max_speed": 36,
+  "must_see": [
+    {
+      "target": "patrol",
+      "at": 134,
+      "part": "roof"
+    }
+  ],
+  "light": [
+    {
+      "kind": "rim",
+      "on": "patrol",
+      "color": "#88cdff",
+      "power": 0.55,
+      "soft": 0.32
+    }
+  ],
+  "fx": [
+    {
+      "kind": "handheld",
+      "amount": 0.55,
+      "seed": 2
+    }
+  ]
+}

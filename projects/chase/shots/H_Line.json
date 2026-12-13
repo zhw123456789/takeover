@@ -1,0 +1,53 @@
+{
+  "id": "H_Line",
+  "role": "intent",
+  "beat": "Snap into the only gap",
+  "skill": "mount",
+  "args": {
+    "subject": "scarlet",
+    "offset": [
+      0.36,
+      1.46,
+      -0.48
+    ],
+    "aim": [
+      0,
+      1.43,
+      12
+    ],
+    "focal_mm": 24,
+    "shake": 0.21
+  },
+  "range": [
+    191,
+    207
+  ],
+  "max_speed": 36,
+  "must_see": [],
+  "light": [
+    {
+      "kind": "key",
+      "on": "amber",
+      "color": "#ffbb78",
+      "power": 0.26,
+      "soft": 0.6,
+      "side": "left"
+    },
+    {
+      "kind": "rim",
+      "on": "ice",
+      "color": "#88cdff",
+      "power": 0.25,
+      "soft": 0.32,
+      "dist_m": 6
+    }
+  ],
+  "fx": [
+    {
+      "kind": "crash_zoom",
+      "at": 194,
+      "dur_s": 0.32,
+      "amount": 1.62
+    }
+  ]
+}

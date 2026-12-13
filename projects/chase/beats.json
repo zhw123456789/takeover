@@ -1,0 +1,105 @@
+{
+  "title": "NEEDLE'S EYE",
+  "skill": "roadside",
+  "cards": [
+    {
+      "kind": "start",
+      "params": {
+        "runner": "scarlet",
+        "police": "patrol",
+        "start": [
+          0,
+          -31
+        ],
+        "heading": [
+          0,
+          1
+        ],
+        "end_s": 13,
+        "runner_color": "#ff1710",
+        "runner_kind": "car",
+        "police_color": "#1455ed",
+        "gap": [
+          [
+            0,
+            0.68
+          ],
+          [
+            13,
+            0.68
+          ]
+        ],
+        "v0": 27,
+        "v_max": 27,
+        "tempo0": "中",
+        "run_out_to": 330
+      },
+      "tempo": "中",
+      "text": "警用直升机的光柱锁定红车，警车逼近。",
+      "id": "b01",
+      "locked": true,
+      "climax": false,
+      "source": "手写"
+    },
+    {
+      "id": "b02",
+      "kind": "straight",
+      "text": "红车擦过薄荷绿和紫色的两辆来车，路边三人抬手闪避。",
+      "tempo": "快",
+      "params": {
+        "events": [
+          "brush_mint",
+          "brush_violet",
+          "friend_pass"
+        ]
+      },
+      "locked": true,
+      "climax": false,
+      "source": "手写"
+    },
+    {
+      "id": "b03",
+      "kind": "straight",
+      "text": "警灯压进后视野，前方两辆货车正合拢。",
+      "tempo": "中",
+      "params": {
+        "events": [
+          "squeeze_in"
+        ]
+      },
+      "locked": true,
+      "climax": false,
+      "source": "手写"
+    },
+    {
+      "id": "b04",
+      "kind": "straight",
+      "text": "红车从两辆货车之间挤过，左镜擦出火星。",
+      "tempo": "快",
+      "params": {
+        "events": [
+          "mirror_L",
+          "squeeze_min"
+        ]
+      },
+      "locked": true,
+      "climax": true,
+      "source": "手写"
+    },
+    {
+      "id": "b05",
+      "kind": "straight",
+      "text": "警车侧滑减速，红车冲出夹缝，光柱仍在。",
+      "tempo": "中",
+      "params": {
+        "events": [
+          "patrol_slide",
+          "squeeze_out"
+        ]
+      },
+      "locked": true,
+      "climax": false,
+      "source": "手写"
+    }
+  ]
+}

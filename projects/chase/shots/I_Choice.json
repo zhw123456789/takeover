@@ -1,0 +1,36 @@
+{
+  "id": "I_Choice",
+  "role": "action",
+  "beat": "Watch the slot run out",
+  "skill": "mount",
+  "args": {
+    "subject": "scarlet",
+    "offset": [
+      -0.85,
+      9.4,
+      -5.3
+    ],
+    "aim": [
+      0,
+      0.65,
+      2.15
+    ],
+    "focal_mm": 25
+  },
+  "range": [
+    207,
+    222
+  ],
+  "max_speed": 36,
+  "must_see": [],
+  "light": [
+    {
+      "kind": "rim",
+      "on": "scarlet",
+      "color": "#88cdff",
+      "power": 0.43,
+      "soft": 0.32
+    }
+  ],
+  "fx": []
+}

@@ -1,0 +1,16 @@
+{
+ "id": "R4_police_rear",
+ "beat": "rig: rear on police",
+ "role": "intent",
+ "skill": "mount",
+ "args": {
+  "subject": "police",
+  "preset": "rear"
+ },
+ "range": [
+  202,
+  288
+ ],
+ "generated": true,
+ "max_speed": 60
+}

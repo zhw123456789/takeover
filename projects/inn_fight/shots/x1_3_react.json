@@ -1,0 +1,16 @@
+{
+ "id": "x1_3_react",
+ "beat": "x1 first clash: reaction",
+ "role": "reaction",
+ "skill": "closeup",
+ "args": {
+  "who": "hero",
+  "at": "event:x1_contact",
+  "side": "L"
+ },
+ "range": [
+  "event:x1_contact",
+  "event:x1_contact+0.8s"
+ ],
+ "generated": true
+}

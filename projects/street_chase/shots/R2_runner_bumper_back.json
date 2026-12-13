@@ -1,0 +1,16 @@
+{
+ "id": "R2_runner_bumper_back",
+ "beat": "rig: bumper_back on runner",
+ "role": "reaction",
+ "skill": "mount",
+ "args": {
+  "subject": "runner",
+  "preset": "bumper_back"
+ },
+ "range": [
+  101,
+  197
+ ],
+ "generated": true,
+ "max_speed": 60
+}

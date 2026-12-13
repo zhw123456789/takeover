@@ -1,0 +1,16 @@
+{
+ "id": "x2_3_react",
+ "beat": "x2 slash_side→duck: reaction",
+ "role": "reaction",
+ "skill": "closeup",
+ "args": {
+  "who": "hero",
+  "at": "event:x2_contact",
+  "side": "L"
+ },
+ "range": [
+  "event:x2_contact",
+  "event:x2_contact+0.8s"
+ ],
+ "generated": true
+}

@@ -1,0 +1,16 @@
+{
+ "id": "x6_2_action",
+ "beat": "x6 slash_high→parry_high: action",
+ "role": "action",
+ "skill": "moment",
+ "args": {
+  "at": "event:x6_contact",
+  "side": "L",
+  "mode": "ots"
+ },
+ "range": [
+  "event:x6_contact-0.5s",
+  "event:x6_contact+0.4s"
+ ],
+ "generated": true
+}

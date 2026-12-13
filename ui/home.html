@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAKE//OVER · 白模预演工作台</title>
+<link rel="stylesheet" href="/ui/flow.css">
+<link rel="stylesheet" href="/ui/studio.css">
+<link rel="stylesheet" href="/ui/home.css">
+</head>
+<body class="home">
+<header class="topbar">
+  <a class="brand" href="/"><i></i>TAKE//OVER</a>
+  <span class="homeTitle">白模预演工作台</span>
+  <span class="spacer"></span>
+  <a id="new" class="cta" hidden>＋ 新建项目</a>
+</header>
+<main class="library">
+  <section id="showcase" hidden>
+    <div class="monitor">
+      <div id="screen">
+        <video hidden muted playsinline preload="metadata"></video>
+        <canvas width="960" height="540" aria-label="夜间追车，左侧为白模，右侧为 HappyWan 生成画面"></canvas>
+        <span class="tag left">白模预演</span><span class="tag right">HappyWan</span>
+        <div class="divider"><b>‹ ›</b></div>
+        <input id="wipe" type="range" min="0" max="100" value="38" aria-label="白模画面占比">
+      </div>
+      <div class="deck">
+        <button id="toggle" aria-label="播放对比" disabled>▶</button>
+        <output id="time">00:00</output>
+        <input id="seek" type="range" min="0" max="1" step="any" value="0" aria-label="对比视频进度" disabled>
+        <output id="duration"></output>
+        <button id="full" aria-label="全屏对比" title="全屏对比">⛶</button>
+      </div>
+    </div>
+    <div class="description">
+      <small>DIRECTOR'S CUT &nbsp; / &nbsp; 01</small>
+      <h1></h1>
+      <div id="stats"></div>
+      <p>同一场追逐，多个机位。拖动画面中央的分隔线，对照白模走位与生成结果。</p>
+      <div class="chapters" aria-label="跳转至示例片段">
+        <button data-t="2.60"><span>02.60</span>双机分屏 <i>↗</i></button>
+        <button data-t="11.35"><span>11.35</span>穿越车缝 <i>↗</i></button>
+        <button data-t="13.45"><span>13.45</span>追车收尾 <i>↗</i></button>
+      </div>
+      <div class="links"><a class="cta" href="/cut?p=chase">打开剪辑台 →</a><a href="/build?p=chase">查看走位</a></div>
+    </div>
+  </section>
+  <section id="intro" hidden aria-label="双机位预演">
+    <div class="introText">
+      <small>NEEDLE’S EYE　 /　 15 SEC</small>
+      <h1>同一秒，两个机位。</h1>
+      <p>车怎么跑，你来定。试试从两个角度看红车擦过绿车的瞬间，再把这一镜接回时间线。</p>
+      <div class="links"><a class="cta" href="/cut?p=chase&amp;play=cut&amp;frame=75">打开分屏剪辑 →</a><a href="/build?p=chase">查看走位</a></div>
+    </div>
+    <div class="angles">
+      <a href="/cut?p=chase&amp;shot=C_Close"><img alt="正面近景，红车与绿车擦身而过" width="640" height="360" src="/projects/chase/out/C_Close/keys/000020.png"><span>01　迎面</span></a>
+      <a href="/cut?p=chase&amp;shot=C_Reverse__S2s1"><img alt="同一时刻的高空反打" width="640" height="360" src="/projects/chase/out/C_Reverse__S2s1/keys/000020.png"><span>02　俯拍</span></a>
+    </div>
+  </section>
+  <h2>本地项目 <span id="count"></span></h2>
+  <div id="projects" aria-live="polite">正在读取项目…</div>
+</main>
+<script type="module" src="/ui/home.js"></script>
+</body>
+</html>

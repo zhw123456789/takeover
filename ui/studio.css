@@ -1,0 +1,107 @@
+/* Shared workspace controls. Keep the canvas and the timeline visually distinct. */
+:root {
+  --bg:#f5f5f3; --ink:#1a1c20; --dim:#62676e; --line:#dedfdf; --chip:#edeeef;
+  --accent:#b43b13; --accent2:#215d8e; --sel:#e76432; --shadow:0 2px 6px #10131805;
+}
+[hidden] { display:none !important }
+:focus-visible { outline:3px solid #347fbd;outline-offset:2px }
+button,select,input,textarea { border-radius:7px }
+button.primary, a.cta {
+  display:inline-flex; align-items:center; justify-content:center;
+  background:#cd471d; border:1px solid #c8451b; color:white; padding:7px 15px;
+  font-size:13px; font-weight:600; border-radius:7px; white-space:nowrap;
+}
+button.primary:hover, a.cta:hover { background:#ac3610; text-decoration:none }
+.topbar { background:#fff; padding:11px 20px; gap:14px; flex-shrink:0 }
+.topbar .brand { display:flex; align-items:center; gap:10px; font:850 19px/1 'Helvetica Neue',Arial,sans-serif; letter-spacing:-.75px; text-decoration:none; color:var(--ink) }
+.brand i { margin:0 5px; width:22px; height:20px; transform:skew(-23deg); background:repeating-linear-gradient(90deg,#eb5423 0 5px,transparent 5px 8px) }
+.topbar select { background:#f7f7f6; font-size:13px; font-weight:500; width:clamp(120px,16vw,210px); padding:7px 9px }
+.steps { margin-left:1vw }
+.steps a { font-weight:500; font-size:14px; border-radius:7px; padding:6px 14px }
+.steps small { font:11px ui-monospace,monospace; margin-right:3px; opacity:.85 }
+.steps a.on,.steps a.on:hover,.filters button.on,.tog.on,#listToggle.on { background:#ffede4; color:#ab3712; border-color:#f5c8b4 }
+.topbar .askbtn { border-radius:7px; padding:7px 12px; font-size:13px; color:var(--ink); background:white; border-color:var(--line) }
+.topbar .askbtn:hover,.filters button:not(.on):hover { background:var(--bg) }
+.jobline:empty { display:none }
+.jobline { overflow:hidden; max-width:16vw; text-overflow:ellipsis; white-space:nowrap }
+.toolbar,.btool { padding:9px 18px; background:#fcfcfb }
+.summary { font-size:13px }
+.previs main:not(.nolist) { grid-template-columns:clamp(220px,18vw,288px) minmax(0,1fr) clamp(286px,22vw,350px) }
+#shots,.filters { background:#fff }
+.filters { padding:10px; gap:5px }
+.filters button { font-size:12px; padding:3px 9px; border-radius:5px }
+#findShot { width:100%; font-size:13px; margin-bottom:4px; background:#f6f7f7 }
+.emptyList { padding:20px; color:var(--dim); font-size:13px }
+.shot { width:calc(100% - 12px); background:transparent; text-align:left; padding:6px; gap:10px; grid-template-columns:32% minmax(0,1fr) }
+.shot .thumbs img,.shot .emptyImage { width:100%; aspect-ratio:16/9 }
+.emptyImage { display:grid; place-items:center; font-size:11px; color:#bfc3ca; background:#2d3035; border-radius:4px }
+.shot.sel,.blist li.on { background:#fff2eb; border-color:#f2bca7 }
+.shot:hover,.blist li:hover { background:#f3f4f5 }
+#stage,.bstage { min-width:0; background:#e8e9e9 }
+.pane { border-radius:7px; background:#101216 }
+.transport { min-width:0; flex-wrap:wrap; padding:2px; row-gap:4px }
+.transport .tc { font:11px ui-monospace,monospace }
+.transport .scrub { min-width:95px }
+input[type=range] { accent-color:var(--sel); cursor:pointer }
+#inspector .hrow { flex-wrap:wrap }
+#inspector h2 { overflow-wrap:anywhere }
+.strip-head { flex-wrap:wrap }
+#strip { height:clamp(58px,8vh,90px); gap:3px }
+.sg { padding:0; border:0; background:#272a2e }
+.sg .lbl { background:#111b; font:11px ui-monospace,monospace; padding:2px 5px; bottom:5px; border-radius:3px }
+.sg:hover { filter:brightness(1.2) }
+.sg .emptyImage { height:100% }
+.delivery { border:1px solid var(--line); border-radius:14px; width:min(92%,650px); padding:22px; max-height:90dvh; color:var(--ink) }
+.delivery::backdrop { background:#0a0e166e; backdrop-filter:blur(4px) }
+.delivery form { float:right }
+.delivery h2 { margin:0 0 15px; font-size:18px }
+.delivery video { width:100%; max-height:42dvh; background:black; border-radius:8px }
+.delivery p { font-size:13px; color:var(--dim) }
+.delivery textarea { width:100%; background:var(--bg); font:12px/1.7 ui-monospace,monospace; margin-bottom:10px }
+.dp:hover { border-color:var(--sel); text-decoration:none }
+@media(max-width:1000px) {
+  .topbar { gap:8px; padding:9px 12px; flex-wrap:wrap }
+  .steps { margin-left:0 }
+  .steps a { padding:6px 9px }
+  .previs main:not(.nolist) { grid-template-columns:210px minmax(0,1fr) 260px }
+  .bmain { grid-template-columns:minmax(0,1fr) 275px }
+  .toolbar,.btool { gap:5px }
+  .dgrid,.idea { grid-template-columns:minmax(0,1fr) }
+}
+@media(max-width:850px), (max-height:525px) {
+  body.previs,body.full { height:auto; overflow:visible }
+  .topbar .steps { order:5; flex-basis:100%; justify-content:center; gap:14px }
+  .topbar .jobline { order:6; max-width:100% }
+  .previs main:not(.nolist),.previs main.nolist,.bmain { display:flex; flex-direction:column }
+  #stage,.bstage { order:-1; flex:none; height:clamp(340px,62dvh,590px) }
+  .previs footer,.bref { order:0; padding:10px }
+  .previs main,.bmain { display:contents !important }
+  .toolbar,.btool { order:-2; padding:8px 10px }
+  .topbar { order:-3; position:static }
+  #shots,.bside,#inspector { order:1; overflow:visible }
+  #shotList { max-height:310px; overflow:auto }
+  .shot { grid-template-columns:88px minmax(0,1fr) }
+  .summary { width:100% }
+  .toolbar .spacer,.btool .spacer,.toolbar .lbl,.btool .lbl,.strip-head b { display:none }
+  .strip-head { gap:6px }
+  #editSummary { order:3; width:100% }
+  .wrap { padding:16px }
+  .dhead { flex-wrap:wrap; gap:0; margin-bottom:15px }
+  .dhead > div { flex-basis:100% }
+  .story li { grid-template-columns:45px 1fr auto; gap:3px; padding:9px }
+  .story .t { display:none }
+  .dboard { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media(max-width:520px) {
+  .topbar .brand { font-size:16px; gap:5px }
+  .brand i { height:17px; width:21px }
+  .topbar select { width:28vw; font-size:12px }
+  .topbar .askbtn,#delivery { padding:6px; font-size:12px }
+  .topbar { gap:5px; padding-inline:8px }
+  .views.lay-lr,.bviews.lay-lr { grid-template-columns:1fr; grid-template-rows:minmax(0,1fr) minmax(0,1fr) }
+  .views.lay-lr .cam { order:-1 }
+  .toolbar .seg button,.btool .seg button { padding:4px 7px }
+  .transport .tc { width:100% }
+  .transport .modetag { max-width:65%; text-overflow:ellipsis; overflow:hidden }
+  .sg .lbl { left:1px; padding:1px; font-size:9px }
+}

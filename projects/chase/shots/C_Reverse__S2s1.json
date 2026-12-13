@@ -1,0 +1,41 @@
+{
+ "generated": false,
+ "id": "C_Reverse__S2s1",
+ "role": "action",
+ "beat": "Oncoming traffic at the red car",
+ "skill": "mount",
+ "args": {
+  "subject": "scarlet",
+  "offset": [
+   1.45,
+   7.6,
+   -5.4
+  ],
+  "aim": [
+   0.8,
+   0.67,
+   1.8
+  ],
+  "focal_mm": 23,
+  "roll": -5
+ },
+ "range": [
+  55.0,
+  78.0
+ ],
+ "max_speed": 36,
+ "must_see": [],
+ "light": [
+  {
+   "kind": "rim",
+   "on": "mint",
+   "color": "#88cdff",
+   "power": 0.24,
+   "soft": 0.32
+  }
+ ],
+ "fx": [],
+ "time": [],
+ "style": "split",
+ "style_of": "C_Reverse"
+}

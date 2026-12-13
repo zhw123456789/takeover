@@ -1,0 +1,77 @@
+{
+ "shot": "M01_drone",
+ "beat": "travelling anchor 1/2 (134 m)",
+ "role": "anchor",
+ "skill": "follow",
+ "story": [
+  0.0,
+  156.0
+ ],
+ "screen_frames": 156,
+ "duration": 6.5,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "ℹ",
+   "framing candidate 3/18 (dist=22.5, sgn=1, mode=trail) clean"
+  ],
+  [
+   "✓",
+   "truck at event:near_miss_truck visible (screen f53, x -0.42 y +0.33)"
+  ],
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 30.7 m/s (111 km/h; limit 50)"
+  ],
+  [
+   "✓",
+   "camera turn max 41°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 6.50 s (story 6.50 s; V2V clip limit 10 s)"
+  ]
+ ],
+ "events": [
+  {
+   "id": "chase_start",
+   "kind": "start",
+   "story_f": 0,
+   "screen_f": 0.0,
+   "screen_s": 0.0
+  },
+  {
+   "id": "near_miss_truck",
+   "kind": "contact",
+   "story_f": 53,
+   "screen_f": 53.0,
+   "screen_s": 2.21
+  },
+  {
+   "id": "runner_turn1",
+   "kind": "turn",
+   "story_f": 134,
+   "screen_f": 134.0,
+   "screen_s": 5.58
+  }
+ ],
+ "axis_side": "L",
+ "screen_dir": "toward/away",
+ "key_frames": [
+  0,
+  53,
+  155
+ ],
+ "versions": {
+  "camera/follow": "0.3"
+ },
+ "focal": [
+  35,
+  35
+ ]
+}

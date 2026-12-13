@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAKE//OVER · 调度 — 导演台</title>
+<link rel="stylesheet" href="/ui/flow.css">
+<link rel="stylesheet" href="/ui/steps.css">
+<link rel="stylesheet" href="/ui/pages3.css">
+<script type="importmap">{"imports": {"three": "/ui/vendor/three.module.js"}}</script>
+<link rel="stylesheet" href="/ui/studio.css">
+</head>
+<body class="full">
+<div class="btool">
+  <div class="summary" id="summary"></div>
+  <span class="spacer"></span>
+  <span class="lbl">布局</span>
+  <span class="seg" id="layout" title="3D 场景和俯视走位怎么摆，会记住你的选择">
+    <button data-l="lr">左 3D · 右俯视</button><button data-l="tb">上下</button><button data-l="3d">只看 3D</button><button data-l="plan">只看俯视</button></span>
+  <button id="xray" class="tog on" title="打开时：去掉屋顶，墙变半透明，方便从外面看进去">透视墙</button>
+  <button id="refToggle" class="tog on" title="收起 / 展开下面的 分镜参考">分镜参考</button>
+</div>
+<div class="bmain">
+  <section class="bstage">
+    <div class="bviews lay-lr" id="views">
+      <div class="pane v3" id="pane3"><div class="vlabel">3D 场景 · 拖动旋转，滚轮缩放</div>
+        <div class="tools"><button id="reset3">回到全景</button></div><canvas id="v3d"></canvas></div>
+      <div class="pane vp" id="paneP"><div class="vlabel">俯视走位</div>
+        <div class="tools"><button data-v="act" class="on">只看动作范围</button><button data-v="all">看全场</button></div>
+        <canvas id="plan"></canvas><div class="tags" id="tags"></div></div>
+    </div>
+    <div class="transport">
+      <button id="play" class="primary" title="空格">▶ 播放</button>
+      <input type="range" id="scrub" aria-label="播放进度" min="0" max="0" value="0" step="1">
+      <span class="tc" id="tc"></span>
+    </div>
+  </section>
+  <aside class="bside" id="side">
+    <h2 id="title">调度</h2>
+    <div class="sub" id="sub"></div>
+    <div class="note">如需调整动作，请返回 <a id="toDesign" href="/design">编排</a> 修改故事。</div>
+    <h3>动作节拍 · 点击跳转</h3>
+    <ol class="blist" id="blist"></ol>
+    <h3>场景里有什么</h3>
+    <ul class="facts" id="usable"></ul>
+    <h3>出场的人和车</h3>
+    <div class="who" id="who"></div>
+    <p class="sub" style="margin-top:14px">看完没问题，去 <a id="toCut" href="/cut">剪辑</a> 调镜头和剪辑。</p>
+  </aside>
+</div>
+<footer class="bref" id="ref">
+  <div class="refhead"><b>分镜参考</b><span class="sub">点击分镜跳转至镜头起点</span></div>
+  <div class="refstrip" id="refstrip"></div>
+</footer>
+<script type="module" src="/ui/build.js"></script>
+</body>
+</html>

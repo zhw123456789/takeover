@@ -1,0 +1,21 @@
+{
+ "id": "M01_drone",
+ "beat": "travelling anchor 1/2 (134 m)",
+ "role": "anchor",
+ "skill": "follow",
+ "args": {
+  "subject": "runner",
+  "mode": "trail",
+  "distance": 30,
+  "height": 16,
+  "focal_mm": 35,
+  "side": "L",
+  "smooth_s": 1.5
+ },
+ "range": [
+  0,
+  156
+ ],
+ "generated": true,
+ "max_speed": 50
+}

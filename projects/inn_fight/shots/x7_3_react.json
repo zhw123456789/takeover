@@ -1,0 +1,16 @@
+{
+ "id": "x7_3_react",
+ "beat": "x7 finishing blow: reaction",
+ "role": "reaction",
+ "skill": "closeup",
+ "args": {
+  "who": "assassin",
+  "at": "event:x7_contact",
+  "side": "L"
+ },
+ "range": [
+  "event:x7_contact",
+  "event:x7_contact+0.8s"
+ ],
+ "generated": true
+}

@@ -1,0 +1,51 @@
+{
+ "shot": "near_miss_truck_0_runup",
+ "beat": "near_miss_truck runner just misses the truck: run-up",
+ "role": "action",
+ "skill": "follow",
+ "story": [
+  17.0,
+  50.0
+ ],
+ "screen_frames": 33,
+ "duration": 1.38,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "ℹ",
+   "framing candidate 1/26 (dist=3.0, sgn=1, mode=ahead) clean"
+  ],
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 0.0 m/s (0 km/h; limit 50)"
+  ],
+  [
+   "✓",
+   "camera turn max 17°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 1.38 s (story 1.38 s; V2V clip limit 10 s)"
+  ]
+ ],
+ "events": [],
+ "axis_side": "L",
+ "screen_dir": "R→L",
+ "key_frames": [
+  0,
+  16,
+  32
+ ],
+ "versions": {
+  "camera/follow": "0.3"
+ },
+ "focal": [
+  50,
+  50
+ ]
+}

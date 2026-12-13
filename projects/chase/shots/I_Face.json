@@ -1,0 +1,63 @@
+{
+  "id": "I_Face",
+  "role": "reaction",
+  "beat": "The driver before contact",
+  "skill": "mount",
+  "args": {
+    "subject": "scarlet",
+    "offset": [
+      0.43,
+      1.085,
+      2.54
+    ],
+    "aim": [
+      0.38,
+      1.562,
+      -1.03
+    ],
+    "focal_mm": 154
+  },
+  "range": [
+    207,
+    222
+  ],
+  "max_speed": 36,
+  "must_see": [
+    {
+      "target": "scarlet",
+      "at": 216,
+      "part": "driver"
+    }
+  ],
+  "light": [
+    {
+      "kind": "split",
+      "on": "scarlet.driver",
+      "power": 0.68,
+      "color": "#ffad64",
+      "side": "left",
+      "el": 14,
+      "soft": 0.23
+    },
+    {
+      "kind": "rim",
+      "on": "scarlet.driver",
+      "color": "#88cdff",
+      "power": 0.78,
+      "soft": 0.32,
+      "el": 18
+    }
+  ],
+  "fx": [
+    {
+      "kind": "focus",
+      "on": "scarlet.driver",
+      "fstop": 3.8
+    },
+    {
+      "kind": "handheld",
+      "amount": 0.095,
+      "seed": 5
+    }
+  ]
+}

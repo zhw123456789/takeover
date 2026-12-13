@@ -1,0 +1,27 @@
+{
+ "id": "x7_2_action",
+ "beat": "x7 finishing blow: action",
+ "role": "action",
+ "skill": "moment",
+ "args": {
+  "at": "event:x7_contact",
+  "side": "L",
+  "mode": "profile"
+ },
+ "range": [
+  "event:x7_contact-0.5s",
+  "event:x7_contact+0.4s"
+ ],
+ "generated": true,
+ "time": [
+  {
+   "skill": "slow_mo",
+   "args": {
+    "at": "event:x7_contact",
+    "factor": 4,
+    "before": 0.15,
+    "after": 0.35
+   }
+  }
+ ]
+}

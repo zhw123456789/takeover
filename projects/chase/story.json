@@ -1,0 +1,292 @@
+{
+  "title": "NEEDLE'S EYE",
+  "scene": "scenes/city/scene.json",
+  "skill": "roadside",
+  "look": {
+    "wet_ids": [
+      "Avenue",
+      "Cross"
+    ],
+    "wet": 0.25,
+    "bevel": 0.032,
+    "glare": false,
+    "flare": "streaks",
+    "flare_threshold": 9,
+    "flare_strength": 0.085,
+    "motion_blur": 0.32,
+    "lightbar_gain": 0.14,
+    "beam_gain": 0.42,
+    "exposure_shift": 0
+  },
+  "spec": {
+    "end_s": 13,
+    "axis": [
+      "scarlet",
+      "patrol"
+    ],
+    "vehicles": {
+      "scarlet": {
+        "kind": "car",
+        "color": "#ff1710",
+        "route": [
+          [
+            0,
+            -31
+          ],
+          [
+            0,
+            330
+          ]
+        ],
+        "v0": 27,
+        "v_max": 27,
+        "dash_watts": 9,
+        "convertible": true,
+        "mirrors": true,
+        "squeeze": {
+          "between": [
+            "amber",
+            "ice"
+          ],
+          "max_m": 0.45
+        }
+      },
+      "patrol": {
+        "kind": "police",
+        "color": "#1455ed",
+        "follow": "scarlet",
+        "gap": [
+          [
+            0,
+            0.68
+          ],
+          [
+            13,
+            0.68
+          ]
+        ],
+        "lane": [
+          [
+            0,
+            -1.3
+          ],
+          [
+            5,
+            -1.3
+          ],
+          [
+            8,
+            -0.65
+          ]
+        ],
+        "brake": {
+          "at_s": 8.95,
+          "to": 7,
+          "decel": 9.5,
+          "hold_s": 2.8
+        },
+        "slide": {
+          "at_s": 9.85,
+          "yaw_deg": -29,
+          "dur_s": 0.65,
+          "hold_s": 0.2,
+          "back_s": 0.7
+        }
+      },
+      "hawk": {
+        "kind": "heli",
+        "color": "#3872ef",
+        "follow": "scarlet",
+        "gap": [
+          [
+            0,
+            1.0
+          ],
+          [
+            8,
+            0.85
+          ],
+          [
+            13,
+            0.57
+          ]
+        ],
+        "alt": [
+          [
+            0,
+            16
+          ],
+          [
+            5,
+            22
+          ],
+          [
+            10,
+            18
+          ],
+          [
+            13,
+            14
+          ]
+        ],
+        "searchlight": "scarlet",
+        "search_watts": 35000,
+        "search_deg": 10,
+        "beam_card": 0.014
+      },
+      "mint": {
+        "kind": "car",
+        "color": "#13ee93",
+        "route": [
+          [
+            2.3,
+            125
+          ],
+          [
+            2.3,
+            -58
+          ]
+        ],
+        "v0": 12,
+        "v_max": 12,
+        "meet": {
+          "who": "scarlet",
+          "at": [
+            2.3,
+            56
+          ]
+        },
+        "brush": {
+          "who": "scarlet",
+          "target_m": 0.45
+        }
+      },
+      "violet": {
+        "kind": "car",
+        "color": "#b459ff",
+        "route": [
+          [
+            3.36,
+            126
+          ],
+          [
+            3.36,
+            -58
+          ]
+        ],
+        "v0": 10,
+        "v_max": 10,
+        "meet": {
+          "who": "scarlet",
+          "at": [
+            3.36,
+            73
+          ]
+        },
+        "brush": {
+          "who": "scarlet",
+          "target_m": 0.49
+        }
+      },
+      "amber": {
+        "kind": "truck",
+        "color": "#ffad10",
+        "cargo_color": "#ffac12",
+        "route": [
+          [
+            2.34,
+            130.5
+          ],
+          [
+            2.34,
+            320
+          ]
+        ],
+        "v0": 10,
+        "v_max": 10,
+        "lane": [
+          [
+            0,
+            0.8
+          ],
+          [
+            6,
+            0.8
+          ],
+          [
+            9.45,
+            0
+          ]
+        ],
+        "tape": true
+      },
+      "ice": {
+        "kind": "truck",
+        "color": "#15c9d7",
+        "cargo_color": "#13bbd6",
+        "route": [
+          [
+            -2.48,
+            130.5
+          ],
+          [
+            -2.48,
+            320
+          ]
+        ],
+        "v0": 10,
+        "v_max": 10,
+        "tape": true
+      }
+    },
+    "spectators": {
+      "runner": {
+        "mark": [
+          7.74,
+          82.7
+        ],
+        "lift": 0.15,
+        "yaw": -139,
+        "watch": "scarlet",
+        "turn": 82,
+        "anticipate": 0.31,
+        "color": "#ff8b32",
+        "height": 1.81
+      },
+      "friend": {
+        "mark": [
+          8.43,
+          84.3
+        ],
+        "lift": 0.15,
+        "yaw": -118,
+        "watch": "scarlet",
+        "turn": 59,
+        "anticipate": 0.17,
+        "color": "#46ecda",
+        "side": "L",
+        "height": 1.64
+      },
+      "commuter": {
+        "mark": [
+          7.85,
+          85.9
+        ],
+        "lift": 0.15,
+        "yaw": -121,
+        "watch": "patrol",
+        "turn": 64,
+        "anticipate": 0.66,
+        "flinch": 0.87,
+        "color": "#ff5c99",
+        "height": 1.73
+      }
+    }
+  },
+  "light": {
+    "preset": "blue_hour",
+    "practicals": 0.58,
+    "exposure": -0.78,
+    "sun_az": 108
+  }
+}

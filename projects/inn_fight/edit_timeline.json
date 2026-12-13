@@ -1,0 +1,422 @@
+{
+ "fps": 24,
+ "total_frames": 475,
+ "segments": [
+  {
+   "shot": "A01_opening",
+   "in": 0.0,
+   "out": 58.6,
+   "why": "opening: who and where (held through: too short to cut)",
+   "screen_frames": 59,
+   "screen_s": 2.46,
+   "role": "orientation",
+   "skill": "push_in",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 0.0,
+   "shows_turn": false,
+   "cam": [
+    -0.3828,
+    1.4251,
+    -3.3675
+   ],
+   "look": [
+    0.5678,
+    0.8498,
+    2.0235
+   ],
+   "focal": 20,
+   "flags": []
+  },
+  {
+   "shot": "M01_master",
+   "in": 58.6,
+   "out": 73.2,
+   "why": "anchor instead of x1_1_intent (it crossed the line)",
+   "screen_frames": 15,
+   "screen_s": 0.62,
+   "role": "anchor",
+   "skill": "master_wide",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 2.46,
+   "shows_turn": false,
+   "cam": [
+    5.5764,
+    2.2712,
+    -1.4117
+   ],
+   "look": [
+    0.7011,
+    0.8699,
+    1.3842
+   ],
+   "focal": 16,
+   "flags": []
+  },
+  {
+   "shot": "x1_2_action",
+   "in": 73.2,
+   "out": 85.6,
+   "why": "action: cut on action into the hit",
+   "screen_frames": 13,
+   "screen_s": 0.54,
+   "role": "action",
+   "skill": "moment",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 3.08,
+   "shows_turn": false,
+   "cam": [
+    4.8012,
+    1.6509,
+    -2.2898
+   ],
+   "look": [
+    0.1484,
+    1.2498,
+    1.0659
+   ],
+   "focal": 51,
+   "flags": []
+  },
+  {
+   "shot": "M01_master",
+   "in": 85.6,
+   "out": 132.2,
+   "why": "anchor between beats (starts earlier: too short to cut)",
+   "screen_frames": 47,
+   "screen_s": 1.96,
+   "role": "anchor",
+   "skill": "master_wide",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 3.62,
+   "shows_turn": false,
+   "cam": [
+    5.5764,
+    2.2712,
+    -1.4117
+   ],
+   "look": [
+    0.7011,
+    0.8699,
+    1.3842
+   ],
+   "focal": 16,
+   "flags": []
+  },
+  {
+   "shot": "x3_2_action",
+   "in": 132.2,
+   "out": 144.6,
+   "why": "action: cut on action into the hit",
+   "screen_frames": 50,
+   "screen_s": 2.08,
+   "role": "action",
+   "skill": "moment",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 5.58,
+   "shows_turn": false,
+   "cam": [
+    2.6983,
+    1.6155,
+    -2.7906
+   ],
+   "look": [
+    0.5131,
+    1.3023,
+    1.1193
+   ],
+   "focal": 35,
+   "flags": []
+  },
+  {
+   "shot": "M01_master",
+   "in": 144.6,
+   "out": 163.0,
+   "why": "anchor between beats (starts earlier: too short to cut)",
+   "screen_frames": 18,
+   "screen_s": 0.75,
+   "role": "anchor",
+   "skill": "master_wide",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 7.67,
+   "shows_turn": false,
+   "cam": [
+    5.5764,
+    2.2712,
+    -1.4117
+   ],
+   "look": [
+    0.7011,
+    0.8699,
+    1.3842
+   ],
+   "focal": 16,
+   "flags": []
+  },
+  {
+   "shot": "table_kick_0_runup",
+   "in": 163.0,
+   "out": 195.2,
+   "why": "run-up: carry the energy in (held through: too short to cut)",
+   "screen_frames": 33,
+   "screen_s": 1.38,
+   "role": "action",
+   "skill": "follow",
+   "axis_side": "R",
+   "screen_dir": "hero right of assassin",
+   "start_s": 8.42,
+   "shows_turn": false,
+   "cam": [
+    -0.0671,
+    1.6,
+    3.2483
+   ],
+   "look": [
+    2.2212,
+    1.3252,
+    -0.8434
+   ],
+   "focal": 28,
+   "flags": []
+  },
+  {
+   "shot": "table_kick_2_action",
+   "in": 195.2,
+   "out": 207.6,
+   "why": "action: cut on action into the hit",
+   "screen_frames": 50,
+   "screen_s": 2.08,
+   "role": "action",
+   "skill": "moment",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 9.79,
+   "shows_turn": false,
+   "cam": [
+    -4.5234,
+    1.3527,
+    -1.8979
+   ],
+   "look": [
+    1.748,
+    0.9098,
+    -1.0165
+   ],
+   "focal": 35,
+   "flags": []
+  },
+  {
+   "shot": "M02_master",
+   "in": 207.6,
+   "out": 225.2,
+   "why": "anchor instead of x5_1_intent (jump cut)",
+   "screen_frames": 18,
+   "screen_s": 0.75,
+   "role": "anchor",
+   "skill": "master_wide",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 11.88,
+   "shows_turn": false,
+   "cam": [
+    -5.5522,
+    2.5997,
+    -2.7845
+   ],
+   "look": [
+    0.5728,
+    0.9127,
+    0.0901
+   ],
+   "focal": 20,
+   "flags": []
+  },
+  {
+   "shot": "x5_2_action",
+   "in": 225.2,
+   "out": 237.6,
+   "why": "action: cut on action into the hit",
+   "screen_frames": 13,
+   "screen_s": 0.54,
+   "role": "action",
+   "skill": "moment",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 12.62,
+   "shows_turn": false,
+   "cam": [
+    -2.2228,
+    2.3891,
+    -3.6025
+   ],
+   "look": [
+    0.6127,
+    0.9098,
+    -0.3749
+   ],
+   "focal": 28,
+   "flags": []
+  },
+  {
+   "shot": "x5_3_react",
+   "in": 237.6,
+   "out": 248.4,
+   "why": "reaction: let it land",
+   "screen_frames": 10,
+   "screen_s": 0.42,
+   "role": "reaction",
+   "skill": "closeup",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 13.17,
+   "shows_turn": false,
+   "cam": [
+    0.1999,
+    1.5851,
+    -2.2485
+   ],
+   "look": [
+    -0.4515,
+    1.4888,
+    0.4305
+   ],
+   "focal": 50,
+   "flags": []
+  },
+  {
+   "shot": "M02_master",
+   "in": 248.4,
+   "out": 281.2,
+   "why": "anchor between beats (starts earlier: too short to cut)",
+   "screen_frames": 33,
+   "screen_s": 1.38,
+   "role": "anchor",
+   "skill": "master_wide",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 13.58,
+   "shows_turn": false,
+   "cam": [
+    -5.5522,
+    2.5997,
+    -2.7845
+   ],
+   "look": [
+    0.5728,
+    0.9127,
+    0.0901
+   ],
+   "focal": 20,
+   "flags": []
+  },
+  {
+   "shot": "x7_1_intent",
+   "in": 281.2,
+   "out": 305.8,
+   "why": "intent: show what's about to happen",
+   "screen_frames": 25,
+   "screen_s": 1.04,
+   "role": "intent",
+   "skill": "two_shot",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 14.96,
+   "shows_turn": false,
+   "cam": [
+    -2.8677,
+    1.4819,
+    -3.2253
+   ],
+   "look": [
+    0.0169,
+    0.8681,
+    0.0542
+   ],
+   "focal": 28,
+   "flags": []
+  },
+  {
+   "shot": "x7_2_action",
+   "in": 305.8,
+   "out": 318.2,
+   "why": "action: cut on action into the hit",
+   "screen_frames": 50,
+   "screen_s": 2.08,
+   "role": "action",
+   "skill": "moment",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 16.0,
+   "shows_turn": false,
+   "cam": [
+    2.6113,
+    1.6324,
+    3.6299
+   ],
+   "look": [
+    -0.2817,
+    1.3259,
+    0.3368
+   ],
+   "focal": 35,
+   "flags": []
+  },
+  {
+   "shot": "x7_3_react",
+   "in": 318.2,
+   "out": 329.0,
+   "why": "reaction: let it land",
+   "screen_frames": 10,
+   "screen_s": 0.42,
+   "role": "reaction",
+   "skill": "closeup",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 18.08,
+   "shows_turn": false,
+   "cam": [
+    -0.57,
+    1.6241,
+    -1.3803
+   ],
+   "look": [
+    -1.1742,
+    0.5907,
+    1.1051
+   ],
+   "focal": 50,
+   "flags": []
+  },
+  {
+   "shot": "M02_master",
+   "in": 329.0,
+   "out": 360,
+   "why": "anchor: the aftermath",
+   "screen_frames": 31,
+   "screen_s": 1.29,
+   "role": "anchor",
+   "skill": "master_wide",
+   "axis_side": "L",
+   "screen_dir": "hero left of assassin",
+   "start_s": 18.5,
+   "shows_turn": false,
+   "cam": [
+    -5.5522,
+    2.5997,
+    -2.7845
+   ],
+   "look": [
+    0.5728,
+    0.9127,
+    0.0901
+   ],
+   "focal": 20,
+   "flags": []
+  }
+ ]
+}

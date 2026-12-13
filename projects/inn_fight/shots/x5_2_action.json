@@ -1,0 +1,16 @@
+{
+ "id": "x5_2_action",
+ "beat": "x5 kick_front→hit: action",
+ "role": "action",
+ "skill": "moment",
+ "args": {
+  "at": "event:x5_contact",
+  "side": "L",
+  "mode": "ots"
+ },
+ "range": [
+  "event:x5_contact-0.5s",
+  "event:x5_contact+0.4s"
+ ],
+ "generated": true
+}

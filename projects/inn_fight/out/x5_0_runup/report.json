@@ -1,0 +1,66 @@
+{
+ "shot": "x5_0_runup",
+ "beat": "x5 kick_front→hit: run-up",
+ "role": "action",
+ "skill": "follow",
+ "story": [
+  202.0,
+  226.2
+ ],
+ "screen_frames": 24,
+ "duration": 1.0,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "ℹ",
+   "framing candidate 18/18 (dist=2.475, sgn=-1, mode=side) clean"
+  ],
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 3.2 m/s (11 km/h; limit 12.0)"
+  ],
+  [
+   "✓",
+   "camera turn max 29°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 1.00 s (story 1.01 s; V2V clip limit 10 s)"
+  ]
+ ],
+ "events": [
+  {
+   "id": "candle6_out",
+   "kind": "light_out",
+   "story_f": 203.2,
+   "screen_f": 1.2,
+   "screen_s": 0.05
+  },
+  {
+   "id": "x5_windup",
+   "kind": "windup",
+   "story_f": 217.2,
+   "screen_f": 15.2,
+   "screen_s": 0.63
+  }
+ ],
+ "axis_side": "L",
+ "screen_dir": "hero left of assassin",
+ "key_frames": [
+  0,
+  12,
+  23
+ ],
+ "versions": {
+  "camera/follow": "0.3"
+ },
+ "focal": [
+  28,
+  28
+ ]
+}

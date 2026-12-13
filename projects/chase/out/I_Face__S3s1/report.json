@@ -1,0 +1,90 @@
+{
+ "shot": "I_Face__S3s1",
+ "beat": "The driver before contact",
+ "role": "reaction",
+ "skill": "mount",
+ "story": [
+  207.0,
+  222.0
+ ],
+ "screen_frames": 15,
+ "duration": 0.62,
+ "fps": 24,
+ "time": [],
+ "checks": [
+  [
+   "✓",
+   "scarlet.driver at 216 visible (screen f9, x +0.00 y -0.04)"
+  ],
+  [
+   "✓",
+   "focus on scarlet.driver (start): scarlet.driver in frame x +0.01 y -0.05 (screen f0, focus 3.60 m at f/3.8)"
+  ],
+  [
+   "✓",
+   "focus on scarlet.driver (middle): scarlet.driver in frame x +0.01 y -0.04 (screen f8, focus 3.60 m at f/3.8)"
+  ],
+  [
+   "✓",
+   "focus on scarlet.driver (end): scarlet.driver in frame x +0.00 y -0.04 (screen f14, focus 3.60 m at f/3.8)"
+  ],
+  [
+   "✓",
+   "split light on scarlet.driver: 90° left of the lens line, 14° up, 2.2 m, 527 W (screen f7)"
+  ],
+  [
+   "✓",
+   "rim light on scarlet.driver: 145° right of the lens line, 18° up, 2.2 m, 966 W (screen f7)"
+  ],
+  [
+   "✓",
+   "camera clear of set, cast and vehicles"
+  ],
+  [
+   "✓",
+   "camera speed max 27.0 m/s (97 km/h; limit 36)"
+  ],
+  [
+   "✓",
+   "camera turn max 1°/s (limit 60)"
+  ],
+  [
+   "✓",
+   "screen duration 0.62 s (story 0.62 s; V2V clip limit 10 s)"
+  ],
+  [
+   "ℹ",
+   "rigidly mounted on scarlet (custom); collision with scarlet is expected"
+  ]
+ ],
+ "events": [
+  {
+   "id": "squeeze_in",
+   "kind": "squeeze",
+   "story_f": 219,
+   "screen_f": 12.0,
+   "screen_s": 0.5
+  },
+  {
+   "id": "mirror_L",
+   "kind": "contact",
+   "story_f": 222,
+   "screen_f": 15.0,
+   "screen_s": 0.62
+  }
+ ],
+ "axis_side": "L",
+ "screen_dir": "R→L",
+ "key_frames": [
+  0,
+  14,
+  14
+ ],
+ "versions": {
+  "camera/mount": "0.2"
+ },
+ "focal": [
+  154,
+  154
+ ]
+}

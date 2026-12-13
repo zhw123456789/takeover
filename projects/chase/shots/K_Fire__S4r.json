@@ -1,0 +1,87 @@
+{
+ "generated": false,
+ "id": "K_Fire__S4r",
+ "role": "reaction",
+ "beat": "Break out under the sparks",
+ "skill": "mount",
+ "args": {
+  "subject": "scarlet",
+  "offset": [
+   -0.34,
+   1.19,
+   5.52
+  ],
+  "aim": [
+   0.15,
+   1.14,
+   0.18
+  ],
+  "focal_mm": 33,
+  "roll": -5
+ },
+ "range": [
+  229,
+  245
+ ],
+ "max_speed": 36,
+ "must_see": [
+  {
+   "target": "scarlet",
+   "at": 235,
+   "part": "driver"
+  }
+ ],
+ "light": [
+  {
+   "kind": "rim",
+   "on": "scarlet",
+   "color": "#88cdff",
+   "power": 0.42,
+   "soft": 0.32
+  },
+  {
+   "kind": "key",
+   "on": "scarlet.driver",
+   "color": "#ffbb78",
+   "power": 0.33,
+   "soft": 0.6,
+   "side": "left"
+  },
+  {
+   "kind": "key",
+   "on": "scarlet",
+   "color": "#ffbb78",
+   "power": 0.19,
+   "soft": 0.6,
+   "side": "left",
+   "dist_m": 4
+  }
+ ],
+ "fx": [
+  {
+   "kind": "handheld",
+   "amount": 0.29,
+   "seed": 9
+  },
+  {
+   "kind": "roll",
+   "at": 235,
+   "dur_s": 0.42,
+   "amount": 5
+  }
+ ],
+ "time": [
+  {
+   "skill": "slow_mo",
+   "args": {
+    "at": "event:mirror_L",
+    "factor": 4,
+    "before": 0.17,
+    "after": 0.371,
+    "ramp": 0.18
+   }
+  }
+ ],
+ "style": "speed_ramp",
+ "style_of": "K_Fire"
+}

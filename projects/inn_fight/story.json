@@ -1,0 +1,158 @@
+{
+ "title": "客栈打斗：灯灭为号",
+ "scene": "scenes/inn/scene_fight.json",
+ "skill": "figures",
+ "events_override": [
+  {
+   "id": "door_open",
+   "f": 0,
+   "dur": 10,
+   "sets": {
+    "doorL": [
+     0,
+     85
+    ],
+    "doorR": [
+     0,
+     -85
+    ]
+   }
+  }
+ ],
+ "spec": {
+  "fighters": {
+   "hero": {
+    "start": [
+     0.0,
+     3.9
+    ],
+    "color": "#7f93ad",
+    "height": 1.75
+   },
+   "assassin": {
+    "start": [
+     -0.7,
+     0.1
+    ],
+    "color": "#4a3434",
+    "head_color": "#2a2020",
+    "height": 1.8
+   }
+  },
+  "extras": {
+   "innkeeper": {
+    "at": [
+     3.4,
+     -2.7
+    ],
+    "yaw": 0,
+    "pose": "crouch_hide",
+    "color": "#8a7a5a"
+   }
+  },
+  "phrase": [
+   {
+    "type": "walk",
+    "who": "hero",
+    "to": [
+     0.6,
+     1.9
+    ],
+    "id": "hero_enters"
+   },
+   {
+    "type": "standoff",
+    "dur": 1.2,
+    "id": "standoff"
+   },
+   {
+    "type": "exchange",
+    "attacker": "assassin",
+    "attack": "slash_high",
+    "defense": "parry_high",
+    "label": "first clash",
+    "rhythm": "fast"
+   },
+   {
+    "type": "exchange",
+    "attacker": "hero",
+    "attack": "slash_side",
+    "defense": "duck",
+    "circle": 25,
+    "rhythm": "fast"
+   },
+   {
+    "type": "exchange",
+    "attacker": "assassin",
+    "attack": "thrust",
+    "defense": "dodge_back",
+    "label": "near miss",
+    "rhythm": "slow"
+   },
+   {
+    "type": "kick_table",
+    "who": "hero",
+    "table": "Table6",
+    "rhythm": "normal"
+   },
+   {
+    "type": "exchange",
+    "attacker": "hero",
+    "attack": "kick_front",
+    "defense": "hit",
+    "push": 0.9,
+    "rhythm": "normal"
+   },
+   {
+    "type": "pause",
+    "dur": 0.4
+   },
+   {
+    "type": "exchange",
+    "attacker": "assassin",
+    "attack": "slash_high",
+    "defense": "parry_high",
+    "rhythm": "normal"
+   },
+   {
+    "type": "exchange",
+    "attacker": "hero",
+    "attack": "thrust",
+    "defense": "down",
+    "label": "finishing blow",
+    "rhythm": "slow"
+   },
+   {
+    "type": "event",
+    "offset": -2,
+    "event": {
+     "id": "lightning",
+     "dur": 14,
+     "pulses": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0.1
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       14,
+       0
+      ]
+     ],
+     "channel": "flash",
+     "subject": "Win1_V3",
+     "kind": "light"
+    },
+    "at": "x7_contact"
+   }
+  ],
+  "tail": 1.5
+ }
+}

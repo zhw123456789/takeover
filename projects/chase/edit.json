@@ -1,0 +1,463 @@
+{
+ "generated": false,
+ "from_styles": true,
+ "target_asl": 1.07,
+ "styles": [
+  {
+   "style": "event_sync_cut",
+   "at": "event:mirror_L",
+   "from": "I_Choice",
+   "to": "J_Shear",
+   "before_s": 0.625,
+   "after_s": 0.2916666666666667
+  },
+  {
+   "style": "split",
+   "from": 55,
+   "to": 78,
+   "shots": [
+    "C_Close",
+    "C_Reverse"
+   ],
+   "switch": null,
+   "layout": "lr",
+   "labels": [
+    "PURSUIT",
+    "PASS"
+   ],
+   "transition": "cut",
+   "transition_frames": 5,
+   "pip_corner": "br",
+   "pip_scale": 0.33
+  },
+  {
+   "style": "split",
+   "from": 207,
+   "to": 222,
+   "shots": [
+    "I_Choice",
+    "I_Face"
+   ],
+   "switch": null,
+   "layout": "lr",
+   "labels": [
+    "GAP",
+    "DRIVER"
+   ],
+   "transition": "slide",
+   "transition_frames": 4,
+   "pip_corner": "br",
+   "pip_scale": 0.33
+  },
+  {
+   "style": "speed_ramp",
+   "at": "event:mirror_L",
+   "factor": 4,
+   "before": 0.17,
+   "after": 0.371,
+   "ramp": 0.18
+  },
+  {
+   "style": "transition",
+   "at": "end",
+   "kind": "fade",
+   "frames": 9,
+   "dir": null,
+   "center": null,
+   "mix": null,
+   "with": null
+  },
+  {
+   "style": "grade",
+   "look": "teal_orange",
+   "amount": 0.53,
+   "colors": null,
+   "saturation": 0.04,
+   "grain": 0.19,
+   "vignette": 0.32,
+   "aberration": null,
+   "light_leak": null,
+   "leak_edge": null,
+   "fisheye": null,
+   "tilt_shift": null,
+   "focus_y": null,
+   "focus_h": null,
+   "from": null,
+   "to": null
+  }
+ ],
+ "segments": [
+  {
+   "shot": "A_Rush",
+   "in": 0,
+   "out": 12,
+   "why": "Tyre and tail light at street level",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ]
+  },
+  {
+   "shot": "A_Hunt",
+   "in": 12,
+   "out": 40,
+   "why": "Follow the searchlight down to the two cars",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ]
+  },
+  {
+   "shot": "B_Eyes",
+   "in": 40,
+   "out": 55,
+   "why": "The driver holds his line",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ]
+  },
+  {
+   "shot": "C_Close",
+   "in": 55.0,
+   "out": 78.0,
+   "style": "split",
+   "why": "two-up 1/1: PURSUIT | PASS, same story frame",
+   "split": {
+    "shots": [
+     "C_Close",
+     "C_Reverse__S2s1"
+    ],
+    "layout": "lr",
+    "labels": [
+     "PURSUIT",
+     "PASS"
+    ],
+    "pip_corner": "br",
+    "pip_scale": 0.33,
+    "by": 2,
+    "phase": 1,
+    "enter": null,
+    "exit": null,
+    "tf": 5
+   },
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ]
+  },
+  {
+   "shot": "D_Thread",
+   "in": 78,
+   "out": 94,
+   "why": "The second near miss",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ]
+  },
+  {
+   "shot": "E_Flinch",
+   "in": 94,
+   "out": 121,
+   "why": "The crowd recoils behind two wipes of traffic",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ]
+  },
+  {
+   "shot": "F_Blues",
+   "in": 121,
+   "out": 145,
+   "why": "Police lights rush the lens",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ]
+  },
+  {
+   "shot": "G_Walls",
+   "in": 145,
+   "out": 191,
+   "why": "Compress the street until the trucks become walls",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ]
+  },
+  {
+   "shot": "H_Line",
+   "in": 191,
+   "out": 207,
+   "why": "Snap into the only gap",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ]
+  },
+  {
+   "shot": "I_Choice__S4r",
+   "in": 207.0,
+   "out": 222.0,
+   "style": "split",
+   "why": "two-up 1/1: GAP | DRIVER, same story frame · speed ramp ×4 on event:mirror_L",
+   "split": {
+    "shots": [
+     "I_Choice__S4r",
+     "I_Face__S4r"
+    ],
+    "layout": "lr",
+    "labels": [
+     "GAP",
+     "DRIVER"
+    ],
+    "pip_corner": "br",
+    "pip_scale": 0.33,
+    "by": 3,
+    "phase": 1,
+    "enter": "slide",
+    "exit": "slide",
+    "tf": 4
+   },
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ]
+  },
+  {
+   "shot": "J_Shear__S4r",
+   "in": 222.0,
+   "out": 229.0,
+   "why": "sync cut: in on event:mirror_L itself · speed ramp ×4 on event:mirror_L",
+   "style": "event_sync_cut",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ]
+  },
+  {
+   "shot": "K_Fire__S4r",
+   "in": 229,
+   "out": 245,
+   "why": "Break out under the sparks · speed ramp ×4 on event:mirror_L",
+   "style": "speed_ramp",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ]
+  },
+  {
+   "shot": "L_Brake",
+   "in": 245,
+   "out": 265,
+   "why": "The patrol car falls away",
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ]
+  },
+  {
+   "shot": "M_Lock",
+   "in": 265,
+   "out": 312,
+   "why": "Still under the searchlight",
+   "transitions": [
+    {
+     "by": 5,
+     "kind": "fade",
+     "where": "end",
+     "c": 312,
+     "n": 9,
+     "dir": null,
+     "center": null,
+     "mix": null,
+     "with": null,
+     "side": "out",
+     "other": null,
+     "frames": [
+      [
+       38,
+       null,
+       0,
+       0.5,
+       0.5
+      ],
+      [
+       39,
+       null,
+       1,
+       0.5,
+       0.5
+      ],
+      [
+       40,
+       null,
+       2,
+       0.5,
+       0.5
+      ],
+      [
+       41,
+       null,
+       3,
+       0.5,
+       0.5
+      ],
+      [
+       42,
+       null,
+       4,
+       0.5,
+       0.5
+      ],
+      [
+       43,
+       null,
+       5,
+       0.5,
+       0.5
+      ],
+      [
+       44,
+       null,
+       6,
+       0.5,
+       0.5
+      ],
+      [
+       45,
+       null,
+       7,
+       0.5,
+       0.5
+      ],
+      [
+       46,
+       null,
+       8,
+       0.5,
+       0.5
+      ]
+     ]
+    }
+   ],
+   "grade": [
+    {
+     "by": 6,
+     "w0": 0.0,
+     "w1": 313.0,
+     "look": "teal_orange",
+     "amount": 0.53,
+     "saturation": 0.04,
+     "grain": 0.19,
+     "vignette": 0.32
+    }
+   ]
+  }
+ ]
+}

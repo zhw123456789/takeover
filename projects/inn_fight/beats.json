@@ -1,0 +1,187 @@
+{
+ "title": "客栈打斗：灯灭为号",
+ "skill": "figures",
+ "cards": [
+  {
+   "kind": "walk",
+   "params": {
+    "who": "hero",
+    "to": [
+     0.6,
+     1.9
+    ],
+    "id": "hero_enters"
+   },
+   "tempo": "中",
+   "text": "主角走进来",
+   "id": "b01",
+   "locked": false,
+   "climax": false,
+   "source": "推断"
+  },
+  {
+   "kind": "standoff",
+   "params": {
+    "dur": 1.2,
+    "id": "standoff"
+   },
+   "tempo": "中",
+   "text": "两人对峙 1.2 秒",
+   "id": "b02",
+   "locked": false,
+   "climax": false,
+   "source": "推断"
+  },
+  {
+   "kind": "exchange",
+   "params": {
+    "attacker": "assassin",
+    "attack": "slash_high",
+    "defense": "parry_high",
+    "label": "first clash"
+   },
+   "tempo": "快",
+   "text": "刺客高劈，主角格挡",
+   "climax": false,
+   "id": "b03",
+   "locked": false,
+   "source": "推断"
+  },
+  {
+   "kind": "exchange",
+   "params": {
+    "attacker": "hero",
+    "attack": "slash_side",
+    "defense": "duck",
+    "circle": 25
+   },
+   "tempo": "快",
+   "text": "主角横扫，刺客低头躲过",
+   "climax": false,
+   "id": "b04",
+   "locked": false,
+   "source": "推断"
+  },
+  {
+   "kind": "exchange",
+   "params": {
+    "attacker": "assassin",
+    "attack": "thrust",
+    "defense": "dodge_back",
+    "label": "near miss"
+   },
+   "tempo": "慢",
+   "text": "刺客直刺，主角后撤闪开",
+   "climax": true,
+   "id": "b05",
+   "locked": false,
+   "source": "推断"
+  },
+  {
+   "kind": "kick_table",
+   "params": {
+    "who": "hero",
+    "table": "Table6"
+   },
+   "tempo": "中",
+   "text": "主角踢翻桌子",
+   "climax": true,
+   "id": "b06",
+   "locked": false,
+   "source": "推断"
+  },
+  {
+   "kind": "exchange",
+   "params": {
+    "attacker": "hero",
+    "attack": "kick_front",
+    "defense": "hit",
+    "push": 0.9
+   },
+   "tempo": "中",
+   "text": "主角踢，刺客中招",
+   "climax": false,
+   "id": "b07",
+   "locked": false,
+   "source": "推断"
+  },
+  {
+   "kind": "pause",
+   "params": {
+    "dur": 0.4
+   },
+   "tempo": "中",
+   "text": "停顿 0.4 秒",
+   "id": "b08",
+   "locked": false,
+   "climax": false,
+   "source": "推断"
+  },
+  {
+   "kind": "exchange",
+   "params": {
+    "attacker": "assassin",
+    "attack": "slash_high",
+    "defense": "parry_high"
+   },
+   "tempo": "中",
+   "text": "刺客高劈，主角格挡",
+   "climax": false,
+   "id": "b09",
+   "locked": false,
+   "source": "推断"
+  },
+  {
+   "kind": "exchange",
+   "params": {
+    "attacker": "hero",
+    "attack": "thrust",
+    "defense": "down",
+    "label": "finishing blow"
+   },
+   "tempo": "慢",
+   "text": "主角直刺，刺客倒地",
+   "climax": true,
+   "id": "b10",
+   "locked": false,
+   "source": "推断"
+  },
+  {
+   "kind": "event",
+   "params": {
+    "offset": -2,
+    "event": {
+     "id": "lightning",
+     "dur": 14,
+     "pulses": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0.1
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       14,
+       0
+      ]
+     ],
+     "channel": "flash",
+     "subject": "Win1_V3",
+     "kind": "light"
+    }
+   },
+   "tempo": "中",
+   "text": "闪电照亮这一击",
+   "id": "b11",
+   "locked": false,
+   "climax": false,
+   "source": "推断"
+  }
+ ]
+}

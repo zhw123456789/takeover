@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAKE//OVER · 剪辑 — 导演台</title>
+<link rel="stylesheet" href="/ui/flow.css">
+<link rel="stylesheet" href="/ui/style.css">
+<link rel="stylesheet" href="/ui/pages3.css">
+<script type="importmap">{"imports": {"three": "/ui/vendor/three.module.js"}}</script>
+<link rel="stylesheet" href="/ui/studio.css">
+</head>
+<body class="previs">
+<div class="toolbar">
+  <div id="summary" class="summary"></div>
+  <span class="spacer"></span>
+  <span class="lbl">布局</span>
+  <span class="seg" id="layout" title="布景（俯视走位）和镜头画面怎么摆，会记住你的选择">
+    <button data-l="lr">左右</button><button data-l="tb">上下</button><button data-l="pip">画中画</button><button data-l="cam">只看镜头</button></span>
+  <button id="listToggle" title="收起 / 展开左边的镜头列表">镜头列表</button>
+</div>
+<main id="main">
+  <aside id="shots">
+    <div class="filters">
+      <input id="findShot" type="search" aria-label="搜索镜头" placeholder="搜索镜头、角色或动作">
+      <button data-f="all" class="on">全部</button><button data-f="flag">需检查</button><button data-f="cut">已采用</button>
+    </div>
+    <div id="shotList"></div>
+  </aside>
+  <section id="stage">
+    <div class="views" id="views">
+      <div class="pane plan" id="planPane"><div class="vlabel">布景 · 走位（俯视）<span class="legend"><i class="c-cam"></i>机位 <i class="c-axis"></i>轴线 <i class="c-trail"></i>轨迹</span></div><canvas id="planView"></canvas></div>
+      <div class="pane cam" id="camPane"><div class="vlabel">镜头画面 <span id="camInfo"></span></div><canvas id="camView"></canvas></div>
+    </div>
+    <div class="transport">
+      <button id="play" aria-label="播放或暂停" title="空格">▶</button>
+      <span id="modeTag" class="modetag"></span>
+      <div class="scrub"><input type="range" id="scrub" aria-label="播放进度" min="0" max="0" value="0"><div id="ticks"></div></div>
+      <span id="tc" class="tc"></span>
+    </div>
+  </section>
+  <aside id="inspector"></aside>
+</main>
+<footer>
+  <div class="strip-head">
+    <button id="playCut" class="primary" title="像成片一样按剪辑顺序连着播（画面会在镜头之间切换）">▶ 播放整条剪辑</button>
+    <b>剪辑</b><span id="editSummary"></span><span class="spacer"></span><span id="segAsk"></span>
+  </div>
+  <div id="strip"></div>
+</footer>
+<script type="module" src="/ui/app.js"></script>
+</body>
+</html>

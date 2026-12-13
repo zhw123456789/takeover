@@ -1,0 +1,48 @@
+{
+ "generated": true,
+ "target_asl": 1.8,
+ "segments": [
+  {
+   "shot": "A01_opening",
+   "in": 0.0,
+   "out": 49,
+   "why": "opening: who and where (held through: avoids a jump cut)"
+  },
+  {
+   "shot": "near_miss_truck_2_action",
+   "in": 49,
+   "out": 61.4,
+   "why": "action: cut on action into the hit"
+  },
+  {
+   "shot": "near_miss_truck_3_react",
+   "in": 61.4,
+   "out": 77.0,
+   "why": "reaction: let it land"
+  },
+  {
+   "shot": "M01_drone",
+   "in": 77.0,
+   "out": 105.2,
+   "why": "anchor between beats"
+  },
+  {
+   "shot": "T_runner_turn1",
+   "in": 105.2,
+   "out": 158.0,
+   "why": "the corner: planted pan, let it whip past"
+  },
+  {
+   "shot": "M02_drone",
+   "in": 158.0,
+   "out": 222.8,
+   "why": "anchor: the aftermath"
+  },
+  {
+   "shot": "R4_police_rear",
+   "in": 222.8,
+   "out": 288,
+   "why": "coverage: vary the angle"
+  }
+ ]
+}

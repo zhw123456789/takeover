@@ -1,0 +1,67 @@
+{
+  "id": "E_Flinch",
+  "role": "reaction",
+  "beat": "The crowd recoils behind two wipes of traffic",
+  "skill": "fixed",
+  "args": {
+    "cam": [
+      -4.8,
+      1.23,
+      84
+    ],
+    "look": [
+      8,
+      1.1,
+      84.3
+    ],
+    "focal_mm": 67,
+    "dolly": 0.095
+  },
+  "range": [
+    94,
+    121
+  ],
+  "max_speed": 36,
+  "must_see": [
+    {
+      "target": "runner",
+      "at": 110,
+      "part": "head"
+    },
+    {
+      "target": "friend",
+      "at": 110,
+      "part": "head"
+    },
+    {
+      "target": "commuter",
+      "at": 110,
+      "part": "head"
+    }
+  ],
+  "light": [
+    {
+      "kind": "key",
+      "on": "friend",
+      "color": "#ffbb78",
+      "power": 0.56,
+      "soft": 0.6,
+      "side": "left",
+      "dist_m": 5
+    },
+    {
+      "kind": "rim",
+      "on": "runner",
+      "color": "#88cdff",
+      "power": 0.52,
+      "soft": 0.32
+    }
+  ],
+  "fx": [
+    {
+      "kind": "focus",
+      "on": "friend.head",
+      "fstop": 3.5
+    }
+  ]
+}

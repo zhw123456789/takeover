@@ -1,0 +1,27 @@
+{
+ "id": "table_kick_2_action",
+ "beat": "table_kick table_kick: action",
+ "role": "action",
+ "skill": "moment",
+ "args": {
+  "at": "event:table_kick",
+  "side": "L",
+  "mode": "profile"
+ },
+ "range": [
+  "event:table_kick-0.5s",
+  "event:table_kick+0.4s"
+ ],
+ "generated": true,
+ "time": [
+  {
+   "skill": "slow_mo",
+   "args": {
+    "at": "event:table_kick",
+    "factor": 4,
+    "before": 0.15,
+    "after": 0.35
+   }
+  }
+ ]
+}

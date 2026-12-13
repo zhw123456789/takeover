@@ -1,0 +1,65 @@
+{
+  "styles": [
+    {
+      "style": "event_sync_cut",
+      "at": "event:mirror_L",
+      "from": "I_Choice",
+      "to": "J_Shear",
+      "before_s": 0.625,
+      "after_s": 0.2916666666666667
+    },
+    {
+      "style": "split",
+      "from": 55,
+      "to": 78,
+      "shots": [
+        "C_Close",
+        "C_Reverse"
+      ],
+      "layout": "lr",
+      "labels": [
+        "PURSUIT",
+        "PASS"
+      ],
+      "transition": "cut"
+    },
+    {
+      "style": "split",
+      "from": 207,
+      "to": 222,
+      "shots": [
+        "I_Choice",
+        "I_Face"
+      ],
+      "layout": "lr",
+      "labels": [
+        "GAP",
+        "DRIVER"
+      ],
+      "transition": "slide",
+      "transition_frames": 4
+    },
+    {
+      "style": "speed_ramp",
+      "at": "event:mirror_L",
+      "factor": 4,
+      "before": 0.17,
+      "after": 0.371,
+      "ramp": 0.18
+    },
+    {
+      "style": "transition",
+      "kind": "fade",
+      "at": "end",
+      "frames": 9
+    },
+    {
+      "style": "grade",
+      "look": "teal_orange",
+      "amount": 0.53,
+      "saturation": 0.04,
+      "grain": 0.19,
+      "vignette": 0.32
+    }
+  ]
+}

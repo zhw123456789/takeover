@@ -1,0 +1,16 @@
+{
+ "id": "table_kick_3_react",
+ "beat": "table_kick table_kick: reaction",
+ "role": "reaction",
+ "skill": "closeup",
+ "args": {
+  "who": "hero",
+  "at": "event:table_kick",
+  "side": "L"
+ },
+ "range": [
+  "event:table_kick",
+  "event:table_kick+0.8s"
+ ],
+ "generated": true
+}

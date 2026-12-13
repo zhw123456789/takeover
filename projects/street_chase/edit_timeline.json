@@ -1,0 +1,188 @@
+{
+ "fps": 24,
+ "total_frames": 289,
+ "segments": [
+  {
+   "shot": "A01_opening",
+   "in": 0.0,
+   "out": 49,
+   "why": "opening: who and where (held through: avoids a jump cut)",
+   "screen_frames": 49,
+   "screen_s": 2.04,
+   "role": "orientation",
+   "skill": "push_in",
+   "axis_side": "L",
+   "screen_dir": "R→L",
+   "start_s": 0.0,
+   "shows_turn": false,
+   "cam": [
+    3.3034,
+    2.8815,
+    3.6224
+   ],
+   "look": [
+    -1.8,
+    0.809,
+    22.6686
+   ],
+   "focal": 35,
+   "flags": []
+  },
+  {
+   "shot": "near_miss_truck_2_action",
+   "in": 49,
+   "out": 61.4,
+   "why": "action: cut on action into the hit",
+   "screen_frames": 13,
+   "screen_s": 0.54,
+   "role": "action",
+   "skill": "moment",
+   "axis_side": "L",
+   "screen_dir": "R→L",
+   "start_s": 2.04,
+   "shows_turn": false,
+   "cam": [
+    31.7391,
+    3.9627,
+    60.5556
+   ],
+   "look": [
+    3.1115,
+    1.96,
+    59.706
+   ],
+   "focal": 35,
+   "flags": []
+  },
+  {
+   "shot": "near_miss_truck_3_react",
+   "in": 61.4,
+   "out": 77.0,
+   "why": "reaction: let it land",
+   "screen_frames": 15,
+   "screen_s": 0.62,
+   "role": "reaction",
+   "skill": "mount",
+   "axis_side": "L",
+   "screen_dir": "R→L",
+   "start_s": 2.58,
+   "shows_turn": false,
+   "cam": [
+    -1.5,
+    1.25,
+    83.37
+   ],
+   "look": [
+    -1.42,
+    1.3,
+    79.27
+   ],
+   "focal": 22,
+   "flags": []
+  },
+  {
+   "shot": "M01_drone",
+   "in": 77.0,
+   "out": 105.2,
+   "why": "anchor between beats",
+   "screen_frames": 29,
+   "screen_s": 1.21,
+   "role": "anchor",
+   "skill": "follow",
+   "axis_side": "L",
+   "screen_dir": "toward/away",
+   "start_s": 3.21,
+   "shows_turn": false,
+   "cam": [
+    -1.3,
+    16.0,
+    77.3504
+   ],
+   "look": [
+    -1.8,
+    0.809,
+    99.8504
+   ],
+   "focal": 35,
+   "flags": []
+  },
+  {
+   "shot": "T_runner_turn1",
+   "in": 105.2,
+   "out": 158.0,
+   "why": "the corner: planted pan, let it whip past",
+   "screen_frames": 53,
+   "screen_s": 2.21,
+   "role": "action",
+   "skill": "follow",
+   "axis_side": "L",
+   "screen_dir": "R→L",
+   "start_s": 4.42,
+   "shows_turn": true,
+   "cam": [
+    5.1081,
+    1.2,
+    131.8284
+   ],
+   "look": [
+    -5.4195,
+    0.809,
+    123.3447
+   ],
+   "focal": 40,
+   "flags": []
+  },
+  {
+   "shot": "M02_drone",
+   "in": 158.0,
+   "out": 222.8,
+   "why": "anchor: the aftermath",
+   "screen_frames": 65,
+   "screen_s": 2.71,
+   "role": "anchor",
+   "skill": "follow",
+   "axis_side": "L",
+   "screen_dir": "toward/away",
+   "start_s": 6.62,
+   "shows_turn": false,
+   "cam": [
+    -27.1572,
+    30.0,
+    128.7
+   ],
+   "look": [
+    -39.1572,
+    0.809,
+    128.2
+   ],
+   "focal": 24,
+   "flags": []
+  },
+  {
+   "shot": "R4_police_rear",
+   "in": 222.8,
+   "out": 288,
+   "why": "coverage: vary the angle",
+   "screen_frames": 65,
+   "screen_s": 2.71,
+   "role": "intent",
+   "skill": "mount",
+   "axis_side": "L",
+   "screen_dir": "toward/away",
+   "start_s": 9.33,
+   "shows_turn": false,
+   "cam": [
+    -51.836,
+    1.9,
+    128.2
+   ],
+   "look": [
+    -65.336,
+    1.0,
+    128.2
+   ],
+   "focal": 28,
+   "flags": []
+  }
+ ]
+}
