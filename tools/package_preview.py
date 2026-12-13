@@ -23,6 +23,8 @@ def files():
     for name in ("README.md", "README.zh-CN.md", "LICENSE", "THIRD_PARTY.md", "requirements.txt", ".gitignore", "tests/test_studio.py",
                  "tests/test_roadside.py", "verify/__init__.py", "verify/log.py"):
         yield ROOT / name
+    for asset in ("takeover.jpg", "chase.webp", "pass.webp", "retake.webp", "mounts.webp"):
+        yield ROOT / "docs" / "readme" / asset
     for folder, names in (("ui", UI), ("tools", TOOLS)):
         for name in names.split():
             yield ROOT / folder / name

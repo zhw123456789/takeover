@@ -1,56 +1,122 @@
-# TAKE//OVER
+<p align="center">
+  <img src="docs/readme/takeover.jpg" width="100%" alt="TAKE//OVER">
+</p>
 
-**Block a scene once. Shoot it from multiple cameras. Change the cut without restaging the action.**
+<h1 align="center">Stage it once. Shoot it from any angle.</h1>
 
-[中文版](README.zh-CN.md) · [Download the alpha](https://github.com/zhw123456789/takeover/releases/tag/v0.1.0-alpha.1) · [Shot techniques](skills/moves/INDEX.md)
+<p align="center">
+  <b>Open-source 3D previsualization for filmmakers.</b><br>
+  Block the action, sync your cameras and cut the scene on one timeline.<br>
+  Direct by hand or ask an AI for another take. You choose what stays.
+</p>
 
-<img src="projects/chase/out/C_Close/keys/000020.png" alt="Front camera on the near miss" width="49%"> <img src="projects/chase/out/C_Reverse__S2s1/keys/000020.png" alt="Overhead camera at the same instant" width="49%">
+<p align="center">
+  <b><a href="https://github.com/zhw123456789/takeover/releases/download/v0.1.0-alpha.1/takeover-v0.1.0-alpha.1.zip">Download ZIP</a></b> &nbsp; · &nbsp;
+  <a href="#quick-start">Quick start</a> &nbsp; · &nbsp;
+  <a href="skills/moves/INDEX.md">Shot library</a> &nbsp; · &nbsp;
+  <a href="README.zh-CN.md">简体中文</a>
+</p>
 
-Two cameras, story frame 75. The front view shows the near miss. The overhead view shows how little room the driver had.
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/readme/pass.webp">
+    <img src="docs/readme/chase.webp" width="100%" alt="A 15-second chase. The overhead map tracks the cars and camera angles as the edit cuts to two synchronized views of a near miss.">
+  </picture>
+  <br>
+  <sub><b>NEEDLE’S EYE</b> &nbsp; / &nbsp; 15 seconds &nbsp; / &nbsp; 14 segments &nbsp; / &nbsp; 2 synchronized split screens</sub>
+</p>
 
-TAKE//OVER is a local 3D previsualization studio for filmmakers and developers. Stage the action, choose cameras, and edit a shared timeline. Ask an AI assistant for changes to one shot or a whole sequence, inspect the proposed edits, and decide what to apply.
+**Watch the red car at 00:03.** Head-on, it looks like a collision. From above, you can see the gap. Both cameras are looking at frame 75. The map on the left traces the shot data behind the Blender render on the right.
 
-## Try the chase
+| [![Red car speeding between trucks](projects/chase/out/K_Fire__S4r/keys/000013.png)](projects/chase/) | [![A fighter vaults across a table](projects/inn_fight/out/table_kick_2_action/keys/000030.png)](projects/inn_fight/) | [![A pursuit seen from above the intersection](projects/street_chase/out/M01_drone/keys/000053.png)](projects/street_chase/) |
+| :---: | :---: | :---: |
+| **Needle’s Eye**<br>Time the near miss | **Inn Fight**<br>Stage a stunt | **Street Chase**<br>Swap the camera |
 
-The preview runs on macOS with Python 3.9+ and a WebGL 2 browser. The UI is in Chinese. Three.js, camera tracks and thumbnails are included. No API key or Blender installation is needed to preview the examples.
+## Quick start
 
-~~~sh
+On **macOS** you can play all three scenes with **Python 3.9+** and a **WebGL 2** browser. The interface is in Chinese. Previewing is local and needs no API key, model download or Blender installation.
+
+```sh
 git clone https://github.com/zhw123456789/takeover.git
 cd takeover
 python3 -B tools/studio.py 8777
-~~~
+```
 
-If you downloaded the release ZIP, run the last command in the extracted folder. Open the [project library](http://127.0.0.1:8777/) or [jump to the two-camera pass](http://127.0.0.1:8777/cut?p=chase&play=cut&frame=75).
+Downloaded the ZIP? Run just the last line inside the extracted folder.
 
-- **调度 · Blocking** — inspect the chase from above and follow the action beats.
-- **剪辑 · Edit** — scrub the 15-second timeline. Segments 4 and 10 show two synchronized views. Use the arrow keys to step through the cut.
-- **AI 助手 · Assistant** — pick a shot, copy the context to your model, paste its proposed operations, then review them before applying. Share only material you intend to send. Editing may start a local render.
+1. **[Jump to frame 75](http://127.0.0.1:8777/cut?p=chase&play=cut&frame=75)** in 剪辑. Step with ← and →. Segments 4 and 10 show two angles at once.
+2. **[Look down on the road](http://127.0.0.1:8777/build?p=chase)** in 调度. Follow the cars through the same pass.
+3. **[Open the library](http://127.0.0.1:8777/)** to try another scene or start your own with 新建项目.
 
-The three included projects are a night drive between two trucks, a fight at an inn and a street pursuit. The chase is the base edit with 14 segments at 24 fps. The separate blind-test cuts, paid video generations and production logs are excluded.
+## What if the camera followed the car?
 
-## Edit and render locally
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/readme/mounts.webp">
+    <img src="docs/readme/retake.webp" width="100%" alt="The same three seconds of Street Chase rendered from the door and from behind the car. The frame counters stay in sync.">
+  </picture>
+  <br>
+  <sub><b>STREET CHASE</b> &nbsp; / &nbsp; Story frames 173–244 &nbsp; / &nbsp; Door mount → rear chase</sub>
+</p>
 
-Work in a writable copy. Edits and checks update local files. For rendering, install Blender (4.5 used in production), the macOS Swift toolchain and the Python dependencies. Set BLENDER_BIN to the Blender executable if needed.
+The door camera puts you inches from the road. Move behind the car and you can see where it sits in the lane. We changed one camera and checked all 72 frames. The vehicles followed exactly the same paths.
 
-~~~sh
+**Try the edit.** Open [the door shot](http://127.0.0.1:8777/cut?p=street_chase&shot=R3_runner_door), choose **AI · 本镜头** and paste this into **把 AI 的回答贴回来**. Click **预览改动** to read the proposed change without writing it. You can try this example without a model.
+
+```json
+{"ops":[{"op":"shot","shot":"R3_runner_door","do":"angle"}]}
+```
+
+For your own take, use **复制给 AI** to copy the shot context into Claude or ChatGPT. Paste the reply back, review it and decide what to apply. Share only what you intend to send. Set up rendering below before applying changes.
+
+## Inside the studio
+
+Explore the [shot library](skills/moves/INDEX.md) for 72 techniques, including 68 with working examples. Start with a dolly zoom, then try a new [camera rig](skills/camera/INDEX.md) or [edit style](skills/edit/INDEX.md).
+
+<details>
+<summary><b>Render a 960 × 540 MP4 with lighting, transitions and grading</b></summary>
+
+Use a writable copy. Checks update reports, and applying edits may start a render. Install Blender (tested with 4.5) and the macOS Swift toolchain. Set `BLENDER_BIN` if the executable is in a custom location.
+
+```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python tools/director.py check projects/chase
 .venv/bin/python tools/director.py sample projects/chase --name preview --res 960x540 --samples 16
-~~~
+```
 
-The output is `projects/chase/out/styles/sample_preview.mp4`. Run one render at a time. For browser editing with the installed dependencies, use `.venv/bin/python tools/studio.py 8778` and open port 8778.
+Output lands in `projects/chase/out/styles/sample_preview.mp4`. Run one render at a time. For browser editing with these dependencies, run `.venv/bin/python tools/studio.py 8778` and open [the studio on port 8778](http://127.0.0.1:8778/).
 
-## Development
+</details>
 
-~~~sh
+<details>
+<summary><b>Explore the code and run tests</b></summary>
+
+[Story and camera logic](core/) · [Studio UI](ui/) · [Blender backend](backends/blender/)
+
+```sh
 python3 -B tests/test_studio.py
 python3 -B tests/test_roadside.py
 python3 -B tools/moves.py search dolly zoom
-~~~
+```
 
-[Story and camera logic](core/) · [Camera skills](skills/camera/INDEX.md) · [Edit styles](skills/edit/INDEX.md) · [Blender backend](backends/blender/)
+</details>
 
-This alpha is for trusted local projects. Keep the server on loopback. The browser preview emphasizes composition and timing. Use the offline renderer for full lighting, transitions and grading. MP4 export uses AVFoundation. Other operating systems are unverified. Model handoff is manual and no video generation service is called.
+<details>
+<summary><b>What ships in the alpha</b></summary>
 
-[MIT license](LICENSE) · [Third-party notices](THIRD_PARTY.md)
+The browser preview focuses on composition and timing. The examples include camera tracks, thumbnails and the base chase edit. The comparison cuts, paid video generations and production logs are separate. Model handoff is manual. The studio makes no calls to video generation services.
+
+Use trusted local projects and keep the server on loopback. MP4 encoding uses AVFoundation. Other operating systems are unverified.
+
+</details>
+
+---
+
+<p align="center">
+  <b>Which angle would you shoot next?</b><br>
+  <a href="https://github.com/zhw123456789/takeover/issues/new">Suggest a shot</a> &nbsp; · &nbsp;
+  <a href="https://github.com/zhw123456789/takeover/releases">Releases</a> &nbsp; · &nbsp;
+  <a href="LICENSE">MIT license</a> &nbsp; · &nbsp;
+  <a href="THIRD_PARTY.md">Third-party notices</a>
+</p>
