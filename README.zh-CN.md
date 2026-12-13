@@ -19,14 +19,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="docs/readme/pass.webp">
-    <img src="docs/readme/chase.webp" width="100%" alt="15 秒夜间追车。左侧俯视图标出车辆和机位，右侧剪辑在两次险情中切入同步分屏。">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/zhw123456789/takeover/97b54e5dc34bf99af94a856429e28e8b06f6a854/chase-still.webp">
+    <img src="https://raw.githubusercontent.com/zhw123456789/takeover/97b54e5dc34bf99af94a856429e28e8b06f6a854/chase-happywan.webp" width="100%" alt="左上是车辆和机位，左下是白模预演，右侧是同一段夜间追车经 HappyWan 重绘的成片。">
   </picture>
   <br>
-  <sub><b>NEEDLE’S EYE</b> &nbsp; / &nbsp; 15 秒 &nbsp; / &nbsp; 14 段剪辑 &nbsp; / &nbsp; 2 次同步分屏</sub>
+  <sub><b>NEEDLE’S EYE</b> &nbsp; / &nbsp; 15 秒 &nbsp; / &nbsp; 11 镜 &nbsp; / &nbsp; 1 次 HappyWan 重绘</sub>
 </p>
 
-**第 3 秒，盯住红车。** 正面看，两台车眼看就要撞上。切到俯拍，才看清红车从哪条缝里钻了过去。两个机位拍的都是第 75 帧。左边的走位图按项目里的轨迹绘制，右边是同一时刻的 Blender 预演。
+**第 3 秒，两车擦身。第 9 秒，红车冲向两辆卡车之间的缝隙。** 左上看走位和机位，左下看白模预演。我们在 TAKE//OVER 里定好机位、分屏和切点，把整条预演交给 HappyWan 一次重绘。右侧是成片，细节和时序可能与白模略有出入。
 
 | [![红车冲出两辆卡车间的空隙](projects/chase/out/K_Fire__S4r/keys/000013.png)](projects/chase/) | [![客栈里腾身越过木桌的打斗动作](projects/inn_fight/out/table_kick_2_action/keys/000030.png)](projects/inn_fight/) | [![从路口上方俯瞰追逐](projects/street_chase/out/M01_drone/keys/000053.png)](projects/street_chase/) |
 | :---: | :---: | :---: |
@@ -47,6 +47,22 @@ python3 -B tools/studio.py 8777
 1. **[跳到第 75 帧](http://127.0.0.1:8777/cut?p=chase&play=cut&frame=75)**，用 ← 和 → 逐帧看会车。第 4 段和第 10 段都有同步分屏。
 2. **[打开调度台](http://127.0.0.1:8777/build?p=chase)**，从上方再看一次红车的路线。故事里的 13 秒动作经过慢放，剪成了 15 秒、360 帧。
 3. **[回到项目库](http://127.0.0.1:8777/)**，试试另一场戏。追车示例的走位已经固定，想自己排戏可以点「新建项目」。
+
+<details>
+<summary><b>展开查看仓库里的 14 段基础剪辑和机位图</b></summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/readme/pass.webp">
+    <img src="docs/readme/chase.webp" width="100%" alt="15 秒夜间追车。左侧俯视图标出车辆和机位，右侧剪辑在两次险情中切入同步分屏。">
+  </picture>
+  <br>
+  <sub><b>基础剪辑</b> &nbsp; / &nbsp; 15 秒 &nbsp; / &nbsp; 14 段剪辑 &nbsp; / &nbsp; 2 次同步分屏</sub>
+</p>
+
+**第 3 秒，盯住红车。** 正面看，两台车眼看就要撞上。切到俯拍，才看清红车从哪条缝里钻了过去。两个机位拍的都是第 75 帧。左边的走位图按项目里的轨迹绘制，右边是同一时刻的 Blender 预演。
+
+</details>
 
 ## 把摄影机从车门挪到车后，会怎样？
 
@@ -105,7 +121,7 @@ python3 -B tools/moves.py search dolly zoom
 <details>
 <summary><b>这个 Alpha 版包含什么</b></summary>
 
-浏览器预览用来判断构图和时序。仓库收录了示例的相机轨迹、缩略图和基础追车剪辑。盲测剪辑、付费重绘和制作记录未收录。模型交接通过手动复制粘贴完成，平台不会自动调用视频生成服务。
+浏览器预览用来判断构图和时序。仓库收录了示例的相机轨迹、缩略图和基础追车剪辑。首屏另用一版 11 镜剪辑，展示素材单独托管。HappyWan 回片末尾定格了 3 帧，以对齐 15 秒预演。源码包不含付费回片、盲测剪辑或制作记录。模型交接通过手动复制粘贴完成，平台不会自动调用视频生成服务。
 
 只打开可信的本地项目，请勿转发服务端口。MP4 编码依赖 AVFoundation，其他操作系统尚未验证。
 

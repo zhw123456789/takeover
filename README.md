@@ -19,14 +19,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="docs/readme/pass.webp">
-    <img src="docs/readme/chase.webp" width="100%" alt="A 15-second chase. The overhead map tracks the cars and camera angles as the edit cuts to two synchronized views of a near miss.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/zhw123456789/takeover/97b54e5dc34bf99af94a856429e28e8b06f6a854/chase-still.webp">
+    <img src="https://raw.githubusercontent.com/zhw123456789/takeover/97b54e5dc34bf99af94a856429e28e8b06f6a854/chase-happywan.webp" width="100%" alt="A red roadster races between two trucks. The overhead camera map and 3D previs play on the left, with the HappyWan video edit on the right.">
   </picture>
   <br>
-  <sub><b>NEEDLE’S EYE</b> &nbsp; / &nbsp; 15 seconds &nbsp; / &nbsp; 14 segments &nbsp; / &nbsp; 2 synchronized split screens</sub>
+  <sub><b>NEEDLE’S EYE</b> &nbsp; / &nbsp; 15 seconds &nbsp; / &nbsp; 11 shots &nbsp; / &nbsp; 1 HappyWan pass</sub>
 </p>
 
-**Watch the red car at 00:03.** Head-on, it looks like a collision. From above, you can see the gap. Both cameras are looking at frame 75. The map on the left traces the shot data behind the Blender render on the right.
+**Watch the near miss at 00:03 and the gap between the trucks at 00:09.** On the left, we planned the cameras, split screens and cuts in TAKE//OVER. On the right, HappyWan reworked that entire 3D edit in one pass. Details and timing can shift during generation.
 
 | [![Red car speeding between trucks](projects/chase/out/K_Fire__S4r/keys/000013.png)](projects/chase/) | [![A fighter vaults across a table](projects/inn_fight/out/table_kick_2_action/keys/000030.png)](projects/inn_fight/) | [![A pursuit seen from above the intersection](projects/street_chase/out/M01_drone/keys/000053.png)](projects/street_chase/) |
 | :---: | :---: | :---: |
@@ -47,6 +47,22 @@ Downloaded the ZIP? Run just the last line inside the extracted folder.
 1. **[Jump to frame 75](http://127.0.0.1:8777/cut?p=chase&play=cut&frame=75)** in 剪辑. Step with ← and →. Segments 4 and 10 show two angles at once.
 2. **[Look down on the road](http://127.0.0.1:8777/build?p=chase)** in 调度. Follow the cars through the same pass.
 3. **[Open the library](http://127.0.0.1:8777/)** to try another scene or start your own with 新建项目.
+
+<details>
+<summary><b>See the 14-segment base cut included in the download</b></summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/readme/pass.webp">
+    <img src="docs/readme/chase.webp" width="100%" alt="A 15-second chase. The overhead map tracks the cars and camera angles as the edit cuts to two synchronized views of a near miss.">
+  </picture>
+  <br>
+  <sub><b>BASE CUT</b> &nbsp; / &nbsp; 15 seconds &nbsp; / &nbsp; 14 segments &nbsp; / &nbsp; 2 synchronized split screens</sub>
+</p>
+
+**Watch the red car at 00:03.** Head-on, it looks like a collision. From above, you can see the gap. Both cameras are looking at frame 75. The map on the left traces the shot data behind the Blender render on the right.
+
+</details>
 
 ## What if the camera followed the car?
 
@@ -105,7 +121,7 @@ python3 -B tools/moves.py search dolly zoom
 <details>
 <summary><b>What ships in the alpha</b></summary>
 
-The browser preview focuses on composition and timing. The examples include camera tracks, thumbnails and the base chase edit. The comparison cuts, paid video generations and production logs are separate. Model handoff is manual. The studio makes no calls to video generation services.
+The browser preview focuses on composition and timing. The examples include camera tracks, thumbnails and the base chase edit. The opening demo uses a separate 11-shot edit. Its final HappyWan frame holds for three extra frames to match the 15-second input. The demo media is hosted separately. The source ZIP excludes paid renders, comparison cuts and production logs. Model handoff is manual. The studio makes no calls to video generation services.
 
 Use trusted local projects and keep the server on loopback. MP4 encoding uses AVFoundation. Other operating systems are unverified.
 
